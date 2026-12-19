@@ -2096,7 +2096,7 @@
   <!-- =====================================================================
        1. TOP IDENTITY BAR — PUTIH BERSIH & GARIS ATAS MERAH 4PX
        ===================================================================== -->
- <header class="top-identity-bar" style="width: 100%; background: #ffffff; border-top: 4px solid #b91c1c; border-bottom: 1px solid #fee2e2; padding: 18px 16px 14px; margin: 0; min-height: 0; box-sizing: border-box;">
+  <header class="top-identity-bar" style="width: 100%; background: #ffffff; border-top: 4px solid #b91c1c; border-bottom: 1px solid #fee2e2; padding: 18px 16px 14px; margin: 0; min-height: 0; box-sizing: border-box;">
     <img
       src="assets/banner-header.jpg"
       alt="Pelaksana Daerah Duta Pancasila Paskibraka Indonesia Kabupaten Batang - Badan Kesbangpol Kabupaten Batang"
@@ -2494,11 +2494,6 @@
       <!-- STATE 1: PERSIAPAN -->
       <section class="section" id="tryoutIntroScreen">
         <div class="container tryout-container">
-          <div class="info-callout" style="margin-top:0; margin-bottom:1.25rem;" role="note">
-            <strong>Sumber Bank Soal:</strong> Modul Tryout Paskibraka TWK &amp; TIU (<em>satrya.app</em>, 2026) dan Lembar Kerja Soal TWK &amp; TIU Paskibra (<em>Wayground</em>).
-            <strong>Catatan:</strong>
-          </div>
-
           <div class="panel">
             <div class="panel-title">1. Identitas Peserta (Opsional &amp; Lokal di Browser)</div>
             <div class="form-grid">
@@ -2516,34 +2511,34 @@
           <div class="panel">
             <div class="panel-title">2. Pilih Paket Try Out (5 Pilihan)</div>
             <div class="package-grid" role="radiogroup" aria-label="Pilih paket soal">
-              <label class="package-option selected" data-pack="satrya_twk">
-                <input type="radio" name="packMode" value="satrya_twk" checked />
+              <label class="package-option selected" data-pack="paket_twk">
+                <input type="radio" name="packMode" value="paket_twk" checked />
                 <div>
                   <div class="package-title">Paket TWK</div>
                   <div class="package-meta">75 Soal TWK &bull; 75 Menit</div>
                 </div>
               </label>
 
-              <label class="package-option" data-pack="satrya_tiu">
-                <input type="radio" name="packMode" value="satrya_tiu" />
+              <label class="package-option" data-pack="paket_tiu">
+                <input type="radio" name="packMode" value="paket_tiu" />
                 <div>
                   <div class="package-title">Paket TIU</div>
                   <div class="package-meta">75 Soal TIU &bull; 75 Menit</div>
                 </div>
               </label>
 
-              <label class="package-option" data-pack="wayground">
-                <input type="radio" name="packMode" value="wayground" />
+              <label class="package-option" data-pack="paket_gabungan">
+                <input type="radio" name="packMode" value="paket_gabungan" />
                 <div>
-                  <div class="package-title">Paket Gabungan TWK & TIU</div>
-                  <div class="package-meta">34 Soal • 35 Menit</div>
+                  <div class="package-title">Paket Gabungan TWK &amp; TIU</div>
+                  <div class="package-meta">34 Soal &bull; 35 Menit</div>
                 </div>
               </label>
 
-              <label class="package-option" data-pack="satrya_full">
-                <input type="radio" name="packMode" value="satrya_full" />
+              <label class="package-option" data-pack="paket_lengkap">
+                <input type="radio" name="packMode" value="paket_lengkap" />
                 <div>
-                  <div class="package-title">Simulasi Lengkap TWK & TIU</div>
+                  <div class="package-title">Simulasi Lengkap TWK &amp; TIU</div>
                   <div class="package-meta">150 Soal (75 TWK + 75 TIU) &bull; 150 Menit</div>
                 </div>
               </label>
@@ -2582,7 +2577,7 @@
         <div class="exam-topbar">
           <div class="container exam-topbar-inner">
             <div>
-              <span class="exam-pack-name" id="examPackTitle">TWK — Modul satrya.app</span>
+              <span class="exam-pack-name" id="examPackTitle">Paket TWK</span>
               <span class="exam-progress-text" id="examProgressText">Terjawab 0 dari 75</span>
             </div>
             <div class="exam-topbar-right">
@@ -2604,7 +2599,6 @@
               <strong id="questionNumLabel" style="font-size:0.92rem;">Soal 1 dari 75</strong>
               <div class="question-badges">
                 <span class="badge badge-solid-red" id="questionCatBadge">TWK</span>
-                <span class="badge badge-red" id="questionSrcBadge">satrya.app TWK #1</span>
               </div>
             </div>
 
@@ -2855,7 +2849,7 @@
       paskibraka: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M32 4L54 12C54 31 48 48 32 60C16 48 10 31 10 12L32 4Z" fill="#B91C1C"/><path d="M32 9L49 15.5C49 30.5 44 44.5 32 54C20 44.5 15 30.5 15 15.5L32 9Z" fill="#FFFFFF"/><text x="32" y="31" text-anchor="middle" fill="#B91C1C" font-family="Fira Sans, sans-serif" font-size="7.5" font-weight="800">PASKI</text><text x="32" y="41" text-anchor="middle" fill="#991B1B" font-family="Fira Sans, sans-serif" font-size="7.2" font-weight="800">BRAKA</text></svg>`
     };
 
-    /* 2. BERITA_DATA — 6 Artikel Realistis 2026 */
+    /* 2. BERITA_DATA — 6 Artikel */
     const BERITA_DATA = [
       {
         id: "b-1",
@@ -2864,10 +2858,10 @@
         date: "Desember 2026",
         readTime: "3 menit baca",
         image: "",
-        excerpt: "Program DPPI Go Digital menghadirkan 5 paket latihan mandiri TWK & TIU dari Modul satrya.app 2026 dan lembar kerja Wayground.",
+        excerpt: "Program DPPI Go Digital menghadirkan 5 paket latihan mandiri TWK & TIU lengkap dengan timer otomatis dan pembahasan.",
         content: [
           "Pelaksana Daerah Duta Pancasila Paskibraka Indonesia (DPPI) Kabupaten Batang resmi memperbarui layanan Try Out CAT Capaska daring di dppibatang.my.id.",
-          "Kini tersedia 184 soal utuh yang terbagi dalam 5 pilihan paket latihan: TWK satrya.app (75 soal), TIU satrya.app (75 soal), Gabungan Wayground (34 soal aktif, No. 12 dikecualikan), Simulasi Lengkap 150 soal, serta Latihan Cepat Acak 30 soal.",
+          "Kini tersedia 184 soal latihan yang terbagi dalam 5 pilihan paket: Paket TWK (75 soal), Paket TIU (75 soal), Paket Gabungan TWK & TIU (34 soal), Simulasi Lengkap TWK & TIU (150 soal), serta Latihan Cepat Acak (30 soal).",
           "Seluruh fitur dapat digunakan gratis tanpa login melalui ponsel maupun laptop sebagai sarana persiapan mandiri calon peserta seleksi Paskibraka."
         ]
       },
@@ -2929,217 +2923,217 @@
       },
       {
         id: "b-6",
-        title: "Pemberitahuan Penggunaan Sumber Bank Soal Latihan Mandiri",
+        title: "Ketentuan Penggunaan Latihan Try Out Capaska Mandiri",
         category: "Pengumuman",
         date: "Oktober 2026",
         readTime: "2 menit baca",
         image: "",
-        excerpt: "Transparansi sumber materi latihan dari Modul satrya.app (2026) dan lembar kerja Wayground beserta catatan koreksi.",
+        excerpt: "Informasi penting bahwa fitur Try Out CAT ini bersifat latihan mandiri untuk membantu kesiapan peserta seleksi.",
         content: [
           "Seluruh soal pada aplikasi Try Out Capaska DPPI Kabupaten Batang bersifat latihan mandiri dan bukan bocoran maupun instrumen tes resmi seleksi.",
-          "Soal bersumber dari Modul Tryout Paskibraka TWK & TIU (satrya.app, 2026) sebanyak 150 soal serta lembar kerja Wayground sebanyak 34 soal aktif.",
-          "Pada lembar kerja Wayground, soal No. 12 dikecualikan karena ketidaksesuaian teks pertanyaan dan pilihan jawaban pada file asli, serta diberikan catatan edukatif pada beberapa nomor yang kuncinya berbeda dari definisi umum."
+          "Tersedia 184 soal latihan TWK dan TIU yang dikelompokkan dalam 5 pilihan paket lengkap dengan pembahasan untuk evaluasi belajar secara mandiri.",
+          "Beberapa soal disertai catatan edukatif tambahan agar peserta memahami konsep dasar kebangsaan maupun penalaran dengan lebih tepat."
         ]
       }
     ];
 
     /* =====================================================================
-       3. BANK SOAL LENGKAP — 184 SOAL UTUH
-          Format kompak: [src, num, cat, question, [options], correctIndex, explanation]
-          - 75 TWK satrya.app
-          - 75 TIU satrya.app
-          - 34 Wayground (No. 12 dikecualikan)
+       3. BANK SOAL LENGKAP — 184 SOAL
+          Format: [group, num, cat, question, [options], correctIndex, explanation]
+          - 75 TWK (group "a")
+          - 75 TIU (group "a")
+          - 34 Gabungan TWK & TIU (group "b")
        ===================================================================== */
     const QUESTIONS = [
-      // --- A. MODUL satrya.app (2026) — TWK 1–75 ---
-      ["satrya",1,"TWK","Siapa yang menetapkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945?",["Presiden","BPUPKI","PPKI","MPR","DPR"],2,"UUD 1945 ditetapkan oleh PPKI pada 18 Agustus 1945."],
-      ["satrya",2,"TWK","Dasar negara Indonesia adalah...",["UUD 1945","Pancasila","NKRI","Bhinneka Tunggal Ika"],1,"Pancasila merupakan dasar negara Indonesia."],
-      ["satrya",3,"TWK","Sila pertama Pancasila adalah...",["Kemanusiaan yang adil dan beradab","Ketuhanan Yang Maha Esa","Persatuan Indonesia","Keadilan sosial"],1,"Sila pertama berbunyi Ketuhanan Yang Maha Esa."],
-      ["satrya",4,"TWK","Bendera Indonesia terdiri dari warna...",["Merah dan putih","Merah dan biru","Putih dan biru","Merah dan kuning"],0,"Bendera Indonesia berwarna merah dan putih."],
-      ["satrya",5,"TWK","Tanggal Proklamasi Kemerdekaan Indonesia adalah...",["1 Juni 1945","17 Agustus 1945","18 Agustus 1945","28 Oktober 1928"],1,"Indonesia merdeka pada 17 Agustus 1945."],
-      ["satrya",6,"TWK","Semboyan negara Indonesia adalah...",["NKRI Harga Mati","Bhinneka Tunggal Ika","Garuda Pancasila","Indonesia Raya"],1,"Semboyan negara adalah Bhinneka Tunggal Ika."],
-      ["satrya",7,"TWK","Lagu kebangsaan Indonesia adalah...",["Tanah Airku","Indonesia Raya","Bagimu Negeri","Garuda Pancasila"],1,"Indonesia Raya adalah lagu kebangsaan Indonesia."],
-      ["satrya",8,"TWK","Jumlah sila dalam Pancasila adalah...",["3","4","5","6"],2,"Pancasila terdiri dari 5 sila."],
-      ["satrya",9,"TWK","Simbol negara Indonesia adalah...",["Harimau","Garuda","Elang","Rajawali"],1,"Lambang negara Indonesia adalah Garuda Pancasila."],
-      ["satrya",10,"TWK","Bahasa resmi negara Indonesia adalah...",["Jawa","Sunda","Indonesia","Melayu"],2,"Bahasa Indonesia adalah bahasa resmi negara."],
-      ["satrya",11,"TWK","Pancasila disahkan pada tanggal...",["1 Juni 1945","17 Agustus 1945","18 Agustus 1945","22 Juni 1945"],2,"Pancasila disahkan oleh PPKI pada 18 Agustus 1945."],
-      ["satrya",12,"TWK","UUD 1945 ditetapkan oleh...",["BPUPKI","PPKI","Presiden","DPR"],1,"UUD 1945 ditetapkan oleh PPKI."],
-      ["satrya",13,"TWK","Makna persatuan dalam sila ketiga adalah...",["Mengutamakan individu","Mengutamakan golongan","Menjaga keutuhan bangsa","Mengutamakan kekuasaan"],2,"Persatuan berarti menjaga keutuhan bangsa."],
-      ["satrya",14,"TWK","Contoh sikap sesuai sila kedua adalah...",["Gotong royong","Menghormati hak orang lain","Musyawarah","Kerja keras"],1,"Sila kedua berkaitan dengan nilai kemanusiaan dan penghormatan hak sesama."],
-      ["satrya",15,"TWK","Tujuan negara Indonesia terdapat dalam...",["Batang tubuh UUD","Pembukaan UUD 1945","Penjelasan UUD","Pancasila"],1,"Tujuan negara tercantum dalam Pembukaan UUD 1945 alinea keempat."],
-      ["satrya",16,"TWK","Nilai musyawarah terdapat dalam sila...",["1","2","3","4"],3,"Sila keempat mengandung nilai musyawarah mufakat."],
-      ["satrya",17,"TWK","Peran warga negara dalam menjaga persatuan adalah...",["Menyebarkan hoaks","Menghargai perbedaan","Membenci kelompok lain","Mengutamakan ego"],1,"Persatuan dijaga melalui toleransi dan menghargai perbedaan."],
-      ["satrya",18,"TWK","Makna warna merah pada bendera Indonesia adalah...",["Kesucian","Keberanian","Keadilan","Persatuan"],1,"Warna merah melambangkan keberanian."],
-      ["satrya",19,"TWK","Negara Indonesia berbentuk...",["Serikat","Kerajaan","Kesatuan","Federasi"],2,"Indonesia adalah negara kesatuan (NKRI)."],
-      ["satrya",20,"TWK","Sumber hukum tertinggi di Indonesia adalah...",["UU","Perpres","UUD 1945","Perda"],2,"UUD 1945 adalah hukum dasar tertinggi."],
-      ["satrya",21,"TWK","Seorang siswa melihat hoaks yang memecah persatuan. Sikap terbaik adalah...",["Menyebarkan ulang","Diam saja","Mengklarifikasi dan tidak menyebarkan","Menyalahkan pihak lain"],2,"Sikap kritis dan bertanggung jawab sesuai nilai Pancasila."],
-      ["satrya",22,"TWK","Paskibraka membuat website untuk memudahkan pendaftaran pemuda. Hal ini mencerminkan...",["Individualisme","Kolaborasi dengan teknologi","Ketergantungan","Kompetisi bebas"],1,"Pemanfaatan teknologi untuk kemajuan bersama."],
-      ["satrya",23,"TWK","Perbedaan pendapat dalam rapat diselesaikan dengan musyawarah. Ini mencerminkan...",["Demokrasi Pancasila","Liberalisme","Otoriter","Anarkisme"],0,"Musyawarah adalah ciri khas demokrasi Pancasila."],
-      ["satrya",24,"TWK","Penggunaan teknologi untuk menyebarkan nilai kebangsaan menunjukkan...",["Kemunduran","Modernisasi positif","Globalisasi negatif","Individualisme"],1,"Teknologi dimanfaatkan secara positif untuk mendukung nilai kebangsaan."],
-      ["satrya",25,"TWK","Tokoh proklamator Indonesia adalah...",["Soekarno dan Hatta","Sudirman dan Hatta","Soekarno dan Sjahrir","Hatta dan Sudirman"],0,"Proklamasi dibacakan oleh Ir. Soekarno didampingi Drs. Mohammad Hatta."],
-      ["satrya",26,"TWK","Jumlah provinsi di Indonesia saat ini adalah...",["30","34","38","40"],2,"Indonesia memiliki 38 provinsi."],
-      ["satrya",27,"TWK","Simbol sila ke-2 Pancasila adalah...",["Bintang","Rantai","Pohon beringin","Padi dan kapas"],1,"Rantai melambangkan sila kedua (kemanusiaan)."],
-      ["satrya",28,"TWK","Negara Indonesia adalah negara...",["Monarki","Kesatuan","Federasi","Koloni"],1,"Indonesia berbentuk negara kesatuan."],
-      ["satrya",29,"TWK","Makna warna putih pada bendera adalah...",["Kekuatan","Kesucian","Kemakmuran","Keadilan"],1,"Warna putih melambangkan kesucian."],
-      ["satrya",30,"TWK","BPUPKI dibentuk pada masa pendudukan...",["Belanda","Jepang","Inggris","Portugis"],1,"BPUPKI dibentuk oleh pemerintah pendudukan Jepang."],
-      ["satrya",31,"TWK","Tujuan dibentuknya BPUPKI adalah...",["Menyusun dasar negara","Membentuk kabinet","Mengatur ekonomi","Menyusun militer"],0,"BPUPKI bertugas menyelidiki dan merumuskan persiapan kemerdekaan termasuk dasar negara."],
-      ["satrya",32,"TWK","Sumpah Pemuda terjadi pada tahun...",["1908","1928","1945","1935"],1,"Sumpah Pemuda dicetuskan pada 28 Oktober 1928."],
-      ["satrya",33,"TWK","Isi Sumpah Pemuda yang benar adalah...",["Satu tanah air, satu bangsa, satu bahasa","Satu negara, satu bangsa","Satu tanah air, satu bahasa","Satu bangsa saja"],0,"Tiga ikrar Sumpah Pemuda: satu tanah air, satu bangsa, dan satu bahasa Indonesia."],
-      ["satrya",34,"TWK","Pancasila sebagai pandangan hidup berarti...",["Digunakan saat upacara","Pedoman hidup sehari-hari","Digunakan saat ujian","Hanya untuk pemerintah"],1,"Pancasila menjadi pedoman sikap dan perilaku sehari-hari."],
-      ["satrya",35,"TWK","Seorang siswa membantu teman berbeda agama saat kesulitan. Ini mencerminkan...",["Sila pertama","Sila kedua","Sila ketiga","Sila keempat"],1,"Menghormati dan membantu sesama adalah nilai kemanusiaan (sila kedua)."],
-      ["satrya",36,"TWK","Paskibraka membuat aplikasi digital untuk edukasi nasionalisme. Hal ini menunjukkan...",["Ketergantungan teknologi","Kolaborasi dengan teknologi","Pengaruh luar","Individualisme"],1,"Pemanfaatan teknologi untuk tujuan kebangsaan positif."],
-      ["satrya",37,"TWK","Jika terjadi konflik antar daerah, sikap terbaik adalah...",["Membela daerah sendiri","Menghindar","Mencari solusi damai","Memperkeruh keadaan"],2,"Mencari solusi damai melalui musyawarah menjaga persatuan."],
-      ["satrya",38,"TWK","Penggunaan media sosial untuk menyebarkan nilai Pancasila adalah contoh...",["Kemajuan negatif","Modernisasi positif","Ketergantungan","Konsumtif"],1,"Media digital dimanfaatkan secara positif untuk nilai kebangsaan."],
-      ["satrya",39,"TWK","Seorang pelajar menolak ajakan tawuran demi menjaga nama baik sekolah. Ini menunjukkan...",["Nasionalisme","Individualisme","Liberalisme","Egoisme"],0,"Menjaga nama baik dan ketertiban merupakan wujud tanggung jawab kebangsaan."],
-      ["satrya",40,"TWK","Mahkamah Konstitusi berfungsi untuk...",["Membuat UU","Menguji UU","Mengadili presiden","Mengatur daerah"],1,"MK berwenang melakukan pengujian undang-undang (judicial review) terhadap UUD 1945."],
-      ["satrya",41,"TWK","Lembaga legislatif adalah...",["Presiden","DPR","MA","MK"],1,"DPR merupakan lembaga legislatif pembentuk undang-undang."],
-      ["satrya",42,"TWK","Bhinneka Tunggal Ika berarti...",["Berbeda tetapi sama","Berbeda-beda tetapi satu","Satu bangsa","Satu negara"],1,"Semboyan Bhinneka Tunggal Ika bermakna berbeda-beda tetapi tetap satu jua."],
-      ["satrya",43,"TWK","Generasi muda aktif membuat konten edukasi kebangsaan di internet. Ini mencerminkan...",["Kemunduran","Patriotisme modern","Globalisasi negatif","Individualisme"],1,"Bentuk cinta tanah air yang adaptif di era digital."],
-      ["satrya",44,"TWK","Mengutamakan kepentingan bangsa di atas pribadi adalah nilai...",["Individualisme","Nasionalisme","Kapitalisme","Liberalisme"],1,"Mengutamakan kepentingan bangsa adalah ciri utama nasionalisme."],
-      ["satrya",45,"TWK","Ukuran perbandingan bendera merah putih adalah...",["2:3","3:4","1:2","4:5"],0,"Standar perbandingan lebar dan panjang bendera Merah Putih adalah 2:3."],
-      ["satrya",46,"TWK","Formasi Paskibraka terdiri dari...",["17-8-45","10-20-30","8-17-45","5-10-15"],0,"Formasi resmi Paskibraka adalah 17-8-45."],
-      ["satrya",47,"TWK","Makna perisai lambang Paskibraka adalah...",["Kekuatan","Perlindungan","Keindahan","Persatuan"],1,"Perisai melambangkan kesiapan melindungi bangsa dan negara."],
-      ["satrya",48,"TWK","Dalam latihan Paskibraka, seorang anggota melihat rekannya sering melanggar aturan namun memiliki kemampuan fisik sangat baik. Jika kamu menjadi ketua tim, keputusan terbaik adalah...",["Membiarkan karena kemampuan fisiknya bagus","Menegur dan membina agar disiplin tanpa mengabaikan potensinya","Melaporkan dan mengeluarkan dari tim","Mengabaikan agar tidak menimbulkan konflik"],1,"Pemimpin harus tegas namun tetap membina; disiplin utama tetapi potensi tetap dikembangkan."],
-      ["satrya",49,"TWK","Saat seleksi berlangsung, kamu melihat peserta lain mendapat bantuan jawaban dari luar. Sikap paling tepat adalah...",["Ikut memanfaatkan situasi","Diam agar tidak terlibat","Melaporkan dengan cara yang bijak","Menegur langsung di depan umum"],2,"Integritas lebih penting dari hasil; melaporkan dengan bijak menjaga keadilan."],
-      ["satrya",50,"TWK","Seorang anggota tim merasa tidak percaya diri karena sering gagal dalam latihan. Sebagai rekan tim, tindakan terbaik adalah...",["Membiarkannya agar belajar sendiri","Menggantinya dengan anggota lain","Memberikan dukungan dan membantu latihan","Menyuruhnya keluar dari tim"],2,"Paskibraka menjunjung kebersamaan dan saling menguatkan mental tim."],
-      ["satrya",51,"TWK","Dalam kondisi tekanan tinggi saat seleksi, kamu merasa gugup dan hampir menyerah. Sikap terbaik adalah...",["Menghentikan usaha","Mengikuti perasaan","Mengendalikan diri dan tetap fokus","Menyalahkan keadaan"],2,"Ketangguhan mental (resilience) dan fokus adalah kunci saat menghadapi tekanan."],
-      ["satrya",52,"TWK","Seorang pemimpin tim hanya fokus pada hasil tanpa memperhatikan kondisi anggotanya. Dampak jangka panjang yang paling mungkin adalah...",["Tim semakin kuat","Anggota menjadi lebih disiplin","Turunnya moral dan kekompakan tim","Tidak ada dampak"],2,"Kepemimpinan tanpa empati melemahkan solidaritas tim."],
-      ["satrya",53,"TWK","Dalam upacara, terjadi kesalahan kecil dari anggota tim. Sebagai pemimpin, langkah terbaik adalah...",["Langsung memarahi di depan umum","Mengabaikan kesalahan","Mengevaluasi setelah kegiatan selesai","Mengganti anggota tersebut"],2,"Evaluasi dilakukan secara profesional setelah upacara selesai, bukan emosional di depan umum."],
-      ["satrya",54,"TWK","Jika kamu harus memilih antara kepentingan pribadi dan kepentingan tim dalam seleksi, maka...",["Memilih kepentingan pribadi","Memilih kepentingan tim","Mencari keuntungan pribadi","Menunda keputusan"],1,"Paskibraka mengutamakan kepentingan bersama di atas kepentingan individu."],
-      ["satrya",55,"TWK","Seorang peserta memiliki nilai tinggi namun sikap kurang baik. Dalam seleksi Paskibraka, keputusan terbaik adalah...",["Tetap meloloskan karena nilai tinggi","Meloloskan dengan syarat","Tidak meloloskan karena sikap adalah prioritas","Menunda keputusan"],2,"Pembentukan Paskibraka memprioritaskan karakter dan sikap selain nilai akademik."],
-      ["satrya",56,"TWK","Dalam situasi konflik antar anggota tim, peran kamu sebagai anggota adalah...",["Memihak salah satu","Menghindar","Menjadi penengah","Memperkeruh situasi"],2,"Menjadi penengah menunjukkan kedewasaan dan jiwa kepemimpinan."],
-      ["satrya",57,"TWK","Nilai utama yang harus dipegang seorang Paskibraka dalam setiap situasi sulit adalah...",["Keuntungan","Popularitas","Integritas","Kekuasaan"],2,"Integritas adalah fondasi utama Paskibraka."],
-      ["satrya",58,"TWK","Seorang siswa menolak bekerja sama dengan teman berbeda agama dalam tugas kelompok. Sikap tersebut bertentangan dengan nilai Pancasila terutama sila...",["Pertama","Kedua","Ketiga","Keempat"],0,"Sila pertama menekankan toleransi dan penghormatan antarumat beragama."],
-      ["satrya",59,"TWK","Dalam kehidupan sehari-hari, tindakan membantu teman tanpa membedakan latar belakang mencerminkan sila...",["Pertama","Kedua","Ketiga","Kelima"],1,"Sila kedua menekankan kemanusiaan yang adil dan beradab."],
-      ["satrya",60,"TWK","Ketika terjadi konflik antar kelompok di sekolah, sikap yang mencerminkan Pancasila adalah...",["Membela kelompok sendiri","Menghindari masalah","Mencari solusi bersama","Menyalahkan pihak lain"],2,"Musyawarah untuk solusi bersama menjaga persatuan."],
-      ["satrya",61,"TWK","Sikap mengutamakan kepentingan bangsa di atas kepentingan pribadi mencerminkan nilai sila...",["Kedua","Ketiga","Keempat","Kelima"],1,"Sila ketiga menekankan persatuan Indonesia."],
-      ["satrya",62,"TWK","Dalam musyawarah, keputusan diambil berdasarkan kesepakatan bersama. Hal ini merupakan implementasi sila...",["Kedua","Ketiga","Keempat","Kelima"],2,"Sila keempat menekankan musyawarah mufakat."],
-      ["satrya",63,"TWK","Seorang pemimpin yang adil dan tidak memihak mencerminkan nilai utama dari sila...",["Pertama","Ketiga","Keempat","Kelima"],3,"Sila kelima menekankan keadilan sosial bagi seluruh rakyat."],
-      ["satrya",64,"TWK","Tindakan menyebarkan hoaks yang dapat memecah belah bangsa bertentangan dengan nilai sila...",["Pertama dan kedua","Kedua dan ketiga","Ketiga dan keempat","Keempat dan kelima"],1,"Hoaks merusak nilai kemanusiaan (sila 2) dan persatuan bangsa (sila 3)."],
-      ["satrya",65,"TWK","Menghargai hasil keputusan bersama meskipun berbeda dengan pendapat pribadi menunjukkan sikap...",["Individualisme","Egoisme","Demokratis","Dominasi"],2,"Sikap demokratis merupakan inti sila keempat."],
-      ["satrya",66,"TWK","Ketimpangan sosial dalam masyarakat menunjukkan belum optimalnya penerapan sila...",["Pertama","Kedua","Ketiga","Kelima"],3,"Sila kelima menekankan keadilan sosial."],
-      ["satrya",67,"TWK","Menjaga kerukunan antar suku dan budaya merupakan implementasi utama dari sila...",["Pertama","Kedua","Ketiga","Keempat"],2,"Sila ketiga menekankan persatuan dalam keberagaman."],
-      ["satrya",68,"TWK","Pasukan Pengibar Bendera Pusaka (Paskibraka) pertama kali dibentuk pada tahun...",["1945","1946","1947","1950"],1,"Cikal bakal Paskibraka pertama kali dibentuk tahun 1946 atas gagasan Husein Mutahar."],
-      ["satrya",69,"TWK","Tokoh yang dikenal sebagai penggagas pembentukan Paskibraka adalah...",["Soekarno","Husein Mutahar","Soeharto","Ahmad Yani"],1,"Husein Mutahar (Mayor Laut) adalah penggagas lahirnya Paskibraka."],
-      ["satrya",70,"TWK","Tugas utama Paskibraka adalah...",["Mengamankan upacara","Mengibarkan dan menurunkan bendera pusaka","Memimpin upacara","Mengatur peserta upacara"],1,"Tugas utama Paskibraka adalah mengibarkan dan menurunkan duplikat bendera pusaka."],
-      ["satrya",71,"TWK","Jumlah anggota Paskibraka dalam satu tim formasi nasional adalah...",["17 orang","8 orang","45 orang","70 orang"],3,"Formasi lengkap terdiri dari 17 + 8 + 45 = 70 orang."],
-      ["satrya",72,"TWK","Makna angka 17-8-45 dalam Paskibraka adalah...",["Jumlah anggota tim","Tanggal kemerdekaan Indonesia","Jumlah provinsi","Kode latihan"],1,"Melambangkan tanggal Proklamasi Kemerdekaan RI: 17 Agustus 1945."],
-      ["satrya",73,"TWK","Peran Paskibraka tidak hanya saat upacara, tetapi juga sebagai...",["Panitia kegiatan","Duta Pancasila","Petugas keamanan","Pengatur acara"],1,"Purnapaskibraka berperan sebagai Duta Pancasila dalam kehidupan sehari-hari."],
-      ["satrya",74,"TWK","Sikap utama yang harus dimiliki oleh anggota Paskibraka adalah...",["Santai","Disiplin","Bebas","Santai tapi tegas"],1,"Disiplin adalah nilai karakter utama anggota Paskibraka."],
-      ["satrya",75,"TWK","Latihan baris-berbaris (PBB) dalam Paskibraka bertujuan untuk...",["Menambah kekuatan fisik saja","Melatih kekompakan dan kedisiplinan","Meningkatkan kecepatan","Melatih individu"],1,"PBB melatih kedisiplinan, kekompakan, dan kerja sama tim."],
+      // --- A. TWK 1–75 ---
+      ["a",1,"TWK","Siapa yang menetapkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945?",["Presiden","BPUPKI","PPKI","MPR","DPR"],2,"UUD 1945 ditetapkan oleh PPKI pada 18 Agustus 1945."],
+      ["a",2,"TWK","Dasar negara Indonesia adalah...",["UUD 1945","Pancasila","NKRI","Bhinneka Tunggal Ika"],1,"Pancasila merupakan dasar negara Indonesia."],
+      ["a",3,"TWK","Sila pertama Pancasila adalah...",["Kemanusiaan yang adil dan beradab","Ketuhanan Yang Maha Esa","Persatuan Indonesia","Keadilan sosial"],1,"Sila pertama berbunyi Ketuhanan Yang Maha Esa."],
+      ["a",4,"TWK","Bendera Indonesia terdiri dari warna...",["Merah dan putih","Merah dan biru","Putih dan biru","Merah dan kuning"],0,"Bendera Indonesia berwarna merah dan putih."],
+      ["a",5,"TWK","Tanggal Proklamasi Kemerdekaan Indonesia adalah...",["1 Juni 1945","17 Agustus 1945","18 Agustus 1945","28 Oktober 1928"],1,"Indonesia merdeka pada 17 Agustus 1945."],
+      ["a",6,"TWK","Semboyan negara Indonesia adalah...",["NKRI Harga Mati","Bhinneka Tunggal Ika","Garuda Pancasila","Indonesia Raya"],1,"Semboyan negara adalah Bhinneka Tunggal Ika."],
+      ["a",7,"TWK","Lagu kebangsaan Indonesia adalah...",["Tanah Airku","Indonesia Raya","Bagimu Negeri","Garuda Pancasila"],1,"Indonesia Raya adalah lagu kebangsaan Indonesia."],
+      ["a",8,"TWK","Jumlah sila dalam Pancasila adalah...",["3","4","5","6"],2,"Pancasila terdiri dari 5 sila."],
+      ["a",9,"TWK","Simbol negara Indonesia adalah...",["Harimau","Garuda","Elang","Rajawali"],1,"Lambang negara Indonesia adalah Garuda Pancasila."],
+      ["a",10,"TWK","Bahasa resmi negara Indonesia adalah...",["Jawa","Sunda","Indonesia","Melayu"],2,"Bahasa Indonesia adalah bahasa resmi negara."],
+      ["a",11,"TWK","Pancasila disahkan pada tanggal...",["1 Juni 1945","17 Agustus 1945","18 Agustus 1945","22 Juni 1945"],2,"Pancasila disahkan oleh PPKI pada 18 Agustus 1945."],
+      ["a",12,"TWK","UUD 1945 ditetapkan oleh...",["BPUPKI","PPKI","Presiden","DPR"],1,"UUD 1945 ditetapkan oleh PPKI."],
+      ["a",13,"TWK","Makna persatuan dalam sila ketiga adalah...",["Mengutamakan individu","Mengutamakan golongan","Menjaga keutuhan bangsa","Mengutamakan kekuasaan"],2,"Persatuan berarti menjaga keutuhan bangsa."],
+      ["a",14,"TWK","Contoh sikap sesuai sila kedua adalah...",["Gotong royong","Menghormati hak orang lain","Musyawarah","Kerja keras"],1,"Sila kedua berkaitan dengan nilai kemanusiaan dan penghormatan hak sesama."],
+      ["a",15,"TWK","Tujuan negara Indonesia terdapat dalam...",["Batang tubuh UUD","Pembukaan UUD 1945","Penjelasan UUD","Pancasila"],1,"Tujuan negara tercantum dalam Pembukaan UUD 1945 alinea keempat."],
+      ["a",16,"TWK","Nilai musyawarah terdapat dalam sila...",["1","2","3","4"],3,"Sila keempat mengandung nilai musyawarah mufakat."],
+      ["a",17,"TWK","Peran warga negara dalam menjaga persatuan adalah...",["Menyebarkan hoaks","Menghargai perbedaan","Membenci kelompok lain","Mengutamakan ego"],1,"Persatuan dijaga melalui toleransi dan menghargai perbedaan."],
+      ["a",18,"TWK","Makna warna merah pada bendera Indonesia adalah...",["Kesucian","Keberanian","Keadilan","Persatuan"],1,"Warna merah melambangkan keberanian."],
+      ["a",19,"TWK","Negara Indonesia berbentuk...",["Serikat","Kerajaan","Kesatuan","Federasi"],2,"Indonesia adalah negara kesatuan (NKRI)."],
+      ["a",20,"TWK","Sumber hukum tertinggi di Indonesia adalah...",["UU","Perpres","UUD 1945","Perda"],2,"UUD 1945 adalah hukum dasar tertinggi."],
+      ["a",21,"TWK","Seorang siswa melihat hoaks yang memecah persatuan. Sikap terbaik adalah...",["Menyebarkan ulang","Diam saja","Mengklarifikasi dan tidak menyebarkan","Menyalahkan pihak lain"],2,"Sikap kritis dan bertanggung jawab sesuai nilai Pancasila."],
+      ["a",22,"TWK","Paskibraka membuat website untuk memudahkan pendaftaran pemuda. Hal ini mencerminkan...",["Individualisme","Kolaborasi dengan teknologi","Ketergantungan","Kompetisi bebas"],1,"Pemanfaatan teknologi untuk kemajuan bersama."],
+      ["a",23,"TWK","Perbedaan pendapat dalam rapat diselesaikan dengan musyawarah. Ini mencerminkan...",["Demokrasi Pancasila","Liberalisme","Otoriter","Anarkisme"],0,"Musyawarah adalah ciri khas demokrasi Pancasila."],
+      ["a",24,"TWK","Penggunaan teknologi untuk menyebarkan nilai kebangsaan menunjukkan...",["Kemunduran","Modernisasi positif","Globalisasi negatif","Individualisme"],1,"Teknologi dimanfaatkan secara positif untuk mendukung nilai kebangsaan."],
+      ["a",25,"TWK","Tokoh proklamator Indonesia adalah...",["Soekarno dan Hatta","Sudirman dan Hatta","Soekarno dan Sjahrir","Hatta dan Sudirman"],0,"Proklamasi dibacakan oleh Ir. Soekarno didampingi Drs. Mohammad Hatta."],
+      ["a",26,"TWK","Jumlah provinsi di Indonesia saat ini adalah...",["30","34","38","40"],2,"Indonesia memiliki 38 provinsi."],
+      ["a",27,"TWK","Simbol sila ke-2 Pancasila adalah...",["Bintang","Rantai","Pohon beringin","Padi dan kapas"],1,"Rantai melambangkan sila kedua (kemanusiaan)."],
+      ["a",28,"TWK","Negara Indonesia adalah negara...",["Monarki","Kesatuan","Federasi","Koloni"],1,"Indonesia berbentuk negara kesatuan."],
+      ["a",29,"TWK","Makna warna putih pada bendera adalah...",["Kekuatan","Kesucian","Kemakmuran","Keadilan"],1,"Warna putih melambangkan kesucian."],
+      ["a",30,"TWK","BPUPKI dibentuk pada masa pendudukan...",["Belanda","Jepang","Inggris","Portugis"],1,"BPUPKI dibentuk oleh pemerintah pendudukan Jepang."],
+      ["a",31,"TWK","Tujuan dibentuknya BPUPKI adalah...",["Menyusun dasar negara","Membentuk kabinet","Mengatur ekonomi","Menyusun militer"],0,"BPUPKI bertugas menyelidiki dan merumuskan persiapan kemerdekaan termasuk dasar negara."],
+      ["a",32,"TWK","Sumpah Pemuda terjadi pada tahun...",["1908","1928","1945","1935"],1,"Sumpah Pemuda dicetuskan pada 28 Oktober 1928."],
+      ["a",33,"TWK","Isi Sumpah Pemuda yang benar adalah...",["Satu tanah air, satu bangsa, satu bahasa","Satu negara, satu bangsa","Satu tanah air, satu bahasa","Satu bangsa saja"],0,"Tiga ikrar Sumpah Pemuda: satu tanah air, satu bangsa, dan satu bahasa Indonesia."],
+      ["a",34,"TWK","Pancasila sebagai pandangan hidup berarti...",["Digunakan saat upacara","Pedoman hidup sehari-hari","Digunakan saat ujian","Hanya untuk pemerintah"],1,"Pancasila menjadi pedoman sikap dan perilaku sehari-hari."],
+      ["a",35,"TWK","Seorang siswa membantu teman berbeda agama saat kesulitan. Ini mencerminkan...",["Sila pertama","Sila kedua","Sila ketiga","Sila keempat"],1,"Menghormati dan membantu sesama adalah nilai kemanusiaan (sila kedua)."],
+      ["a",36,"TWK","Paskibraka membuat aplikasi digital untuk edukasi nasionalisme. Hal ini menunjukkan...",["Ketergantungan teknologi","Kolaborasi dengan teknologi","Pengaruh luar","Individualisme"],1,"Pemanfaatan teknologi untuk tujuan kebangsaan positif."],
+      ["a",37,"TWK","Jika terjadi konflik antar daerah, sikap terbaik adalah...",["Membela daerah sendiri","Menghindar","Mencari solusi damai","Memperkeruh keadaan"],2,"Mencari solusi damai melalui musyawarah menjaga persatuan."],
+      ["a",38,"TWK","Penggunaan media sosial untuk menyebarkan nilai Pancasila adalah contoh...",["Kemajuan negatif","Modernisasi positif","Ketergantungan","Konsumtif"],1,"Media digital dimanfaatkan secara positif untuk nilai kebangsaan."],
+      ["a",39,"TWK","Seorang pelajar menolak ajakan tawuran demi menjaga nama baik sekolah. Ini menunjukkan...",["Nasionalisme","Individualisme","Liberalisme","Egoisme"],0,"Menjaga nama baik dan ketertiban merupakan wujud tanggung jawab kebangsaan."],
+      ["a",40,"TWK","Mahkamah Konstitusi berfungsi untuk...",["Membuat UU","Menguji UU","Mengadili presiden","Mengatur daerah"],1,"MK berwenang melakukan pengujian undang-undang (judicial review) terhadap UUD 1945."],
+      ["a",41,"TWK","Lembaga legislatif adalah...",["Presiden","DPR","MA","MK"],1,"DPR merupakan lembaga legislatif pembentuk undang-undang."],
+      ["a",42,"TWK","Bhinneka Tunggal Ika berarti...",["Berbeda tetapi sama","Berbeda-beda tetapi satu","Satu bangsa","Satu negara"],1,"Semboyan Bhinneka Tunggal Ika bermakna berbeda-beda tetapi tetap satu jua."],
+      ["a",43,"TWK","Generasi muda aktif membuat konten edukasi kebangsaan di internet. Ini mencerminkan...",["Kemunduran","Patriotisme modern","Globalisasi negatif","Individualisme"],1,"Bentuk cinta tanah air yang adaptif di era digital."],
+      ["a",44,"TWK","Mengutamakan kepentingan bangsa di atas pribadi adalah nilai...",["Individualisme","Nasionalisme","Kapitalisme","Liberalisme"],1,"Mengutamakan kepentingan bangsa adalah ciri utama nasionalisme."],
+      ["a",45,"TWK","Ukuran perbandingan bendera merah putih adalah...",["2:3","3:4","1:2","4:5"],0,"Standar perbandingan lebar dan panjang bendera Merah Putih adalah 2:3."],
+      ["a",46,"TWK","Formasi Paskibraka terdiri dari...",["17-8-45","10-20-30","8-17-45","5-10-15"],0,"Formasi resmi Paskibraka adalah 17-8-45."],
+      ["a",47,"TWK","Makna perisai lambang Paskibraka adalah...",["Kekuatan","Perlindungan","Keindahan","Persatuan"],1,"Perisai melambangkan kesiapan melindungi bangsa dan negara."],
+      ["a",48,"TWK","Dalam latihan Paskibraka, seorang anggota melihat rekannya sering melanggar aturan namun memiliki kemampuan fisik sangat baik. Jika kamu menjadi ketua tim, keputusan terbaik adalah...",["Membiarkan karena kemampuan fisiknya bagus","Menegur dan membina agar disiplin tanpa mengabaikan potensinya","Melaporkan dan mengeluarkan dari tim","Mengabaikan agar tidak menimbulkan konflik"],1,"Pemimpin harus tegas namun tetap membina; disiplin utama tetapi potensi tetap dikembangkan."],
+      ["a",49,"TWK","Saat seleksi berlangsung, kamu melihat peserta lain mendapat bantuan jawaban dari luar. Sikap paling tepat adalah...",["Ikut memanfaatkan situasi","Diam agar tidak terlibat","Melaporkan dengan cara yang bijak","Menegur langsung di depan umum"],2,"Integritas lebih penting dari hasil; melaporkan dengan bijak menjaga keadilan."],
+      ["a",50,"TWK","Seorang anggota tim merasa tidak percaya diri karena sering gagal dalam latihan. Sebagai rekan tim, tindakan terbaik adalah...",["Membiarkannya agar belajar sendiri","Menggantinya dengan anggota lain","Memberikan dukungan dan membantu latihan","Menyuruhnya keluar dari tim"],2,"Paskibraka menjunjung kebersamaan dan saling menguatkan mental tim."],
+      ["a",51,"TWK","Dalam kondisi tekanan tinggi saat seleksi, kamu merasa gugup dan hampir menyerah. Sikap terbaik adalah...",["Menghentikan usaha","Mengikuti perasaan","Mengendalikan diri dan tetap fokus","Menyalahkan keadaan"],2,"Ketangguhan mental (resilience) dan fokus adalah kunci saat menghadapi tekanan."],
+      ["a",52,"TWK","Seorang pemimpin tim hanya fokus pada hasil tanpa memperhatikan kondisi anggotanya. Dampak jangka panjang yang paling mungkin adalah...",["Tim semakin kuat","Anggota menjadi lebih disiplin","Turunnya moral dan kekompakan tim","Tidak ada dampak"],2,"Kepemimpinan tanpa empati melemahkan solidaritas tim."],
+      ["a",53,"TWK","Dalam upacara, terjadi kesalahan kecil dari anggota tim. Sebagai pemimpin, langkah terbaik adalah...",["Langsung memarahi di depan umum","Mengabaikan kesalahan","Mengevaluasi setelah kegiatan selesai","Mengganti anggota tersebut"],2,"Evaluasi dilakukan secara profesional setelah upacara selesai, bukan emosional di depan umum."],
+      ["a",54,"TWK","Jika kamu harus memilih antara kepentingan pribadi dan kepentingan tim dalam seleksi, maka...",["Memilih kepentingan pribadi","Memilih kepentingan tim","Mencari keuntungan pribadi","Menunda keputusan"],1,"Paskibraka mengutamakan kepentingan bersama di atas kepentingan individu."],
+      ["a",55,"TWK","Seorang peserta memiliki nilai tinggi namun sikap kurang baik. Dalam seleksi Paskibraka, keputusan terbaik adalah...",["Tetap meloloskan karena nilai tinggi","Meloloskan dengan syarat","Tidak meloloskan karena sikap adalah prioritas","Menunda keputusan"],2,"Pembentukan Paskibraka memprioritaskan karakter dan sikap selain nilai akademik."],
+      ["a",56,"TWK","Dalam situasi konflik antar anggota tim, peran kamu sebagai anggota adalah...",["Memihak salah satu","Menghindar","Menjadi penengah","Memperkeruh situasi"],2,"Menjadi penengah menunjukkan kedewasaan dan jiwa kepemimpinan."],
+      ["a",57,"TWK","Nilai utama yang harus dipegang seorang Paskibraka dalam setiap situasi sulit adalah...",["Keuntungan","Popularitas","Integritas","Kekuasaan"],2,"Integritas adalah fondasi utama Paskibraka."],
+      ["a",58,"TWK","Seorang siswa menolak bekerja sama dengan teman berbeda agama dalam tugas kelompok. Sikap tersebut bertentangan dengan nilai Pancasila terutama sila...",["Pertama","Kedua","Ketiga","Keempat"],0,"Sila pertama menekankan toleransi dan penghormatan antarumat beragama."],
+      ["a",59,"TWK","Dalam kehidupan sehari-hari, tindakan membantu teman tanpa membedakan latar belakang mencerminkan sila...",["Pertama","Kedua","Ketiga","Kelima"],1,"Sila kedua menekankan kemanusiaan yang adil dan beradab."],
+      ["a",60,"TWK","Ketika terjadi konflik antar kelompok di sekolah, sikap yang mencerminkan Pancasila adalah...",["Membela kelompok sendiri","Menghindari masalah","Mencari solusi bersama","Menyalahkan pihak lain"],2,"Musyawarah untuk solusi bersama menjaga persatuan."],
+      ["a",61,"TWK","Sikap mengutamakan kepentingan bangsa di atas kepentingan pribadi mencerminkan nilai sila...",["Kedua","Ketiga","Keempat","Kelima"],1,"Sila ketiga menekankan persatuan Indonesia."],
+      ["a",62,"TWK","Dalam musyawarah, keputusan diambil berdasarkan kesepakatan bersama. Hal ini merupakan implementasi sila...",["Kedua","Ketiga","Keempat","Kelima"],2,"Sila keempat menekankan musyawarah mufakat."],
+      ["a",63,"TWK","Seorang pemimpin yang adil dan tidak memihak mencerminkan nilai utama dari sila...",["Pertama","Ketiga","Keempat","Kelima"],3,"Sila kelima menekankan keadilan sosial bagi seluruh rakyat."],
+      ["a",64,"TWK","Tindakan menyebarkan hoaks yang dapat memecah belah bangsa bertentangan dengan nilai sila...",["Pertama dan kedua","Kedua dan ketiga","Ketiga dan keempat","Keempat dan kelima"],1,"Hoaks merusak nilai kemanusiaan (sila 2) dan persatuan bangsa (sila 3)."],
+      ["a",65,"TWK","Menghargai hasil keputusan bersama meskipun berbeda dengan pendapat pribadi menunjukkan sikap...",["Individualisme","Egoisme","Demokratis","Dominasi"],2,"Sikap demokratis merupakan inti sila keempat."],
+      ["a",66,"TWK","Ketimpangan sosial dalam masyarakat menunjukkan belum optimalnya penerapan sila...",["Pertama","Kedua","Ketiga","Kelima"],3,"Sila kelima menekankan keadilan sosial."],
+      ["a",67,"TWK","Menjaga kerukunan antar suku dan budaya merupakan implementasi utama dari sila...",["Pertama","Kedua","Ketiga","Keempat"],2,"Sila ketiga menekankan persatuan dalam keberagaman."],
+      ["a",68,"TWK","Pasukan Pengibar Bendera Pusaka (Paskibraka) pertama kali dibentuk pada tahun...",["1945","1946","1947","1950"],1,"Cikal bakal Paskibraka pertama kali dibentuk tahun 1946 atas gagasan Husein Mutahar."],
+      ["a",69,"TWK","Tokoh yang dikenal sebagai penggagas pembentukan Paskibraka adalah...",["Soekarno","Husein Mutahar","Soeharto","Ahmad Yani"],1,"Husein Mutahar (Mayor Laut) adalah penggagas lahirnya Paskibraka."],
+      ["a",70,"TWK","Tugas utama Paskibraka adalah...",["Mengamankan upacara","Mengibarkan dan menurunkan bendera pusaka","Memimpin upacara","Mengatur peserta upacara"],1,"Tugas utama Paskibraka adalah mengibarkan dan menurunkan duplikat bendera pusaka."],
+      ["a",71,"TWK","Jumlah anggota Paskibraka dalam satu tim formasi nasional adalah...",["17 orang","8 orang","45 orang","70 orang"],3,"Formasi lengkap terdiri dari 17 + 8 + 45 = 70 orang."],
+      ["a",72,"TWK","Makna angka 17-8-45 dalam Paskibraka adalah...",["Jumlah anggota tim","Tanggal kemerdekaan Indonesia","Jumlah provinsi","Kode latihan"],1,"Melambangkan tanggal Proklamasi Kemerdekaan RI: 17 Agustus 1945."],
+      ["a",73,"TWK","Peran Paskibraka tidak hanya saat upacara, tetapi juga sebagai...",["Panitia kegiatan","Duta Pancasila","Petugas keamanan","Pengatur acara"],1,"Purnapaskibraka berperan sebagai Duta Pancasila dalam kehidupan sehari-hari."],
+      ["a",74,"TWK","Sikap utama yang harus dimiliki oleh anggota Paskibraka adalah...",["Santai","Disiplin","Bebas","Santai tapi tegas"],1,"Disiplin adalah nilai karakter utama anggota Paskibraka."],
+      ["a",75,"TWK","Latihan baris-berbaris (PBB) dalam Paskibraka bertujuan untuk...",["Menambah kekuatan fisik saja","Melatih kekompakan dan kedisiplinan","Meningkatkan kecepatan","Melatih individu"],1,"PBB melatih kedisiplinan, kekompakan, dan kerja sama tim."],
 
-      // --- B. MODUL satrya.app (2026) — TIU 76–150 ---
-      ["satrya",76,"TIU","5x - 7 = 18. Nilai x adalah...",["4","7","5","6"],2,"5x = 18 + 7 = 25, sehingga x = 25 / 5 = 5."],
-      ["satrya",77,"TIU","Ibu Kota Provinsi Sulawesi Tengah adalah...",["Palu","Manado","Makassar","Flores"],0,"Ibu kota Provinsi Sulawesi Tengah adalah Palu."],
-      ["satrya",78,"TIU","Ibu Kota Provinsi Sulawesi Tenggara adalah...",["Manado","Kendari","Lombok","Makassar"],1,"Ibu kota Provinsi Sulawesi Tenggara adalah Kendari."],
-      ["satrya",79,"TIU","Jika 5/8 dari suatu bilangan adalah 50, berapakah bilangan tersebut?",["60","65","70","80"],3,"(5/8) × n = 50 → n = 50 × 8 / 5 = 80."],
-      ["satrya",80,"TIU","Revolusi Industri pertama kali terjadi di negara...",["Inggris","Jerman","Prancis","Amerika Serikat"],0,"Revolusi Industri pertama dimulai di Inggris (Britania Raya) sekitar 1750–1760 dengan penemuan mesin uap."],
-      ["satrya",81,"TIU","Ibu kota negara Amerika Serikat adalah...",["New York","Washington, D.C.","Los Angeles","Chicago"],1,"Ibu kota Amerika Serikat adalah Washington, D.C."],
-      ["satrya",82,"TIU","Gunung tertinggi di Pulau Sumatera adalah...",["Gunung Rinjani","Gunung Salak","Gunung Kerinci","Gunung Marapi"],2,"Gunung Kerinci (3.805 mdpl) adalah gunung tertinggi di Pulau Sumatera."],
-      ["satrya",83,"TIU","Jika hari ini adalah hari Senin, maka 10 hari yang akan datang adalah hari...",["Selasa","Rabu","Kamis","Jumat"],2,"10 mod 7 = 3; 3 hari setelah Senin adalah Kamis."],
-      ["satrya",84,"TIU","Harga 5 buku adalah Rp40.000. Jika harga per buku sama, maka harga 8 buku adalah...",["Rp56.000","Rp60.000","Rp64.000","Rp72.000"],2,"Harga 1 buku = 40.000 / 5 = Rp8.000; harga 8 buku = 8 × 8.000 = Rp64.000."],
-      ["satrya",85,"TIU","Ibu kota Provinsi Nusa Tenggara Timur (NTT) adalah...",["Kupang","Mataram","Ambon","Lombok"],0,"Ibu kota Provinsi NTT adalah Kupang."],
-      ["satrya",86,"TIU","Jika 3x + 6 = 21, maka nilai x adalah...",["3","4","5","6"],2,"3x = 21 - 6 = 15, sehingga x = 5."],
-      ["satrya",87,"TIU","Ibukota negara Indonesia adalah...",["Bandung","Surabaya","Jakarta","Medan"],2,"Ibukota negara Indonesia adalah Jakarta (sesuai kunci modul)."],
-      ["satrya",88,"TIU","Ibukota Provinsi Jawa Tengah adalah...",["Semarang","Solo","Magelang","Tegal"],0,"Ibukota Provinsi Jawa Tengah adalah Semarang."],
-      ["satrya",89,"TIU","Kalimantan Barat termasuk zona waktu...",["WIB","WITA","WIT","UTC"],0,"Kalimantan Barat termasuk zona Waktu Indonesia Barat (WIB)."],
-      ["satrya",90,"TIU","2, 4, 6, 8, ...",["9","10","11","12"],1,"Pola bilangan genap bertambah +2 → 8 + 2 = 10."],
-      ["satrya",91,"TIU","Fibonacci: 1, 1, 2, 3, 5, ...",["6","7","8","9"],2,"Jumlah dua suku sebelumnya: 3 + 5 = 8."],
-      ["satrya",92,"TIU","Yang bukan Pahlawan Revolusi adalah...",["Ahmad Yani","Pierre Tendean","Sudirman","Sutoyo"],2,"Jenderal Sudirman bukan korban G30S/PKI (Pahlawan Revolusi)."],
-      ["satrya",93,"TIU","Jika 4x = 20, maka x = ...",["3","4","5","6"],2,"x = 20 / 4 = 5."],
-      ["satrya",94,"TIU","Ibukota Sulawesi Utara adalah...",["Manado","Gorontalo","Bitung","Tomohon"],0,"Ibukota Sulawesi Utara adalah Manado."],
-      ["satrya",95,"TIU","Keliling persegi dengan sisi 5 cm adalah...",["10","15","20","25"],2,"Keliling = 4 × sisi = 4 × 5 = 20 cm."],
-      ["satrya",96,"TIU","3, 6, 12, 24, ...",["36","40","48","60"],2,"Pola dikali 2 → 24 × 2 = 48."],
-      ["satrya",97,"TIU","5, 10, 20, 40, ...",["50","60","70","80"],3,"Pola dikali 2 → 40 × 2 = 80."],
-      ["satrya",98,"TIU","Ibukota NTT adalah...",["Kupang","Ende","Maumere","Atambua"],0,"Ibukota NTT adalah Kupang."],
-      ["satrya",99,"TIU","7, 14, 28, 56, ...",["64","96","112","120"],2,"Pola dikali 2 → 56 × 2 = 112."],
-      ["satrya",100,"TIU","Jika 2x + 6 = 14, maka x = ...",["2","3","4","5"],2,"2x = 8, sehingga x = 4."],
-      ["satrya",101,"TIU","Papua Barat termasuk zona waktu...",["WIB","WITA","WIT","UTC"],2,"Papua Barat berada di zona Waktu Indonesia Timur (WIT)."],
-      ["satrya",102,"TIU","Deret: 2, 5, 10, 17, ...",["24","26","28","30"],1,"Selisih bertambah ganjil (+3, +5, +7, +9) → 17 + 9 = 26."],
-      ["satrya",103,"TIU","Luas persegi panjang ukuran 4 × 6 adalah...",["20","22","24","26"],2,"Luas = 4 × 6 = 24."],
-      ["satrya",104,"TIU","Fibonacci: 2, 3, 5, 8, ...",["10","11","12","13"],3,"Jumlah dua suku sebelumnya: 5 + 8 = 13."],
-      ["satrya",105,"TIU","Ibukota Sumatera Selatan adalah...",["Palembang","Jambi","Bengkulu","Lampung"],0,"Ibukota Sumatera Selatan adalah Palembang."],
-      ["satrya",106,"TIU","Deret: 4, 9, 16, 25, ...",["30","34","36","40"],2,"Pola bilangan kuadrat (2², 3², 4², 5², 6²) → 36."],
-      ["satrya",107,"TIU","Jika 3x - 6 = 9, maka x = ...",["3","4","5","6"],2,"3x = 15, sehingga x = 5."],
-      ["satrya",108,"TIU","Ibukota Papua adalah...",["Jayapura","Timika","Merauke","Biak"],0,"Ibukota Papua adalah Jayapura."],
-      ["satrya",109,"TIU","Deret: 1, 4, 9, 16, ...",["20","25","30","36"],1,"Pola bilangan kuadrat (1², 2², 3², 4², 5²) → 25."],
-      ["satrya",110,"TIU","Jika 5x + 10 = 35, maka x = ...",["3","4","5","6"],2,"5x = 25, sehingga x = 5."],
-      ["satrya",111,"TIU","Ibukota Kalimantan Selatan adalah...",["Banjarbaru","Banjarmasin","Pontianak","Palangkaraya"],0,"Ibukota Kalimantan Selatan resmi dipindahkan ke Banjarbaru."],
-      ["satrya",112,"TIU","Deret: 3, 9, 27, ...",["54","81","90","100"],1,"Pola dikali 3 → 27 × 3 = 81."],
-      ["satrya",113,"TIU","Volume kubus dengan sisi 3 adalah...",["9","18","27","36"],2,"Volume = 3³ = 27."],
-      ["satrya",114,"TIU","Ibukota Kalimantan Tengah adalah...",["Palangkaraya","Sampit","Pangkalanbun","Buntok"],0,"Ibukota Kalimantan Tengah adalah Palangkaraya."],
-      ["satrya",115,"TIU","Jika 6x = 48, maka x = ...",["6","7","8","9"],2,"x = 48 / 6 = 8."],
-      ["satrya",116,"TIU","Ibukota Riau adalah...",["Pekanbaru","Dumai","Siak","Bengkalis"],0,"Ibukota Riau adalah Pekanbaru."],
-      ["satrya",117,"TIU","Deret: 10, 20, 30, ...",["35","40","45","50"],1,"Pola +10 → 30 + 10 = 40."],
-      ["satrya",118,"TIU","Deret: 2, 6, 7, 21, 22, ...",["60","66","70","72"],1,"Pola bergantian ×3, +1 → 22 × 3 = 66."],
-      ["satrya",119,"TIU","Ibukota NTB adalah...",["Mataram","Bima","Dompu","Sumbawa"],0,"Ibukota Nusa Tenggara Barat (NTB) adalah Mataram."],
-      ["satrya",120,"TIU","Jika x² = 49, maka x = ...",["5","6","7","8"],2,"√49 = 7."],
-      ["satrya",121,"TIU","Ibukota Gorontalo adalah...",["Gorontalo","Limboto","Tilamuta","Bone"],0,"Ibukota Provinsi Gorontalo adalah Kota Gorontalo."],
-      ["satrya",122,"TIU","Sinonim dari kata 'Integritas' adalah...",["Kejujuran","Keberanian","Kepintaran","Kekuatan"],0,"Integritas berkaitan dengan kejujuran dan konsistensi nilai."],
-      ["satrya",123,"TIU","Antonim dari kata 'Optimis' adalah...",["Pesimis","Semangat","Yakin","Percaya"],0,"Lawan kata optimis adalah pesimis."],
-      ["satrya",124,"TIU","Jika 3x + 6 = 18, maka nilai x adalah...",["2","3","4","6"],2,"3x = 12, sehingga x = 4."],
-      ["satrya",125,"TIU","Deret angka: 2, 4, 8, 16, ...",["18","24","32","30"],2,"Pola dikali 2 → 16 × 2 = 32."],
-      ["satrya",126,"TIU","Semua anggota tim disiplin. Andi adalah anggota tim. Maka...",["Andi tidak disiplin","Andi mungkin disiplin","Andi pasti disiplin","Tidak bisa disimpulkan"],2,"Silogisme: semua anggota tim disiplin, Andi anggota tim → Andi pasti disiplin."],
-      ["satrya",127,"TIU","Analogi: Buku : Membaca = Pisau : ...",["Menulis","Memotong","Makan","Menggambar"],1,"Buku digunakan untuk membaca; pisau digunakan untuk memotong."],
-      ["satrya",128,"TIU","Jika 5 orang dapat menyelesaikan pekerjaan dalam 10 hari, maka 10 orang akan menyelesaikan dalam...",["5 hari","10 hari","20 hari","2 hari"],0,"Perbandingan berbalik nilai: (5 × 10) / 10 = 5 hari."],
-      ["satrya",129,"TIU","Deret angka: 3, 6, 11, 18, ...",["25","27","29","30"],1,"Selisih +3, +5, +7, +9 → 18 + 9 = 27."],
-      ["satrya",130,"TIU","Sinonim dari kata 'Efisien' adalah...",["Cepat","Tepat guna","Kuat","Besar"],1,"Efisien berarti tepat guna dan tidak boros."],
-      ["satrya",131,"TIU","Jika semua A adalah B dan sebagian B adalah C, maka...",["Semua A adalah C","Sebagian A adalah C","Tidak dapat disimpulkan","Semua C adalah A"],2,"Tidak cukup informasi untuk memastikan hubungan antara A dan C."],
-      ["satrya",132,"TIU","Jika 2x = 8 dan y = x + 3, maka nilai y adalah...",["5","6","7","8"],2,"x = 4, maka y = 4 + 3 = 7."],
-      ["satrya",133,"TIU","Semua siswa rajin belajar. Budi tidak rajin belajar. Maka...",["Budi siswa","Budi bukan siswa","Budi rajin","Tidak dapat disimpulkan"],1,"Kontraposisi: jika tidak rajin belajar maka bukan siswa."],
-      ["satrya",134,"TIU","Antonim dari 'Kompleks' adalah...",["Rumit","Sederhana","Sulit","Besar"],1,"Lawan kata kompleks adalah sederhana."],
-      ["satrya",135,"TIU","Jika harga 1 buku Rp5.000, maka harga 12 buku adalah...",["50.000","60.000","65.000","70.000"],1,"12 × 5.000 = Rp60.000."],
-      ["satrya",136,"TIU","Semua P adalah Q. Semua Q adalah R. Maka...",["Semua P adalah R","Sebagian P adalah R","Tidak ada hubungan","Semua R adalah P"],0,"Silogisme berantai: P ⊂ Q ⊂ R → semua P adalah R."],
-      ["satrya",137,"TIU","Jika A lebih tinggi dari B, dan B lebih tinggi dari C, maka...",["C lebih tinggi dari A","A lebih tinggi dari C","B paling tinggi","Tidak bisa ditentukan"],1,"A > B > C, sehingga A lebih tinggi dari C."],
-      ["satrya",138,"TIU","Jika 3x + 5 = 20, maka nilai x adalah...",["3","4","5","6"],2,"3x = 15, sehingga x = 5."],
-      ["satrya",139,"TIU","Semua siswa rajin belajar. Andi adalah siswa. Maka...",["Andi malas belajar","Andi rajin belajar","Andi tidak diketahui","Andi bukan siswa"],1,"Silogisme langsung: Andi termasuk siswa yang rajin belajar."],
-      ["satrya",140,"TIU","Jika 5 orang dapat menyelesaikan pekerjaan dalam 10 hari, maka 10 orang menyelesaikan dalam...",["2 hari","5 hari","10 hari","20 hari"],1,"Perbandingan berbalik nilai: (5 × 10) / 10 = 5 hari."],
-      ["satrya",141,"TIU","Sinonim dari kata 'akurat' adalah...",["Tepat","Salah","Lambat","Buruk"],0,"Akurat bersinonim dengan tepat atau saksama."],
-      ["satrya",142,"TIU","Antonim dari 'optimis' adalah...",["Semangat","Pesimis","Berani","Percaya"],1,"Lawan kata optimis adalah pesimis."],
-      ["satrya",143,"TIU","2, 4, 8, 16, ...",["24","30","32","36"],2,"Pola dikali 2 → 16 × 2 = 32."],
-      ["satrya",144,"TIU","Jika semua A adalah B dan semua B adalah C, maka...",["Semua A adalah C","Semua C adalah A","Sebagian A bukan C","Tidak bisa ditentukan"],0,"Logika transitif: semua A pasti termasuk C."],
-      ["satrya",145,"TIU","Harga sebuah buku Rp20.000, diskon 25%. Harga setelah diskon adalah...",["Rp10.000","Rp12.000","Rp15.000","Rp18.000"],2,"Diskon = 25% × 20.000 = Rp5.000; harga akhir = 20.000 − 5.000 = Rp15.000."],
-      ["satrya",146,"TIU","Jika 1/2 + 1/4 = ...",["1/6","2/6","3/4","4/6"],2,"Samakan penyebut: 2/4 + 1/4 = 3/4."],
-      ["satrya",147,"TIU","Kalimat efektif dari 'Saya pergi ke pasar untuk membeli sayur-sayuran' adalah...",["Saya ke pasar beli sayur","Saya pergi ke pasar membeli sayur","Saya pasar membeli sayur","Saya beli sayur saja"],1,"Struktur baku dan hemat kata tanpa mengurangi makna."],
-      ["satrya",148,"TIU","3, 9, 27, 81, ...",["162","243","256","300"],1,"Pola dikali 3 → 81 × 3 = 243."],
-      ["satrya",149,"TIU","Jika x = 4, maka 2x² = ...",["16","24","32","36"],2,"2 × (4²) = 2 × 16 = 32."],
-      ["satrya",150,"TIU","Sebuah persegi memiliki sisi 8 cm. Luasnya adalah...",["16","32","64","128"],2,"Luas = s² = 8² = 64 cm²."],
+      // --- B. TIU 76–150 ---
+      ["a",76,"TIU","5x - 7 = 18. Nilai x adalah...",["4","7","5","6"],2,"5x = 18 + 7 = 25, sehingga x = 25 / 5 = 5."],
+      ["a",77,"TIU","Ibu Kota Provinsi Sulawesi Tengah adalah...",["Palu","Manado","Makassar","Flores"],0,"Ibu kota Provinsi Sulawesi Tengah adalah Palu."],
+      ["a",78,"TIU","Ibu Kota Provinsi Sulawesi Tenggara adalah...",["Manado","Kendari","Lombok","Makassar"],1,"Ibu kota Provinsi Sulawesi Tenggara adalah Kendari."],
+      ["a",79,"TIU","Jika 5/8 dari suatu bilangan adalah 50, berapakah bilangan tersebut?",["60","65","70","80"],3,"(5/8) × n = 50 → n = 50 × 8 / 5 = 80."],
+      ["a",80,"TIU","Revolusi Industri pertama kali terjadi di negara...",["Inggris","Jerman","Prancis","Amerika Serikat"],0,"Revolusi Industri pertama dimulai di Inggris (Britania Raya) sekitar 1750–1760 dengan penemuan mesin uap."],
+      ["a",81,"TIU","Ibu kota negara Amerika Serikat adalah...",["New York","Washington, D.C.","Los Angeles","Chicago"],1,"Ibu kota Amerika Serikat adalah Washington, D.C."],
+      ["a",82,"TIU","Gunung tertinggi di Pulau Sumatera adalah...",["Gunung Rinjani","Gunung Salak","Gunung Kerinci","Gunung Marapi"],2,"Gunung Kerinci (3.805 mdpl) adalah gunung tertinggi di Pulau Sumatera."],
+      ["a",83,"TIU","Jika hari ini adalah hari Senin, maka 10 hari yang akan datang adalah hari...",["Selasa","Rabu","Kamis","Jumat"],2,"10 mod 7 = 3; 3 hari setelah Senin adalah Kamis."],
+      ["a",84,"TIU","Harga 5 buku adalah Rp40.000. Jika harga per buku sama, maka harga 8 buku adalah...",["Rp56.000","Rp60.000","Rp64.000","Rp72.000"],2,"Harga 1 buku = 40.000 / 5 = Rp8.000; harga 8 buku = 8 × 8.000 = Rp64.000."],
+      ["a",85,"TIU","Ibu kota Provinsi Nusa Tenggara Timur (NTT) adalah...",["Kupang","Mataram","Ambon","Lombok"],0,"Ibu kota Provinsi NTT adalah Kupang."],
+      ["a",86,"TIU","Jika 3x + 6 = 21, maka nilai x adalah...",["3","4","5","6"],2,"3x = 21 - 6 = 15, sehingga x = 5."],
+      ["a",87,"TIU","Ibukota negara Indonesia adalah...",["Bandung","Surabaya","Jakarta","Medan"],2,"Ibukota negara Indonesia adalah Jakarta."],
+      ["a",88,"TIU","Ibukota Provinsi Jawa Tengah adalah...",["Semarang","Solo","Magelang","Tegal"],0,"Ibukota Provinsi Jawa Tengah adalah Semarang."],
+      ["a",89,"TIU","Kalimantan Barat termasuk zona waktu...",["WIB","WITA","WIT","UTC"],0,"Kalimantan Barat termasuk zona Waktu Indonesia Barat (WIB)."],
+      ["a",90,"TIU","2, 4, 6, 8, ...",["9","10","11","12"],1,"Pola bilangan genap bertambah +2 → 8 + 2 = 10."],
+      ["a",91,"TIU","Fibonacci: 1, 1, 2, 3, 5, ...",["6","7","8","9"],2,"Jumlah dua suku sebelumnya: 3 + 5 = 8."],
+      ["a",92,"TIU","Yang bukan Pahlawan Revolusi adalah...",["Ahmad Yani","Pierre Tendean","Sudirman","Sutoyo"],2,"Jenderal Sudirman bukan korban G30S/PKI (Pahlawan Revolusi)."],
+      ["a",93,"TIU","Jika 4x = 20, maka x = ...",["3","4","5","6"],2,"x = 20 / 4 = 5."],
+      ["a",94,"TIU","Ibukota Sulawesi Utara adalah...",["Manado","Gorontalo","Bitung","Tomohon"],0,"Ibukota Sulawesi Utara adalah Manado."],
+      ["a",95,"TIU","Keliling persegi dengan sisi 5 cm adalah...",["10","15","20","25"],2,"Keliling = 4 × sisi = 4 × 5 = 20 cm."],
+      ["a",96,"TIU","3, 6, 12, 24, ...",["36","40","48","60"],2,"Pola dikali 2 → 24 × 2 = 48."],
+      ["a",97,"TIU","5, 10, 20, 40, ...",["50","60","70","80"],3,"Pola dikali 2 → 40 × 2 = 80."],
+      ["a",98,"TIU","Ibukota NTT adalah...",["Kupang","Ende","Maumere","Atambua"],0,"Ibukota NTT adalah Kupang."],
+      ["a",99,"TIU","7, 14, 28, 56, ...",["64","96","112","120"],2,"Pola dikali 2 → 56 × 2 = 112."],
+      ["a",100,"TIU","Jika 2x + 6 = 14, maka x = ...",["2","3","4","5"],2,"2x = 8, sehingga x = 4."],
+      ["a",101,"TIU","Papua Barat termasuk zona waktu...",["WIB","WITA","WIT","UTC"],2,"Papua Barat berada di zona Waktu Indonesia Timur (WIT)."],
+      ["a",102,"TIU","Deret: 2, 5, 10, 17, ...",["24","26","28","30"],1,"Selisih bertambah ganjil (+3, +5, +7, +9) → 17 + 9 = 26."],
+      ["a",103,"TIU","Luas persegi panjang ukuran 4 × 6 adalah...",["20","22","24","26"],2,"Luas = 4 × 6 = 24."],
+      ["a",104,"TIU","Fibonacci: 2, 3, 5, 8, ...",["10","11","12","13"],3,"Jumlah dua suku sebelumnya: 5 + 8 = 13."],
+      ["a",105,"TIU","Ibukota Sumatera Selatan adalah...",["Palembang","Jambi","Bengkulu","Lampung"],0,"Ibukota Sumatera Selatan adalah Palembang."],
+      ["a",106,"TIU","Deret: 4, 9, 16, 25, ...",["30","34","36","40"],2,"Pola bilangan kuadrat (2², 3², 4², 5², 6²) → 36."],
+      ["a",107,"TIU","Jika 3x - 6 = 9, maka x = ...",["3","4","5","6"],2,"3x = 15, sehingga x = 5."],
+      ["a",108,"TIU","Ibukota Papua adalah...",["Jayapura","Timika","Merauke","Biak"],0,"Ibukota Papua adalah Jayapura."],
+      ["a",109,"TIU","Deret: 1, 4, 9, 16, ...",["20","25","30","36"],1,"Pola bilangan kuadrat (1², 2², 3², 4², 5²) → 25."],
+      ["a",110,"TIU","Jika 5x + 10 = 35, maka x = ...",["3","4","5","6"],2,"5x = 25, sehingga x = 5."],
+      ["a",111,"TIU","Ibukota Kalimantan Selatan adalah...",["Banjarbaru","Banjarmasin","Pontianak","Palangkaraya"],0,"Ibukota Kalimantan Selatan resmi dipindahkan ke Banjarbaru."],
+      ["a",112,"TIU","Deret: 3, 9, 27, ...",["54","81","90","100"],1,"Pola dikali 3 → 27 × 3 = 81."],
+      ["a",113,"TIU","Volume kubus dengan sisi 3 adalah...",["9","18","27","36"],2,"Volume = 3³ = 27."],
+      ["a",114,"TIU","Ibukota Kalimantan Tengah adalah...",["Palangkaraya","Sampit","Pangkalanbun","Buntok"],0,"Ibukota Kalimantan Tengah adalah Palangkaraya."],
+      ["a",115,"TIU","Jika 6x = 48, maka x = ...",["6","7","8","9"],2,"x = 48 / 6 = 8."],
+      ["a",116,"TIU","Ibukota Riau adalah...",["Pekanbaru","Dumai","Siak","Bengkalis"],0,"Ibukota Riau adalah Pekanbaru."],
+      ["a",117,"TIU","Deret: 10, 20, 30, ...",["35","40","45","50"],1,"Pola +10 → 30 + 10 = 40."],
+      ["a",118,"TIU","Deret: 2, 6, 7, 21, 22, ...",["60","66","70","72"],1,"Pola bergantian ×3, +1 → 22 × 3 = 66."],
+      ["a",119,"TIU","Ibukota NTB adalah...",["Mataram","Bima","Dompu","Sumbawa"],0,"Ibukota Nusa Tenggara Barat (NTB) adalah Mataram."],
+      ["a",120,"TIU","Jika x² = 49, maka x = ...",["5","6","7","8"],2,"√49 = 7."],
+      ["a",121,"TIU","Ibukota Gorontalo adalah...",["Gorontalo","Limboto","Tilamuta","Bone"],0,"Ibukota Provinsi Gorontalo adalah Kota Gorontalo."],
+      ["a",122,"TIU","Sinonim dari kata 'Integritas' adalah...",["Kejujuran","Keberanian","Kepintaran","Kekuatan"],0,"Integritas berkaitan dengan kejujuran dan konsistensi nilai."],
+      ["a",123,"TIU","Antonim dari kata 'Optimis' adalah...",["Pesimis","Semangat","Yakin","Percaya"],0,"Lawan kata optimis adalah pesimis."],
+      ["a",124,"TIU","Jika 3x + 6 = 18, maka nilai x adalah...",["2","3","4","6"],2,"3x = 12, sehingga x = 4."],
+      ["a",125,"TIU","Deret angka: 2, 4, 8, 16, ...",["18","24","32","30"],2,"Pola dikali 2 → 16 × 2 = 32."],
+      ["a",126,"TIU","Semua anggota tim disiplin. Andi adalah anggota tim. Maka...",["Andi tidak disiplin","Andi mungkin disiplin","Andi pasti disiplin","Tidak bisa disimpulkan"],2,"Silogisme: semua anggota tim disiplin, Andi anggota tim → Andi pasti disiplin."],
+      ["a",127,"TIU","Analogi: Buku : Membaca = Pisau : ...",["Menulis","Memotong","Makan","Menggambar"],1,"Buku digunakan untuk membaca; pisau digunakan untuk memotong."],
+      ["a",128,"TIU","Jika 5 orang dapat menyelesaikan pekerjaan dalam 10 hari, maka 10 orang akan menyelesaikan dalam...",["5 hari","10 hari","20 hari","2 hari"],0,"Perbandingan berbalik nilai: (5 × 10) / 10 = 5 hari."],
+      ["a",129,"TIU","Deret angka: 3, 6, 11, 18, ...",["25","27","29","30"],1,"Selisih +3, +5, +7, +9 → 18 + 9 = 27."],
+      ["a",130,"TIU","Sinonim dari kata 'Efisien' adalah...",["Cepat","Tepat guna","Kuat","Besar"],1,"Efisien berarti tepat guna dan tidak boros."],
+      ["a",131,"TIU","Jika semua A adalah B dan sebagian B adalah C, maka...",["Semua A adalah C","Sebagian A adalah C","Tidak dapat disimpulkan","Semua C adalah A"],2,"Tidak cukup informasi untuk memastikan hubungan antara A dan C."],
+      ["a",132,"TIU","Jika 2x = 8 dan y = x + 3, maka nilai y adalah...",["5","6","7","8"],2,"x = 4, maka y = 4 + 3 = 7."],
+      ["a",133,"TIU","Semua siswa rajin belajar. Budi tidak rajin belajar. Maka...",["Budi siswa","Budi bukan siswa","Budi rajin","Tidak dapat disimpulkan"],1,"Kontraposisi: jika tidak rajin belajar maka bukan siswa."],
+      ["a",134,"TIU","Antonim dari 'Kompleks' adalah...",["Rumit","Sederhana","Sulit","Besar"],1,"Lawan kata kompleks adalah sederhana."],
+      ["a",135,"TIU","Jika harga 1 buku Rp5.000, maka harga 12 buku adalah...",["50.000","60.000","65.000","70.000"],1,"12 × 5.000 = Rp60.000."],
+      ["a",136,"TIU","Semua P adalah Q. Semua Q adalah R. Maka...",["Semua P adalah R","Sebagian P adalah R","Tidak ada hubungan","Semua R adalah P"],0,"Silogisme berantai: P ⊂ Q ⊂ R → semua P adalah R."],
+      ["a",137,"TIU","Jika A lebih tinggi dari B, dan B lebih tinggi dari C, maka...",["C lebih tinggi dari A","A lebih tinggi dari C","B paling tinggi","Tidak bisa ditentukan"],1,"A > B > C, sehingga A lebih tinggi dari C."],
+      ["a",138,"TIU","Jika 3x + 5 = 20, maka nilai x adalah...",["3","4","5","6"],2,"3x = 15, sehingga x = 5."],
+      ["a",139,"TIU","Semua siswa rajin belajar. Andi adalah siswa. Maka...",["Andi malas belajar","Andi rajin belajar","Andi tidak diketahui","Andi bukan siswa"],1,"Silogisme langsung: Andi termasuk siswa yang rajin belajar."],
+      ["a",140,"TIU","Jika 5 orang dapat menyelesaikan pekerjaan dalam 10 hari, maka 10 orang menyelesaikan dalam...",["2 hari","5 hari","10 hari","20 hari"],1,"Perbandingan berbalik nilai: (5 × 10) / 10 = 5 hari."],
+      ["a",141,"TIU","Sinonim dari kata 'akurat' adalah...",["Tepat","Salah","Lambat","Buruk"],0,"Akurat bersinonim dengan tepat atau saksama."],
+      ["a",142,"TIU","Antonim dari 'optimis' adalah...",["Semangat","Pesimis","Berani","Percaya"],1,"Lawan kata optimis adalah pesimis."],
+      ["a",143,"TIU","2, 4, 8, 16, ...",["24","30","32","36"],2,"Pola dikali 2 → 16 × 2 = 32."],
+      ["a",144,"TIU","Jika semua A adalah B dan semua B adalah C, maka...",["Semua A adalah C","Semua C adalah A","Sebagian A bukan C","Tidak bisa ditentukan"],0,"Logika transitif: semua A pasti termasuk C."],
+      ["a",145,"TIU","Harga sebuah buku Rp20.000, diskon 25%. Harga setelah diskon adalah...",["Rp10.000","Rp12.000","Rp15.000","Rp18.000"],2,"Diskon = 25% × 20.000 = Rp5.000; harga akhir = 20.000 − 5.000 = Rp15.000."],
+      ["a",146,"TIU","Jika 1/2 + 1/4 = ...",["1/6","2/6","3/4","4/6"],2,"Samakan penyebut: 2/4 + 1/4 = 3/4."],
+      ["a",147,"TIU","Kalimat efektif dari 'Saya pergi ke pasar untuk membeli sayur-sayuran' adalah...",["Saya ke pasar beli sayur","Saya pergi ke pasar membeli sayur","Saya pasar membeli sayur","Saya beli sayur saja"],1,"Struktur baku dan hemat kata tanpa mengurangi makna."],
+      ["a",148,"TIU","3, 9, 27, 81, ...",["162","243","256","300"],1,"Pola dikali 3 → 81 × 3 = 243."],
+      ["a",149,"TIU","Jika x = 4, maka 2x² = ...",["16","24","32","36"],2,"2 × (4²) = 2 × 16 = 32."],
+      ["a",150,"TIU","Sebuah persegi memiliki sisi 8 cm. Luasnya adalah...",["16","32","64","128"],2,"Luas = s² = 8² = 64 cm²."],
 
-      // --- C. LEMBAR KERJA WAYGROUND (34 SOAL AKTIF, No. 12 DIKECUALIKAN) ---
-      ["wayground",1,"TWK","Dalam UUD 1945 disebutkan beberapa sistem pemerintahan negara. Yang bukan termasuk prinsip negara adalah...",["Negara hukum","Kedaulatan rakyat","Presiden bertanggung jawab kepada DPR","Sistem presidensial","Kekuasaan eksekutif terbatas"],2,"Dalam sistem presidensial UUD 1945, Presiden tidak bertanggung jawab kepada DPR (bukan sistem parlementer)."],
-      ["wayground",2,"TWK","UUD 1945 mengamanatkan bahwa setiap warga negara berhak mendapatkan...",["Pekerjaan yang layak","Kehidupan yang sejahtera","Pendidikan yang layak","Pelayanan kesehatan","Perlindungan hukum"],0,"Sesuai kunci lembar kerja Wayground (Pasal 27 ayat 2 UUD 1945 menjamin hak atas pekerjaan dan penghidupan yang layak)."],
-      ["wayground",3,"TWK","Dalam sistem presidensial, pemberian grasi oleh Presiden harus mempertimbangkan...",["DPR","MPR","Dewan perwakilan","Komisi Yudisial","Mahkamah Agung"],4,"Pasal 14 ayat (1) UUD 1945: Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung."],
-      ["wayground",4,"TWK","Mengutamakan musyawarah untuk mencapai mufakat dalam mengambil keputusan bersama adalah penerapan Pancasila terutama...",["Sila 1","Sila 2","Sila 3","Sila 4","Sila 5"],3,"Musyawarah untuk mufakat merupakan pengamalan Sila ke-4 Pancasila."],
-      ["wayground",5,"TWK","Bentuk instrumen Pancasila di bidang hukum adalah...",["Keputusan pengadilan","Perilaku masyarakat","Hukuman antarlembaga","Sistem nilai budaya","Ekonomi rakyat"],0,"Sesuai kunci lembar kerja Wayground: keputusan pengadilan."],
-      ["wayground",6,"TWK","Nilai-nilai Pancasila sudah ada dalam kehidupan masyarakat Indonesia sejak zaman dahulu dan terakumulasi dalam...",["Ciri khas bangsa","Toleransi umat beragama","Tripitaka","Free fight liberalism","Bhinneka Tunggal Ika"],4,"Sesuai kunci lembar kerja Wayground: Bhinneka Tunggal Ika."],
-      ["wayground",7,"TWK","Tokoh-tokoh berikut yang berperan dalam sidang BPUPKI tanggal 29 Mei–1 Juni 1945 adalah...",["Soekarno, Hatta, dan Ahmad Subarjo","Soekarno, Moh. Yamin, dan Syahrir","Soekarno, Hatta, dan Syahrir","Soekarno, Moh. Yamin, dan Hatta","Soepomo, Soekarno, dan Moh. Yamin"],4,"Tiga tokoh utama pengusul dasar negara pada sidang BPUPKI I: Moh. Yamin (29 Mei), Soepomo (31 Mei), dan Soekarno (1 Juni 1945)."],
-      ["wayground",8,"TWK","Pasal UUD 1945 yang mengatur tentang bahasa negara adalah...",["Pasal 35","Pasal 36","Pasal 36A","Pasal 36B","Pasal 36C"],1,"Pasal 36 UUD 1945 menyatakan bahwa Bahasa Negara ialah Bahasa Indonesia."],
-      ["wayground",9,"TWK","Tindakan diskriminatif berdasarkan agama atau kepercayaan adalah pelanggaran terhadap prinsip HAM...",["Keterbukaan","Persamaan","Keadilan","Kesejahteraan","Kebebasan"],1,"Diskriminasi melanggar prinsip persamaan (equality) hak setiap warga negara."],
-      ["wayground",10,"TWK","Tiga tokoh yang mengusulkan proses perumusan dasar negara Pancasila adalah...",["Moh. Yamin, Soepomo, Soekarno","Moh. Yamin, Soekarno, Soeharto","Soeharto, Moh. Yamin, Gus Dur","Megawati, Soeharto, BJ Habibie","Soeharto, Soekarno, Jokowi"],0,"Ketiga tokoh pengusul dasar negara di sidang BPUPKI adalah Moh. Yamin, Soepomo, dan Soekarno."],
-      ["wayground",11,"TWK","Lahirnya nasionalisme bangsa Indonesia secara langsung dipengaruhi oleh bidang politik etis, yaitu...",["Irigasi","Emigrasi","Transmigrasi","Pendidikan"],3,"Pendidikan (edukasi) melahirkan kaum terpelajar penggerak kesadaran nasional."],
-      ["wayground",13,"TWK","Berapa jumlah pasukan pengawal dalam Paskibraka?",["17","8","19","4"],0,"Kunci lembar kerja Wayground: 17. Catatan: secara formasi resmi Paskibraka, 17 adalah Pengiring/Pemandu, 8 adalah Pembawa/Inti, dan 45 adalah Pengawal."],
-      ["wayground",14,"TWK","Warna merah dalam bendera Republik Indonesia melambangkan...",["Darah para pejuang nasional","Kegagahan","Darah para korban yang gugur di medan perang","Keberanian"],0,"Kunci lembar kerja Wayground: Darah para pejuang nasional. Catatan: dalam pemaknaan resmi umum, merah melambangkan keberanian."],
-      ["wayground",15,"TWK","Apa arti tiga helai kelopak bunga teratai yang tumbuh ke atas pada lambang Purna Paskibraka Indonesia?",["Paskibraka harus belajar, bekerja, dan berbakti","Paskibraka harus belajar, bekerja, dan membela negara","Paskibraka harus belajar, bekerja keras, dan melindungi negara","Paskibraka harus belajar, bekerja keras, dan disiplin"],1,"Kunci lembar kerja Wayground: belajar, bekerja, dan membela negara. Catatan: pada makna resmi umum lambang PPI, tiga kelopak atas melambangkan belajar, bekerja, dan berbakti."],
-      ["wayground",16,"TWK","Berikut ini adalah lagu nasional Indonesia dan para penciptanya. Manakah yang tidak tepat?",["Bagimu Negeri oleh W. R. Soepratman","Hymne Guru oleh Sartono","Bendera Merah Putih oleh Ibu Soed","Hari Merdeka oleh Husein Mutahar"],0,"Lagu \"Bagimu Negeri\" diciptakan oleh Kusbini, bukan W. R. Soepratman."],
-      ["wayground",17,"TWK","Tahap kedelapan dalam pengibaran bendera merah putih adalah...",["Pemasangan pengait pada tali bendera","Penyerahan tali kepada pengerek oleh pembentang","Pembentangan bendera","Pengerekan bendera"],3,"Sesuai kunci lembar kerja Wayground: pengerekan bendera."],
-      ["wayground",18,"TWK","Siapakah penjahit bendera pusaka pertama milik Republik Indonesia?",["Ibu Soed","Fatmawati","W. R. Soepratman","Moh. Hatta"],1,"Bendera Pusaka dijahit oleh Ibu Fatmawati Soekarno."],
-      ["wayground",19,"TWK","Ciri khas bendera pusaka Indonesia adalah...",["Warna merah yang menyala","Warna putih yang suci","Dijahit dengan tangan dalam waktu satu hari","Ditenun tanpa jahitan sambungan"],2,"Sesuai kunci lembar kerja Wayground: dijahit dengan tangan dalam waktu satu hari."],
-      ["wayground",20,"TWK","Apa yang dimaksud dengan Panca Prasetya Korpri?",["Lima dasar Korpri","Lima prinsip Korpri","Lima tugas Korpri","Lima nilai Korpri"],3,"Kunci lembar kerja Wayground: Lima nilai Korpri. Catatan: secara resmi Panca Prasetya Korpri merupakan lima janji/sumpah anggota Korpri."],
-      ["wayground",21,"TIU","Jika semua pegawai harus memakai seragam, dan Budi adalah pegawai, maka pernyataan yang benar adalah...",["Budi boleh tidak memakai seragam","Budi tidak boleh memakai seragam","Budi harus memakai seragam","Budi lupa memakai seragam","Tidak ada kesimpulan"],2,"Silogisme langsung: karena Budi adalah pegawai, ia harus memakai seragam."],
-      ["wayground",22,"TIU","Pisau : Memotong :: Pulpen : ...",["Menulis","Menghapus","Melukis","Mengukir","Menggaris"],0,"Hubungan alat dan fungsinya: pisau untuk memotong, pulpen untuk menulis."],
-      ["wayground",23,"TIU","Matahari : Panas :: Es : ...",["Mencair","Dingin","Basah","Beku","Kering"],1,"Hubungan benda dan sifat utamanya: matahari panas, es dingin."],
-      ["wayground",24,"TIU","Absolut = ...",["Abstrak","Paham","Mutlak","Kental","Suram"],2,"Sinonim kata absolut adalah mutlak."],
-      ["wayground",25,"TIU","Hipotesis = ...",["Percobaan","Keputusan","Perencanaan","Kesimpulan","Anggapan dasar"],4,"Hipotesis adalah anggapan dasar atau dugaan sementara yang perlu diuji."],
-      ["wayground",26,"TIU","Negara : Pemerintahan :: ...",["Rakyat : Keadilan","Sekolah : Kepala Sekolah","Kapal : Nakhoda","Mobil : Penumpang","Pesawat : Bandara"],2,"Negara dikendalikan oleh pemerintahan, sebagaimana kapal dikendalikan oleh nakhoda."],
-      ["wayground",27,"TIU","Dinamis >< ...",["Statis","Aktif","Bergerak","Fleksibel","Agresif"],0,"Lawan kata dinamis (terus berubah) adalah statis (diam/tetap)."],
-      ["wayground",28,"TIU","2, 5, 10, 17, 26, ...",["35","37","39","41","43"],1,"Selisih +3, +5, +7, +9, berikutnya +11 → 26 + 11 = 37."],
-      ["wayground",29,"TIU","Jika 3 lusin baju harganya Rp540.000, berapa harga 5 buah baju?",["65.000","75.000","80.000","85.000","90.000"],1,"3 lusin = 36 buah. Harga 1 baju = 540.000 / 36 = Rp15.000. Harga 5 baju = 5 × 15.000 = Rp75.000."],
-      ["wayground",30,"TIU","Semua siswa yang rajin pasti lulus seleksi. Sebagian anggota Paskibra adalah siswa yang rajin. Kesimpulannya adalah...",["Semua anggota Paskibra lulus seleksi","Sebagian anggota Paskibra lulus seleksi","Semua yang lulus seleksi adalah anggota Paskibra","Anggota Paskibra tidak ada yang lulus seleksi","Siswa yang tidak rajin lulus seleksi"],1,"Irisan sebagian anggota Paskibra yang rajin pasti lulus seleksi."],
-      ["wayground",31,"TIU","Ambigu = ...",["Jelas","Bermakna ganda","Rahasia","Luas","Sangat penting"],1,"Ambigu berarti bermakna lebih dari satu (bermakna ganda)."],
-      ["wayground",32,"TIU","Andi lebih tinggi dari Budi. Budi lebih tinggi dari Candra. Dedi lebih rendah dari Budi namun lebih tinggi dari Candra. Siapa yang paling pendek?",["Andi","Budi","Candra","Dedi","Tidak bisa ditentukan"],2,"Urutan tinggi badan: Andi > Budi > Dedi > Candra, sehingga yang paling pendek adalah Candra."],
-      ["wayground",33,"TIU","Jika x = 1/3 dan y = 33%, maka pernyataan yang benar adalah...",["x > y","x < y","x = y","x + y = 1","Tidak ada hubungan"],0,"x = 1/3 ≈ 33,33% dan y = 33%, maka x > y."],
-      ["wayground",34,"TIU","Barisan huruf: A, C, E, G, ...",["H","I","J","K","L"],1,"Melompati satu huruf (+2 posisi): A(1), C(3), E(5), G(7), I(9)."],
-      ["wayground",35,"TWK","Paskibraka adalah singkatan dari Pasukan Pengibar Bendera Pusaka. Istilah 'Pusaka' merujuk pada...",["Bendera yang dijahit oleh Ibu Fatmawati","Bendera yang berwarna merah putih","Bendera yang dibawa saat upacara","Bendera yang ada di setiap sekolah","Bendera yang disimpan di museum"],0,"Merujuk pada Sang Saka Merah Putih (Bendera Pusaka) yang dijahit oleh Ibu Fatmawati."]
+      // --- C. GABUNGAN TWK & TIU (34 SOAL) ---
+      ["b",1,"TWK","Dalam UUD 1945 disebutkan beberapa sistem pemerintahan negara. Yang bukan termasuk prinsip negara adalah...",["Negara hukum","Kedaulatan rakyat","Presiden bertanggung jawab kepada DPR","Sistem presidensial","Kekuasaan eksekutif terbatas"],2,"Dalam sistem presidensial UUD 1945, Presiden tidak bertanggung jawab kepada DPR (bukan sistem parlementer)."],
+      ["b",2,"TWK","UUD 1945 mengamanatkan bahwa setiap warga negara berhak mendapatkan...",["Pekerjaan yang layak","Kehidupan yang sejahtera","Pendidikan yang layak","Pelayanan kesehatan","Perlindungan hukum"],0,"Pasal 27 ayat (2) UUD 1945 menjamin hak tiap warga negara atas pekerjaan dan penghidupan yang layak."],
+      ["b",3,"TWK","Dalam sistem presidensial, pemberian grasi oleh Presiden harus mempertimbangkan...",["DPR","MPR","Dewan perwakilan","Komisi Yudisial","Mahkamah Agung"],4,"Pasal 14 ayat (1) UUD 1945: Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung."],
+      ["b",4,"TWK","Mengutamakan musyawarah untuk mencapai mufakat dalam mengambil keputusan bersama adalah penerapan Pancasila terutama...",["Sila 1","Sila 2","Sila 3","Sila 4","Sila 5"],3,"Musyawarah untuk mufakat merupakan pengamalan Sila ke-4 Pancasila."],
+      ["b",5,"TWK","Bentuk instrumen Pancasila di bidang hukum adalah...",["Keputusan pengadilan","Perilaku masyarakat","Hukuman antarlembaga","Sistem nilai budaya","Ekonomi rakyat"],0,"Keputusan pengadilan merupakan bentuk penerapan hukum konkret."],
+      ["b",6,"TWK","Nilai-nilai Pancasila sudah ada dalam kehidupan masyarakat Indonesia sejak zaman dahulu dan terakumulasi dalam...",["Ciri khas bangsa","Toleransi umat beragama","Tripitaka","Free fight liberalism","Bhinneka Tunggal Ika"],4,"Nilai-nilai Pancasila hidup dan terakumulasi dalam semangat Bhinneka Tunggal Ika."],
+      ["b",7,"TWK","Tokoh-tokoh berikut yang berperan dalam sidang BPUPKI tanggal 29 Mei–1 Juni 1945 adalah...",["Soekarno, Hatta, dan Ahmad Subarjo","Soekarno, Moh. Yamin, dan Syahrir","Soekarno, Hatta, dan Syahrir","Soekarno, Moh. Yamin, dan Hatta","Soepomo, Soekarno, dan Moh. Yamin"],4,"Tiga tokoh utama pengusul dasar negara pada sidang BPUPKI I: Moh. Yamin (29 Mei), Soepomo (31 Mei), dan Soekarno (1 Juni 1945)."],
+      ["b",8,"TWK","Pasal UUD 1945 yang mengatur tentang bahasa negara adalah...",["Pasal 35","Pasal 36","Pasal 36A","Pasal 36B","Pasal 36C"],1,"Pasal 36 UUD 1945 menyatakan bahwa Bahasa Negara ialah Bahasa Indonesia."],
+      ["b",9,"TWK","Tindakan diskriminatif berdasarkan agama atau kepercayaan adalah pelanggaran terhadap prinsip HAM...",["Keterbukaan","Persamaan","Keadilan","Kesejahteraan","Kebebasan"],1,"Diskriminasi melanggar prinsip persamaan (equality) hak setiap warga negara."],
+      ["b",10,"TWK","Tiga tokoh yang mengusulkan proses perumusan dasar negara Pancasila adalah...",["Moh. Yamin, Soepomo, Soekarno","Moh. Yamin, Soekarno, Soeharto","Soeharto, Moh. Yamin, Gus Dur","Megawati, Soeharto, BJ Habibie","Soeharto, Soekarno, Jokowi"],0,"Ketiga tokoh pengusul dasar negara di sidang BPUPKI adalah Moh. Yamin, Soepomo, dan Soekarno."],
+      ["b",11,"TWK","Lahirnya nasionalisme bangsa Indonesia secara langsung dipengaruhi oleh bidang politik etis, yaitu...",["Irigasi","Emigrasi","Transmigrasi","Pendidikan"],3,"Pendidikan (edukasi) melahirkan kaum terpelajar penggerak kesadaran nasional."],
+      ["b",13,"TWK","Berapa jumlah pasukan pengawal dalam Paskibraka?",["17","8","19","4"],0,"Jawaban: 17. Catatan: secara formasi resmi Paskibraka, 17 adalah Pengiring/Pemandu, 8 adalah Pembawa/Inti, dan 45 adalah Pengawal."],
+      ["b",14,"TWK","Warna merah dalam bendera Republik Indonesia melambangkan...",["Darah para pejuang nasional","Kegagahan","Darah para korban yang gugur di medan perang","Keberanian"],0,"Jawaban: Darah para pejuang nasional. Catatan: dalam pemaknaan resmi umum, merah melambangkan keberanian."],
+      ["b",15,"TWK","Apa arti tiga helai kelopak bunga teratai yang tumbuh ke atas pada lambang Purna Paskibraka Indonesia?",["Paskibraka harus belajar, bekerja, dan berbakti","Paskibraka harus belajar, bekerja, dan membela negara","Paskibraka harus belajar, bekerja keras, dan melindungi negara","Paskibraka harus belajar, bekerja keras, dan disiplin"],1,"Jawaban: Belajar, bekerja, dan membela negara. Catatan: pada makna resmi umum lambang PPI, tiga kelopak atas melambangkan belajar, bekerja, dan berbakti."],
+      ["b",16,"TWK","Berikut ini adalah lagu nasional Indonesia dan para penciptanya. Manakah yang tidak tepat?",["Bagimu Negeri oleh W. R. Soepratman","Hymne Guru oleh Sartono","Bendera Merah Putih oleh Ibu Soed","Hari Merdeka oleh Husein Mutahar"],0,"Lagu \"Bagimu Negeri\" diciptakan oleh Kusbini, bukan W. R. Soepratman."],
+      ["b",17,"TWK","Tahap kedelapan dalam pengibaran bendera merah putih adalah...",["Pemasangan pengait pada tali bendera","Penyerahan tali kepada pengerek oleh pembentang","Pembentangan bendera","Pengerekan bendera"],3,"Jawaban: Pengerekan bendera."],
+      ["b",18,"TWK","Siapakah penjahit bendera pusaka pertama milik Republik Indonesia?",["Ibu Soed","Fatmawati","W. R. Soepratman","Moh. Hatta"],1,"Bendera Pusaka dijahit oleh Ibu Fatmawati Soekarno."],
+      ["b",19,"TWK","Ciri khas bendera pusaka Indonesia adalah...",["Warna merah yang menyala","Warna putih yang suci","Dijahit dengan tangan dalam waktu satu hari","Ditenun tanpa jahitan sambungan"],2,"Jawaban: Dijahit dengan tangan dalam waktu satu hari."],
+      ["b",20,"TWK","Apa yang dimaksud dengan Panca Prasetya Korpri?",["Lima dasar Korpri","Lima prinsip Korpri","Lima tugas Korpri","Lima nilai Korpri"],3,"Jawaban: Lima nilai Korpri. Catatan: secara resmi Panca Prasetya Korpri merupakan lima janji/sumpah anggota Korpri."],
+      ["b",21,"TIU","Jika semua pegawai harus memakai seragam, dan Budi adalah pegawai, maka pernyataan yang benar adalah...",["Budi boleh tidak memakai seragam","Budi tidak boleh memakai seragam","Budi harus memakai seragam","Budi lupa memakai seragam","Tidak ada kesimpulan"],2,"Silogisme langsung: karena Budi adalah pegawai, ia harus memakai seragam."],
+      ["b",22,"TIU","Pisau : Memotong :: Pulpen : ...",["Menulis","Menghapus","Melukis","Mengukir","Menggaris"],0,"Hubungan alat dan fungsinya: pisau untuk memotong, pulpen untuk menulis."],
+      ["b",23,"TIU","Matahari : Panas :: Es : ...",["Mencair","Dingin","Basah","Beku","Kering"],1,"Hubungan benda dan sifat utamanya: matahari panas, es dingin."],
+      ["b",24,"TIU","Absolut = ...",["Abstrak","Paham","Mutlak","Kental","Suram"],2,"Sinonim kata absolut adalah mutlak."],
+      ["b",25,"TIU","Hipotesis = ...",["Percobaan","Keputusan","Perencanaan","Kesimpulan","Anggapan dasar"],4,"Hipotesis adalah anggapan dasar atau dugaan sementara yang perlu diuji."],
+      ["b",26,"TIU","Negara : Pemerintahan :: ...",["Rakyat : Keadilan","Sekolah : Kepala Sekolah","Kapal : Nakhoda","Mobil : Penumpang","Pesawat : Bandara"],2,"Negara dikendalikan oleh pemerintahan, sebagaimana kapal dikendalikan oleh nakhoda."],
+      ["b",27,"TIU","Dinamis >< ...",["Statis","Aktif","Bergerak","Fleksibel","Agresif"],0,"Lawan kata dinamis (terus berubah) adalah statis (diam/tetap)."],
+      ["b",28,"TIU","2, 5, 10, 17, 26, ...",["35","37","39","41","43"],1,"Selisih +3, +5, +7, +9, berikutnya +11 → 26 + 11 = 37."],
+      ["b",29,"TIU","Jika 3 lusin baju harganya Rp540.000, berapa harga 5 buah baju?",["65.000","75.000","80.000","85.000","90.000"],1,"3 lusin = 36 buah. Harga 1 baju = 540.000 / 36 = Rp15.000. Harga 5 baju = 5 × 15.000 = Rp75.000."],
+      ["b",30,"TIU","Semua siswa yang rajin pasti lulus seleksi. Sebagian anggota Paskibra adalah siswa yang rajin. Kesimpulannya adalah...",["Semua anggota Paskibra lulus seleksi","Sebagian anggota Paskibra lulus seleksi","Semua yang lulus seleksi adalah anggota Paskibra","Anggota Paskibra tidak ada yang lulus seleksi","Siswa yang tidak rajin lulus seleksi"],1,"Irisan sebagian anggota Paskibra yang rajin pasti lulus seleksi."],
+      ["b",31,"TIU","Ambigu = ...",["Jelas","Bermakna ganda","Rahasia","Luas","Sangat penting"],1,"Ambigu berarti bermakna lebih dari satu (bermakna ganda)."],
+      ["b",32,"TIU","Andi lebih tinggi dari Budi. Budi lebih tinggi dari Candra. Dedi lebih rendah dari Budi namun lebih tinggi dari Candra. Siapa yang paling pendek?",["Andi","Budi","Candra","Dedi","Tidak bisa ditentukan"],2,"Urutan tinggi badan: Andi > Budi > Dedi > Candra, sehingga yang paling pendek adalah Candra."],
+      ["b",33,"TIU","Jika x = 1/3 dan y = 33%, maka pernyataan yang benar adalah...",["x > y","x < y","x = y","x + y = 1","Tidak ada hubungan"],0,"x = 1/3 ≈ 33,33% dan y = 33%, maka x > y."],
+      ["b",34,"TIU","Barisan huruf: A, C, E, G, ...",["H","I","J","K","L"],1,"Melompati satu huruf (+2 posisi): A(1), C(3), E(5), G(7), I(9)."],
+      ["b",35,"TWK","Paskibraka adalah singkatan dari Pasukan Pengibar Bendera Pusaka. Istilah 'Pusaka' merujuk pada...",["Bendera yang dijahit oleh Ibu Fatmawati","Bendera yang berwarna merah putih","Bendera yang dibawa saat upacara","Bendera yang ada di setiap sekolah","Bendera yang disimpan di museum"],0,"Merujuk pada Sang Saka Merah Putih (Bendera Pusaka) yang dijahit oleh Ibu Fatmawati."]
     ];
 
     /* =====================================================================
@@ -3209,18 +3203,20 @@
        ===================================================================== */
     function initBranding() {
       const row = document.getElementById("headerLogosRow");
-      row.innerHTML = "";
-      SITE_CONFIG.logos.forEach((logo) => {
-        const slot = document.createElement("div");
-        slot.className = "logo-slot";
-        slot.title = logo.name;
-        const img = document.createElement("img");
-        img.src = logo.url;
-        img.alt = "Logo " + logo.name;
-        img.onerror = () => { slot.innerHTML = LOGO_FALLBACK_SVGS[logo.id] || ""; };
-        slot.appendChild(img);
-        row.appendChild(slot);
-      });
+      if (row) {
+        row.innerHTML = "";
+        SITE_CONFIG.logos.forEach((logo) => {
+          const slot = document.createElement("div");
+          slot.className = "logo-slot";
+          slot.title = logo.name;
+          const img = document.createElement("img");
+          img.src = logo.url;
+          img.alt = "Logo " + logo.name;
+          img.onerror = () => { slot.innerHTML = LOGO_FALLBACK_SVGS[logo.id] || ""; };
+          slot.appendChild(img);
+          row.appendChild(slot);
+        });
+      }
 
       const c = SITE_CONFIG.contacts;
       document.getElementById("footerContactsList").innerHTML = `
@@ -3358,21 +3354,21 @@
        MESIN TRY OUT CAT — 5 PAKET & 184 SOAL
        ===================================================================== */
     const PACKAGES = {
-      satrya_twk: {
-        id: "satrya_twk", name: "TWK — Modul satrya.app", minutes: 75,
-        build: () => QUESTIONS.filter((q) => q[0] === "satrya" && q[2] === "TWK")
+      paket_twk: {
+        id: "paket_twk", name: "Paket TWK", minutes: 75,
+        build: () => QUESTIONS.filter((q) => q[0] === "a" && q[2] === "TWK")
       },
-      satrya_tiu: {
-        id: "satrya_tiu", name: "TIU — Modul satrya.app", minutes: 75,
-        build: () => QUESTIONS.filter((q) => q[0] === "satrya" && q[2] === "TIU")
+      paket_tiu: {
+        id: "paket_tiu", name: "Paket TIU", minutes: 75,
+        build: () => QUESTIONS.filter((q) => q[0] === "a" && q[2] === "TIU")
       },
-      wayground: {
-        id: "wayground", name: "Gabungan TWK & TIU — Wayground", minutes: 35,
-        build: () => QUESTIONS.filter((q) => q[0] === "wayground")
+      paket_gabungan: {
+        id: "paket_gabungan", name: "Paket Gabungan TWK & TIU", minutes: 35,
+        build: () => QUESTIONS.filter((q) => q[0] === "b")
       },
-      satrya_full: {
-        id: "satrya_full", name: "Simulasi Lengkap — Modul satrya.app", minutes: 150,
-        build: () => QUESTIONS.filter((q) => q[0] === "satrya")
+      paket_lengkap: {
+        id: "paket_lengkap", name: "Simulasi Lengkap TWK & TIU", minutes: 150,
+        build: () => QUESTIONS.filter((q) => q[0] === "a")
       },
       quick_random: {
         id: "quick_random", name: "Latihan Cepat Acak", minutes: 30,
@@ -3385,7 +3381,7 @@
     };
 
     const catState = {
-      active: false, packId: "satrya_twk", packName: "", name: "Peserta", school: "",
+      active: false, packId: "paket_twk", packName: "", name: "Peserta", school: "",
       items: [], answers: {}, doubts: {}, current: 0,
       totalSec: 4500, remainSec: 4500, timerId: null,
       lastResult: null, filterStatus: "all", filterCat: "ALL"
@@ -3450,8 +3446,8 @@
 
     function startExam(packOverride) {
       const picked = document.querySelector("input[name='packMode']:checked");
-      const packId = packOverride || (picked ? picked.value : "satrya_twk");
-      const pack = PACKAGES[packId] || PACKAGES.satrya_twk;
+      const packId = packOverride || (picked ? picked.value : "paket_twk");
+      const pack = PACKAGES[packId] || PACKAGES.paket_twk;
 
       const nama = document.getElementById("inputNama").value.trim() || "Peserta";
       const sekolah = document.getElementById("inputSekolah").value.trim();
@@ -3544,15 +3540,13 @@
 
     function renderExamQuestion() {
       const i = catState.current;
-      const q = catState.items[i]; // [src, num, cat, text, options, correctIdx, explanation]
+      const q = catState.items[i]; // [group, num, cat, text, options, correctIdx, explanation]
       if (!q) return;
 
-      const [src, num, cat, text, options] = q;
-      const srcLabel = src === "satrya" ? `satrya.app ${cat} #${num}` : `Wayground #${num}`;
+      const [, , cat, text, options] = q;
 
       document.getElementById("questionNumLabel").textContent = `Soal ${i + 1} dari ${catState.items.length}`;
       document.getElementById("questionCatBadge").textContent = cat;
-      document.getElementById("questionSrcBadge").textContent = srcLabel;
       document.getElementById("questionText").textContent = text;
 
       const sel = catState.answers[i];
@@ -3648,7 +3642,7 @@
       const catStats = {};
 
       const details = catState.items.map((q, idx) => {
-        const [src, num, cat, text, options, correctIdx, explanation] = q;
+        const [, , cat, text, options, correctIdx, explanation] = q;
         if (!catStats[cat]) catStats[cat] = { correct: 0, total: 0 };
         catStats[cat].total += 1;
 
@@ -3661,7 +3655,6 @@
 
         return {
           no: idx + 1,
-          srcLabel: src === "satrya" ? `satrya.app ${cat} #${num}` : `Wayground #${num}`,
           cat, text, options, correctIdx, userIdx, status, wasDoubt, explanation
         };
       });
@@ -3741,7 +3734,6 @@
               <div style="display:flex; align-items:center; gap:0.4rem; flex-wrap:wrap;">
                 <strong>Soal #${d.no}</strong>
                 <span class="badge badge-red">${escapeHtml(d.cat)}</span>
-                <span class="badge badge-gray">${escapeHtml(d.srcLabel)}</span>
                 ${d.wasDoubt ? `<span class="badge badge-outline-red">Ragu-Ragu</span>` : ""}
               </div>
               ${badge}
@@ -3773,7 +3765,7 @@
       });
     });
 
-    document.getElementById("btnRetryExam").addEventListener("click", () => startExam(catState.lastResult ? catState.lastResult.packId : "satrya_twk"));
+    document.getElementById("btnRetryExam").addEventListener("click", () => startExam(catState.lastResult ? catState.lastResult.packId : "paket_twk"));
     document.getElementById("btnBackIntro").addEventListener("click", () => showTryoutState("tryoutIntroScreen"));
     document.getElementById("btnCopySummary").addEventListener("click", () => {
       const r = catState.lastResult;
