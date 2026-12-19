@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DPPI Kabupaten Batang — Portal Resmi &amp; Try Out Capaska se-Indonesia</title>
+  <title>DPPI Kabupaten Batang — Portal Resmi &amp; Try Out Capaska</title>
   <meta name="description" content="Portal resmi digital Pelaksana Daerah Duta Pancasila Paskibraka Indonesia (DPPI) Kabupaten Batang bersama Badan Kesbangpol Kabupaten Batang. Informasi Seleksi Paskibraka, Try Out CAT Capaska terbuka untuk umum se-Indonesia (184 Soal TWK & TIU), dan Berita." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,7 +30,6 @@
       --text-muted: #525252;
       --text-subtle: #6B7280;
 
-      /* Status Benar / Tersimpan */
       --correct-accent: #15803D;
       --correct-bg: #F0FDF4;
       --correct-border: #BBF7D0;
@@ -51,17 +50,8 @@
       --transition: 0.18s ease;
     }
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 16px;
-      -webkit-text-size-adjust: 100%;
-    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
 
     body {
       font-family: 'Fira Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -74,26 +64,10 @@
       overflow-x: hidden;
     }
 
-    img, svg {
-      display: block;
-      max-width: 100%;
-    }
-
-    button, input, select, textarea {
-      font-family: inherit;
-      font-size: inherit;
-      color: inherit;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    :focus-visible {
-      outline: 2px solid var(--red);
-      outline-offset: 2px;
-    }
+    img, svg { display: block; max-width: 100%; }
+    button, input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+    a { color: inherit; text-decoration: none; }
+    :focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 
     .container {
       width: 100%;
@@ -103,10 +77,7 @@
       padding-left: 1.1rem;
       padding-right: 1.1rem;
     }
-
-    .hidden {
-      display: none !important;
-    }
+    .hidden { display: none !important; }
 
     /* =====================================================================
        BUTTONS & BADGES
@@ -128,101 +99,30 @@
       white-space: nowrap;
       text-align: center;
     }
+    .btn:active { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.48; cursor: not-allowed; transform: none; }
 
-    .btn:active {
-      transform: translateY(1px);
-    }
+    .btn-primary { background-color: var(--red); color: #FFFFFF; border-color: var(--red); box-shadow: 0 2px 8px rgba(185, 28, 28, 0.22); }
+    .btn-primary:hover:not(:disabled) { background-color: var(--red-dark); border-color: var(--red-dark); }
 
-    .btn:disabled {
-      opacity: 0.48;
-      cursor: not-allowed;
-      transform: none;
-    }
+    .btn-white { background-color: #FFFFFF; color: var(--red); border-color: #FFFFFF; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12); }
+    .btn-white:hover:not(:disabled) { background-color: var(--bg-red-soft); border-color: var(--bg-red-soft); }
 
-    .btn-primary {
-      background-color: var(--red);
-      color: #FFFFFF;
-      border-color: var(--red);
-      box-shadow: 0 2px 8px rgba(185, 28, 28, 0.22);
-    }
+    .btn-outline { background-color: #FFFFFF; color: var(--text-main); border-color: var(--border-strong); }
+    .btn-outline:hover:not(:disabled) { border-color: var(--red); color: var(--red); background-color: var(--bg-red-tint); }
 
-    .btn-primary:hover:not(:disabled) {
-      background-color: var(--red-dark);
-      border-color: var(--red-dark);
-    }
+    .btn-outline-white { background-color: rgba(255, 255, 255, 0.1); color: #FFFFFF; border-color: rgba(255, 255, 255, 0.72); }
+    .btn-outline-white:hover:not(:disabled) { background-color: rgba(255, 255, 255, 0.22); border-color: #FFFFFF; }
 
-    .btn-white {
-      background-color: #FFFFFF;
-      color: var(--red);
-      border-color: #FFFFFF;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
-    }
+    .btn-soft-red { background-color: var(--bg-red-tint); color: var(--red); border-color: var(--red-border); }
+    .btn-soft-red:hover:not(:disabled) { background-color: #FEE2E2; }
 
-    .btn-white:hover:not(:disabled) {
-      background-color: var(--bg-red-soft);
-      border-color: var(--bg-red-soft);
-    }
+    .btn-ghost { background-color: transparent; color: var(--text-muted); border-color: transparent; }
+    .btn-ghost:hover:not(:disabled) { background-color: var(--bg-soft); color: var(--red); }
 
-    .btn-outline {
-      background-color: #FFFFFF;
-      color: var(--text-main);
-      border-color: var(--border-strong);
-    }
-
-    .btn-outline:hover:not(:disabled) {
-      border-color: var(--red);
-      color: var(--red);
-      background-color: var(--bg-red-tint);
-    }
-
-    .btn-outline-white {
-      background-color: rgba(255, 255, 255, 0.1);
-      color: #FFFFFF;
-      border-color: rgba(255, 255, 255, 0.72);
-    }
-
-    .btn-outline-white:hover:not(:disabled) {
-      background-color: rgba(255, 255, 255, 0.22);
-      border-color: #FFFFFF;
-    }
-
-    .btn-soft-red {
-      background-color: var(--bg-red-tint);
-      color: var(--red);
-      border-color: var(--red-border);
-    }
-
-    .btn-soft-red:hover:not(:disabled) {
-      background-color: #FEE2E2;
-    }
-
-    .btn-ghost {
-      background-color: transparent;
-      color: var(--text-muted);
-      border-color: transparent;
-    }
-
-    .btn-ghost:hover:not(:disabled) {
-      background-color: var(--bg-soft);
-      color: var(--red);
-    }
-
-    .btn-sm {
-      min-height: 38px;
-      padding: 0.45rem 0.9rem;
-      font-size: 0.87rem;
-    }
-
-    .btn-lg {
-      min-height: 48px;
-      padding: 0.82rem 1.55rem;
-      font-size: 1rem;
-      border-radius: var(--radius-md);
-    }
-
-    .btn-full {
-      width: 100%;
-    }
+    .btn-sm { min-height: 38px; padding: 0.45rem 0.9rem; font-size: 0.87rem; }
+    .btn-lg { min-height: 48px; padding: 0.82rem 1.55rem; font-size: 1rem; border-radius: var(--radius-md); }
+    .btn-full { width: 100%; }
 
     .badge {
       display: inline-flex;
@@ -235,56 +135,25 @@
       letter-spacing: 0.02em;
       white-space: nowrap;
     }
-
-    .badge-red {
-      background-color: var(--bg-red-tint);
-      color: var(--red);
-      border: 1px solid var(--red-border);
-    }
-
-    .badge-solid-red {
-      background-color: var(--red);
-      color: #FFFFFF;
-      border: 1px solid var(--red);
-    }
-
-    .badge-outline-red {
-      background-color: #FFFFFF;
-      color: var(--red);
-      border: 1px dashed var(--red);
-    }
-
-    .badge-white {
-      background-color: rgba(255, 255, 255, 0.16);
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.45);
-    }
-
-    .badge-gray {
-      background-color: var(--bg-soft);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-    }
-
-    .badge-correct {
-      background-color: var(--correct-bg);
-      color: var(--correct-accent);
-      border: 1px solid var(--correct-border);
-    }
+    .badge-red { background-color: var(--bg-red-tint); color: var(--red); border: 1px solid var(--red-border); }
+    .badge-solid-red { background-color: var(--red); color: #FFFFFF; border: 1px solid var(--red); }
+    .badge-outline-red { background-color: #FFFFFF; color: var(--red); border: 1px dashed var(--red); }
+    .badge-white { background-color: rgba(255, 255, 255, 0.16); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.45); }
+    .badge-gray { background-color: var(--bg-soft); color: var(--text-muted); border: 1px solid var(--border); }
+    .badge-correct { background-color: var(--correct-bg); color: var(--correct-accent); border: 1px solid var(--correct-border); }
 
     /* =====================================================================
-       1. TOP IDENTITY BAR — PUTIH BERSIH + GARIS ATAS MERAH 4PX
+       1. TOP IDENTITY BAR & 2. STICKY NAVBAR
        ===================================================================== */
     .top-identity-bar {
+      width: 100%;
       background-color: #FFFFFF;
       border-top: 4px solid var(--red);
-      border-bottom: 1px solid var(--red-border);
-      padding: 0.85rem 0;
+      border-bottom: 1px solid #FEE2E2;
+      padding: 18px 16px 14px;
+      margin: 0;
     }
 
-    /* =====================================================================
-       2. STICKY NAVBAR — TEPAT 4 MENU + CTA MERAH
-       ===================================================================== */
     .site-nav-wrap {
       position: sticky;
       top: 0;
@@ -295,38 +164,11 @@
       border-bottom: 1px solid var(--border);
       box-shadow: var(--shadow-xs);
     }
+    .nav-bar { height: var(--nav-h); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .nav-mobile-brand { display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 800; font-size: 0.95rem; color: var(--red-dark); }
+    .nav-mobile-brand .dot { width: 9px; height: 9px; border-radius: 50%; background-color: var(--red); }
 
-    .nav-bar {
-      height: var(--nav-h);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-
-    .nav-mobile-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-weight: 800;
-      font-size: 0.95rem;
-      color: var(--red-dark);
-    }
-
-    .nav-mobile-brand .dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background-color: var(--red);
-    }
-
-    .nav-desktop {
-      display: none;
-      align-items: center;
-      gap: 0.3rem;
-      height: 100%;
-    }
-
+    .nav-desktop { display: none; align-items: center; gap: 0.3rem; height: 100%; }
     .nav-link {
       position: relative;
       display: inline-flex;
@@ -339,7 +181,6 @@
       transition: color var(--transition);
       white-space: nowrap;
     }
-
     .nav-link::after {
       content: "";
       position: absolute;
@@ -352,26 +193,11 @@
       transform: scaleX(0);
       transition: transform var(--transition);
     }
+    .nav-link:hover, .nav-link.active { color: var(--red); }
+    .nav-link.active::after { transform: scaleX(1); }
 
-    .nav-link:hover,
-    .nav-link.active {
-      color: var(--red);
-    }
-
-    .nav-link.active::after {
-      transform: scaleX(1);
-    }
-
-    .nav-right-desktop {
-      display: none;
-      align-items: center;
-    }
-
-    .nav-mobile-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
+    .nav-right-desktop { display: none; align-items: center; }
+    .nav-mobile-actions { display: flex; align-items: center; gap: 0.5rem; }
 
     .menu-toggle {
       display: inline-flex;
@@ -385,12 +211,7 @@
       color: var(--text-main);
       cursor: pointer;
     }
-
-    .menu-toggle:hover {
-      background-color: var(--bg-red-soft);
-      border-color: var(--red-border);
-      color: var(--red);
-    }
+    .menu-toggle:hover { background-color: var(--bg-red-soft); border-color: var(--red-border); color: var(--red); }
 
     .nav-mobile-drawer {
       display: none;
@@ -400,127 +221,43 @@
       box-shadow: var(--shadow-md);
       padding: 0.75rem 1.1rem 1.1rem;
     }
-
-    .nav-mobile-drawer.open {
-      display: block;
-    }
-
-    .nav-mobile-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-    }
-
-    .nav-mobile-list .nav-link {
-      height: 44px;
-      padding: 0 0.9rem;
-      border-radius: var(--radius-sm);
-    }
-
-    .nav-mobile-list .nav-link::after {
-      display: none;
-    }
-
-    .nav-mobile-list .nav-link.active {
-      background-color: var(--bg-red-tint);
-      color: var(--red);
-    }
-
-    .nav-mobile-list .btn {
-      margin-top: 0.55rem;
-      width: 100%;
-    }
+    .nav-mobile-drawer.open { display: block; }
+    .nav-mobile-list { display: flex; flex-direction: column; gap: 0.3rem; }
+    .nav-mobile-list .nav-link { height: 44px; padding: 0 0.9rem; border-radius: var(--radius-sm); }
+    .nav-mobile-list .nav-link::after { display: none; }
+    .nav-mobile-list .nav-link.active { background-color: var(--bg-red-tint); color: var(--red); }
+    .nav-mobile-list .btn { margin-top: 0.55rem; width: 100%; }
 
     /* =====================================================================
        LAYOUT & SECTION HELPERS
        ===================================================================== */
-    main {
-      flex: 1 0 auto;
-    }
-
-    .page-view {
-      animation: fadeInView 0.2s ease;
-    }
-
+    main { flex: 1 0 auto; }
+    .page-view { animation: fadeInView 0.2s ease; }
     @keyframes fadeInView {
       from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    .section {
-      padding: 3.15rem 0;
-    }
+    .section { padding: 3.15rem 0; }
+    .section-soft { background-color: var(--bg-red-soft); border-top: 1px solid var(--red-border); border-bottom: 1px solid var(--red-border); }
+    .section-neutral { background-color: var(--bg-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 
-    .section-soft {
-      background-color: var(--bg-red-soft);
-      border-top: 1px solid var(--red-border);
-      border-bottom: 1px solid var(--red-border);
-    }
-
-    .section-neutral {
-      background-color: var(--bg-soft);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-header {
-      max-width: 720px;
-      margin-bottom: 1.9rem;
-    }
-
-    .section-kicker {
-      display: inline-block;
-      font-size: 0.77rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--red);
-      margin-bottom: 0.4rem;
-    }
-
-    .section-title {
-      font-size: clamp(1.48rem, 3vw, 2.02rem);
-      font-weight: 800;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      color: var(--text-main);
-      margin-bottom: 0.5rem;
-    }
-
-    .section-desc {
-      color: var(--text-muted);
-      font-size: 0.98rem;
-    }
+    .section-header { max-width: 720px; margin-bottom: 1.9rem; }
+    .section-kicker { display: inline-block; font-size: 0.77rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--red); margin-bottom: 0.4rem; }
+    .section-title { font-size: clamp(1.48rem, 3vw, 2.02rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; color: var(--text-main); margin-bottom: 0.5rem; }
+    .section-desc { color: var(--text-muted); font-size: 0.98rem; }
 
     .page-hero-strip {
       background-color: var(--red);
       background-image:
         linear-gradient(125deg, #B91C1C 0%, #991B1B 100%),
-        repeating-linear-gradient(
-          45deg,
-          rgba(255, 255, 255, 0.04) 0,
-          rgba(255, 255, 255, 0.04) 1px,
-          transparent 1px,
-          transparent 24px
-        );
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.04) 0, rgba(255,255,255,0.04) 1px, transparent 1px, transparent 24px);
       color: #FFFFFF;
       padding: 2.35rem 0 2.6rem;
       border-bottom: 3px solid var(--red-border);
     }
-
-    .page-hero-strip h1 {
-      font-size: clamp(1.62rem, 3.5vw, 2.35rem);
-      font-weight: 800;
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      margin: 0.65rem 0 0.45rem;
-    }
-
-    .page-hero-strip p {
-      color: rgba(255, 255, 255, 0.92);
-      max-width: 720px;
-      font-size: 0.98rem;
-    }
+    .page-hero-strip h1 { font-size: clamp(1.62rem, 3.5vw, 2.35rem); font-weight: 800; line-height: 1.18; letter-spacing: -0.02em; margin: 0.65rem 0 0.45rem; }
+    .page-hero-strip p { color: rgba(255, 255, 255, 0.92); max-width: 740px; font-size: 0.98rem; }
 
     /* =====================================================================
        A. BERANDA (#beranda)
@@ -528,26 +265,14 @@
     .hero-banner {
       position: relative;
       background:
-        repeating-linear-gradient(
-          -45deg,
-          rgba(255, 255, 255, 0.055) 0,
-          rgba(255, 255, 255, 0.055) 1px,
-          transparent 1px,
-          transparent 22px
-        ),
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.055) 0, rgba(255,255,255,0.055) 1px, transparent 1px, transparent 22px),
         linear-gradient(130deg, #B91C1C 0%, #991B1B 100%);
       color: #FFFFFF;
       padding: 3.1rem 0 3.5rem;
       border-bottom: 3px solid var(--red-border);
       overflow: hidden;
     }
-
-    .hero-inner {
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-    }
-
+    .hero-inner { display: flex; flex-direction: column; gap: 2rem; }
     .hero-kicker {
       display: inline-flex;
       align-items: center;
@@ -562,37 +287,11 @@
       letter-spacing: 0.02em;
       margin-bottom: 1rem;
     }
+    .hero-title { font-size: clamp(1.9rem, 4.4vw, 3rem); font-weight: 800; line-height: 1.14; letter-spacing: -0.025em; margin-bottom: 1rem; max-width: 780px; }
+    .hero-subtitle { font-size: clamp(0.98rem, 1.8vw, 1.12rem); color: rgba(255, 255, 255, 0.92); line-height: 1.62; margin-bottom: 1.65rem; max-width: 680px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
 
-    .hero-title {
-      font-size: clamp(1.9rem, 4.4vw, 3rem);
-      font-weight: 800;
-      line-height: 1.14;
-      letter-spacing: -0.025em;
-      margin-bottom: 1rem;
-      max-width: 780px;
-    }
-
-    .hero-subtitle {
-      font-size: clamp(0.98rem, 1.8vw, 1.12rem);
-      color: rgba(255, 255, 255, 0.92);
-      line-height: 1.62;
-      margin-bottom: 1.65rem;
-      max-width: 680px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      align-items: center;
-    }
-
-    .hero-stats-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.85rem;
-    }
-
+    .hero-stats-grid { display: grid; grid-template-columns: 1fr; gap: 0.85rem; }
     .hero-stat-card {
       background-color: rgba(255, 255, 255, 0.12);
       border: 1px solid rgba(255, 255, 255, 0.28);
@@ -600,27 +299,10 @@
       padding: 1.1rem 1.2rem;
       backdrop-filter: blur(4px);
     }
+    .hero-stat-val { font-size: 1.32rem; font-weight: 800; color: #FFFFFF; line-height: 1.2; margin-bottom: 0.2rem; }
+    .hero-stat-desc { font-size: 0.84rem; color: rgba(255, 255, 255, 0.88); line-height: 1.38; }
 
-    .hero-stat-val {
-      font-size: 1.32rem;
-      font-weight: 800;
-      color: #FFFFFF;
-      line-height: 1.2;
-      margin-bottom: 0.2rem;
-    }
-
-    .hero-stat-desc {
-      font-size: 0.84rem;
-      color: rgba(255, 255, 255, 0.88);
-      line-height: 1.38;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.15rem;
-    }
-
+    .services-grid { display: grid; grid-template-columns: 1fr; gap: 1.15rem; }
     .service-card {
       background-color: #FFFFFF;
       border: 1px solid var(--border);
@@ -634,80 +316,26 @@
       gap: 0.9rem;
       transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
     }
-
-    .service-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--red-border);
-    }
-
+    .service-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--red-border); }
     .service-icon {
-      width: 44px;
-      height: 44px;
+      width: 44px; height: 44px;
       border-radius: var(--radius-sm);
       background-color: var(--bg-red-tint);
       color: var(--red);
       border: 1px solid var(--red-border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      display: flex; align-items: center; justify-content: center;
       margin-bottom: 0.75rem;
     }
+    .service-card h3 { font-size: 1.12rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.35rem; }
+    .service-card p { font-size: 0.92rem; color: var(--text-muted); }
 
-    .service-card h3 {
-      font-size: 1.12rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 0.35rem;
-    }
+    .pillars-grid { display: grid; grid-template-columns: 1fr; gap: 1.15rem; }
+    .pillar-card { background-color: #FFFFFF; border: 1px solid var(--red-border); border-radius: var(--radius-md); padding: 1.4rem; display: flex; flex-direction: column; gap: 0.65rem; box-shadow: var(--shadow-xs); }
+    .pillar-num { font-size: 1.35rem; font-weight: 800; color: var(--red); line-height: 1; }
+    .pillar-card h3 { font-size: 1.06rem; font-weight: 800; color: var(--text-main); line-height: 1.3; }
+    .pillar-card p { font-size: 0.91rem; color: var(--text-muted); }
 
-    .service-card p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.15rem;
-    }
-
-    .pillar-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--red-border);
-      border-radius: var(--radius-md);
-      padding: 1.4rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      box-shadow: var(--shadow-xs);
-    }
-
-    .pillar-num {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--red);
-      line-height: 1;
-    }
-
-    .pillar-card h3 {
-      font-size: 1.06rem;
-      font-weight: 800;
-      color: var(--text-main);
-      line-height: 1.3;
-    }
-
-    .pillar-card p {
-      font-size: 0.91rem;
-      color: var(--text-muted);
-    }
-
-    .dual-feature-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.25rem;
-    }
-
+    .dual-feature-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
     .feature-box {
       background-color: #FFFFFF;
       border: 1px solid var(--border);
@@ -715,66 +343,16 @@
       border-radius: var(--radius-lg);
       padding: 1.65rem;
       box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 1.2rem;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 1.2rem;
     }
+    .feature-box.highlight-red { background-color: var(--red); border-color: var(--red); color: #FFFFFF; }
+    .feature-box h3 { font-size: 1.28rem; font-weight: 800; line-height: 1.25; margin: 0.6rem 0 0.45rem; }
+    .feature-box p { font-size: 0.95rem; color: var(--text-muted); }
+    .feature-box.highlight-red p { color: rgba(255, 255, 255, 0.9); }
 
-    .feature-box.highlight-red {
-      background-color: var(--red);
-      border-color: var(--red);
-      color: #FFFFFF;
-    }
-
-    .feature-box h3 {
-      font-size: 1.28rem;
-      font-weight: 800;
-      line-height: 1.25;
-      margin: 0.6rem 0 0.45rem;
-    }
-
-    .feature-box p {
-      font-size: 0.95rem;
-      color: var(--text-muted);
-    }
-
-    .feature-box.highlight-red p {
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    .mini-stepper {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.65rem;
-      margin-top: 0.9rem;
-    }
-
-    .mini-step {
-      background-color: var(--bg-red-soft);
-      border: 1px solid var(--red-border);
-      border-radius: var(--radius-sm);
-      padding: 0.65rem 0.75rem;
-      font-size: 0.83rem;
-      font-weight: 600;
-      color: var(--text-main);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .mini-step span {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background-color: var(--red);
-      color: #FFFFFF;
-      font-size: 0.75rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
+    .mini-stepper { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.65rem; margin-top: 0.9rem; }
+    .mini-step { background-color: var(--bg-red-soft); border: 1px solid var(--red-border); border-radius: var(--radius-sm); padding: 0.65rem 0.75rem; font-size: 0.83rem; font-weight: 600; color: var(--text-main); display: flex; align-items: center; gap: 0.5rem; }
+    .mini-step span { width: 22px; height: 22px; border-radius: 50%; background-color: var(--red); color: #FFFFFF; font-size: 0.75rem; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
 
     /* =====================================================================
        B. SELEKSI PASKIBRAKA (#seleksi)
@@ -785,223 +363,46 @@
       border-left: 5px solid var(--red);
       border-radius: var(--radius-md);
       padding: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      gap: 1.15rem;
-      align-items: flex-start;
-      justify-content: space-between;
+      display: flex; flex-direction: column; gap: 1.15rem; align-items: flex-start; justify-content: space-between;
       margin-bottom: 2.25rem;
     }
+    .official-portal-banner h2 { font-size: 1.26rem; font-weight: 800; color: var(--text-main); margin: 0.35rem 0; }
+    .official-portal-banner p { font-size: 0.94rem; color: var(--text-muted); max-width: 680px; }
 
-    .official-portal-banner h2 {
-      font-size: 1.26rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin: 0.35rem 0 0.35rem;
-    }
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--red-border); border-radius: var(--radius-md); background-color: #FFFFFF; box-shadow: var(--shadow-xs); }
+    .compare-table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.93rem; }
+    .compare-table th, .compare-table td { padding: 0.95rem 1.15rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .compare-table thead th { background-color: var(--red); color: #FFFFFF; font-weight: 700; font-size: 0.9rem; }
+    .compare-table tbody tr:nth-child(even) { background-color: var(--bg-red-soft); }
+    .compare-table tbody tr:last-child td { border-bottom: none; }
+    .compare-table tbody td:first-child { font-weight: 700; color: var(--text-main); width: 24%; }
 
-    .official-portal-banner p {
-      font-size: 0.94rem;
-      color: var(--text-muted);
-      max-width: 680px;
-    }
+    .stepper-list { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    .stepper-card { background-color: #FFFFFF; border: 1px solid var(--border); border-left: 4px solid var(--red); border-radius: var(--radius-md); padding: 1.2rem 1.25rem; display: flex; gap: 1rem; align-items: flex-start; box-shadow: var(--shadow-xs); }
+    .stepper-badge { width: 34px; height: 34px; border-radius: 50%; background-color: var(--red); color: #FFFFFF; font-weight: 800; font-size: 0.94rem; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .stepper-card h4 { font-size: 1rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.25rem; }
+    .stepper-card p { font-size: 0.89rem; color: var(--text-muted); line-height: 1.48; }
 
-    .table-wrap {
-      width: 100%;
-      overflow-x: auto;
-      border: 1px solid var(--red-border);
-      border-radius: var(--radius-md);
-      background-color: #FFFFFF;
-      box-shadow: var(--shadow-xs);
-    }
+    .levels-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    .level-card { background-color: #FFFFFF; border: 1px solid var(--red-border); border-top: 3px solid var(--red); border-radius: var(--radius-md); padding: 1.25rem; }
+    .level-step { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; color: var(--red); letter-spacing: 0.06em; margin-bottom: 0.35rem; }
+    .level-card h4 { font-size: 1.04rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.35rem; }
+    .level-card p { font-size: 0.89rem; color: var(--text-muted); }
 
-    .compare-table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 620px;
-      font-size: 0.93rem;
-    }
-
-    .compare-table th,
-    .compare-table td {
-      padding: 0.95rem 1.15rem;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    .compare-table thead th {
-      background-color: var(--red);
-      color: #FFFFFF;
-      font-weight: 700;
-      font-size: 0.9rem;
-    }
-
-    .compare-table tbody tr:nth-child(even) {
-      background-color: var(--bg-red-soft);
-    }
-
-    .compare-table tbody tr:last-child td {
-      border-bottom: none;
-    }
-
-    .compare-table tbody td:first-child {
-      font-weight: 700;
-      color: var(--text-main);
-      width: 24%;
-    }
-
-    .stepper-list {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-    }
-
-    .stepper-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--red);
-      border-radius: var(--radius-md);
-      padding: 1.2rem 1.25rem;
-      display: flex;
-      gap: 1rem;
-      align-items: flex-start;
-      box-shadow: var(--shadow-xs);
-    }
-
-    .stepper-badge {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background-color: var(--red);
-      color: #FFFFFF;
-      font-weight: 800;
-      font-size: 0.94rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .stepper-card h4 {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 0.25rem;
-    }
-
-    .stepper-card p {
-      font-size: 0.89rem;
-      color: var(--text-muted);
-      line-height: 1.48;
-    }
-
-    .levels-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-    }
-
-    .level-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--red-border);
-      border-top: 3px solid var(--red);
-      border-radius: var(--radius-md);
-      padding: 1.25rem;
-    }
-
-    .level-step {
-      font-size: 0.76rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--red);
-      letter-spacing: 0.06em;
-      margin-bottom: 0.35rem;
-    }
-
-    .level-card h4 {
-      font-size: 1.04rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 0.35rem;
-    }
-
-    .level-card p {
-      font-size: 0.89rem;
-      color: var(--text-muted);
-    }
-
-    .info-callout {
-      margin-top: 1.4rem;
-      background-color: var(--bg-red-soft);
-      border: 1px solid var(--red-border);
-      border-left: 4px solid var(--red);
-      border-radius: var(--radius-sm);
-      padding: 0.95rem 1.1rem;
-      font-size: 0.89rem;
-      color: var(--text-main);
-    }
+    .info-callout { margin-top: 1.4rem; background-color: var(--bg-red-soft); border: 1px solid var(--red-border); border-left: 4px solid var(--red); border-radius: var(--radius-sm); padding: 0.95rem 1.1rem; font-size: 0.89rem; color: var(--text-main); }
 
     /* =====================================================================
-       C. TRY OUT CAPASKA (#tryout) — 184 SOAL & 5 PAKET
+       C. TRY OUT CAPASKA (#tryout)
        ===================================================================== */
-    .tryout-container {
-      max-width: 920px;
-      margin: 0 auto;
-    }
+    .tryout-container { max-width: 920px; margin: 0 auto; }
+    .panel { background-color: #FFFFFF; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.45rem; box-shadow: var(--shadow-sm); margin-bottom: 1.25rem; }
+    .panel-title { font-size: 1.05rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.35rem; }
+    .panel-subtitle { font-size: 0.86rem; color: var(--text-subtle); margin-bottom: 1rem; }
 
-    .panel {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 1.45rem;
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 1.25rem;
-    }
-
-    .panel-title {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 0.35rem;
-    }
-
-    .panel-subtitle {
-      font-size: 0.86rem;
-      color: var(--text-subtle);
-      margin-bottom: 1rem;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.95rem;
-    }
-
-    .form-group-full {
-      grid-column: 1 / -1;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text-main);
-      margin-bottom: 0.38rem;
-    }
-
-    .req-star {
-      color: var(--red);
-      font-weight: 800;
-      margin-left: 2px;
-    }
-
-    .field-hint {
-      display: block;
-      font-size: 0.78rem;
-      color: var(--text-subtle);
-      margin-top: 0.28rem;
-    }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 0.95rem; }
+    .form-group label { display: block; font-size: 0.88rem; font-weight: 600; color: var(--text-main); margin-bottom: 0.38rem; }
+    .req-star { color: var(--red); font-weight: 800; margin-left: 2px; }
+    .field-hint { display: block; font-size: 0.78rem; color: var(--text-subtle); margin-top: 0.28rem; }
 
     .form-control {
       width: 100%;
@@ -1013,23 +414,13 @@
       color: var(--text-main);
       transition: border-color var(--transition), box-shadow var(--transition);
     }
-
-    textarea.form-control {
-      min-height: 76px;
-      resize: vertical;
-      line-height: 1.45;
+    select.form-control {
+      cursor: pointer;
+      padding-right: 2rem;
     }
-
-    .form-control:focus {
-      outline: none;
-      border-color: var(--red);
-      box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.12);
-    }
-
-    .form-control.is-invalid {
-      border-color: var(--red);
-      background-color: var(--bg-red-soft);
-    }
+    textarea.form-control { min-height: 70px; resize: vertical; line-height: 1.45; }
+    .form-control:focus { outline: none; border-color: var(--red); box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.12); }
+    .form-control.is-invalid { border-color: var(--red); background-color: var(--bg-red-soft); }
 
     .form-error {
       margin-top: 0.9rem;
@@ -1056,977 +447,178 @@
       line-height: 1.45;
       color: var(--text-main);
     }
+    .consent-row input[type="checkbox"] { margin-top: 0.18rem; width: 18px; height: 18px; accent-color: var(--red); flex-shrink: 0; }
 
-    .consent-row input[type="checkbox"] {
-      margin-top: 0.18rem;
-      width: 18px;
-      height: 18px;
-      accent-color: var(--red);
-      flex-shrink: 0;
-    }
+    .package-grid { display: grid; grid-template-columns: 1fr; gap: 0.85rem; margin-bottom: 1rem; }
+    .package-option { display: flex; align-items: flex-start; gap: 0.75rem; padding: 1rem; border: 1.5px solid var(--border); border-radius: var(--radius-md); cursor: pointer; background-color: #FFFFFF; transition: border-color var(--transition), background-color var(--transition); }
+    .package-option:hover { border-color: var(--red-border); background-color: var(--bg-red-soft); }
+    .package-option.selected { border-color: var(--red); background-color: var(--bg-red-tint); }
+    .package-option input[type="radio"] { margin-top: 0.25rem; accent-color: var(--red); width: 18px; height: 18px; flex-shrink: 0; }
+    .package-title { font-weight: 700; font-size: 0.95rem; color: var(--text-main); margin-bottom: 0.2rem; }
+    .package-meta { font-size: 0.82rem; color: var(--text-muted); }
 
-    .package-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.85rem;
-      margin-bottom: 1rem;
-    }
+    .checkbox-row { display: flex; align-items: center; gap: 0.65rem; min-height: 44px; padding: 0.65rem 0.95rem; background-color: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-sm); cursor: pointer; font-size: 0.91rem; font-weight: 500; color: var(--text-main); margin-bottom: 1.15rem; }
+    .checkbox-row input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--red); flex-shrink: 0; }
 
-    .package-option {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.75rem;
-      padding: 1rem;
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius-md);
-      cursor: pointer;
-      background-color: #FFFFFF;
-      transition: border-color var(--transition), background-color var(--transition);
-    }
-
-    .package-option:hover {
-      border-color: var(--red-border);
-      background-color: var(--bg-red-soft);
-    }
-
-    .package-option.selected {
-      border-color: var(--red);
-      background-color: var(--bg-red-tint);
-    }
-
-    .package-option input[type="radio"] {
-      margin-top: 0.25rem;
-      accent-color: var(--red);
-      width: 18px;
-      height: 18px;
-      flex-shrink: 0;
-    }
-
-    .package-title {
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--text-main);
-      margin-bottom: 0.2rem;
-    }
-
-    .package-meta {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-    }
-
-    .checkbox-row {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      min-height: 44px;
-      padding: 0.65rem 0.95rem;
-      background-color: var(--bg-soft);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      font-size: 0.91rem;
-      font-weight: 500;
-      color: var(--text-main);
-      margin-bottom: 1.15rem;
-    }
-
-    .checkbox-row input[type="checkbox"] {
-      width: 18px;
-      height: 18px;
-      accent-color: var(--red);
-      flex-shrink: 0;
-    }
-
-    .history-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.85rem;
-      padding: 0.85rem 1rem;
-      background-color: var(--bg-red-soft);
-      border: 1px solid var(--red-border);
-      border-radius: var(--radius-sm);
-      flex-wrap: wrap;
-    }
-
-    .history-score {
-      font-weight: 800;
-      font-size: 1.15rem;
-      color: var(--red);
-    }
+    .history-item { display: flex; align-items: center; justify-content: space-between; gap: 0.85rem; padding: 0.85rem 1rem; background-color: var(--bg-red-soft); border: 1px solid var(--red-border); border-radius: var(--radius-sm); flex-wrap: wrap; }
+    .history-score { font-weight: 800; font-size: 1.15rem; color: var(--red); }
 
     .sync-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      padding: 0.75rem 0.95rem;
-      border-radius: var(--radius-sm);
-      font-size: 0.87rem;
-      font-weight: 600;
-      margin-bottom: 1rem;
-      border: 1px solid var(--border);
-      background-color: var(--bg-soft);
-      color: var(--text-main);
+      display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap;
+      padding: 0.78rem 1rem; border-radius: var(--radius-sm); font-size: 0.88rem; font-weight: 600;
+      margin-bottom: 1rem; border: 1px solid var(--border); background-color: var(--bg-soft); color: var(--text-main);
     }
-
-    .sync-banner.is-ok {
-      background-color: var(--correct-bg);
-      border-color: var(--correct-border);
-      color: #14532D;
-    }
-
-    .sync-banner.is-err {
-      background-color: var(--bg-red-tint);
-      border-color: var(--red-border);
-      color: var(--red-dark);
-    }
+    .sync-banner.is-ok { background-color: var(--correct-bg); border-color: var(--correct-border); color: #14532D; }
+    .sync-banner.is-err { background-color: var(--bg-red-tint); border-color: var(--red-border); color: var(--red-dark); }
 
     /* EXAM CAT SCREEN */
-    .exam-topbar {
-      position: sticky;
-      top: var(--nav-h);
-      z-index: 80;
-      background-color: #FFFFFF;
-      border-bottom: 1px solid var(--red-border);
-      box-shadow: var(--shadow-xs);
-      padding: 0.7rem 0 0;
-      margin-bottom: 1.4rem;
-    }
+    .exam-topbar { position: sticky; top: var(--nav-h); z-index: 80; background-color: #FFFFFF; border-bottom: 1px solid var(--red-border); box-shadow: var(--shadow-xs); padding: 0.7rem 0 0; margin-bottom: 1.4rem; }
+    .exam-topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; padding-bottom: 0.65rem; }
+    .exam-pack-name { display: block; font-weight: 800; font-size: 0.95rem; color: var(--text-main); }
+    .exam-progress-text { font-size: 0.82rem; color: var(--text-muted); font-weight: 500; }
+    .exam-topbar-right { display: flex; align-items: center; gap: 0.6rem; }
+    .exam-progress-track { width: 100%; height: 4px; background-color: var(--bg-red-tint); overflow: hidden; }
+    .exam-progress-fill { height: 100%; background-color: var(--red); width: 0%; transition: width 0.25s ease; }
 
-    .exam-topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      padding-bottom: 0.65rem;
-    }
+    .timer-pill { display: inline-flex; align-items: center; gap: 0.42rem; min-height: 40px; padding: 0.35rem 0.9rem; border-radius: var(--radius-full); background-color: var(--bg-soft); border: 1.5px solid var(--border-strong); font-weight: 800; font-size: 0.98rem; font-variant-numeric: tabular-nums; color: var(--text-main); }
+    .timer-pill.warning-red { background-color: var(--red); border-color: var(--red-dark); color: #FFFFFF; animation: pulseWarn 1.05s ease-in-out infinite; }
+    @keyframes pulseWarn { 0%, 100% { opacity: 1; } 50% { opacity: 0.68; } }
 
-    .exam-pack-name {
-      display: block;
-      font-weight: 800;
-      font-size: 0.95rem;
-      color: var(--text-main);
-    }
+    .exam-layout { display: grid; grid-template-columns: 1fr; gap: 1.25rem; align-items: start; padding-bottom: 2.5rem; }
+    .question-card { background-color: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--red); border-radius: var(--radius-lg); padding: 1.45rem; box-shadow: var(--shadow-sm); }
+    .question-meta { display: flex; align-items: center; justify-content: space-between; gap: 0.55rem; flex-wrap: wrap; margin-bottom: 1.05rem; padding-bottom: 0.85rem; border-bottom: 1px solid var(--border); }
+    .question-badges { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .question-text { font-size: 1.07rem; font-weight: 600; line-height: 1.6; color: var(--text-main); margin-bottom: 1.25rem; }
 
-    .exam-progress-text {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
+    .options-list { display: flex; flex-direction: column; gap: 0.68rem; margin-bottom: 1.25rem; }
+    .option-btn { width: 100%; min-height: 48px; display: flex; align-items: flex-start; gap: 0.85rem; text-align: left; padding: 0.82rem 1rem; border-radius: var(--radius-md); border: 1.5px solid var(--border); background-color: #FFFFFF; cursor: pointer; transition: border-color var(--transition), background-color var(--transition); }
+    .option-btn:hover { border-color: var(--red-border); background-color: var(--bg-red-soft); }
+    .option-btn.selected { border-color: var(--red); background-color: var(--bg-red-tint); }
+    .option-letter { width: 30px; height: 30px; border-radius: var(--radius-sm); background-color: var(--bg-soft); border: 1px solid var(--border-strong); color: var(--text-main); font-weight: 700; font-size: 0.88rem; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .option-btn.selected .option-letter { background-color: var(--red); border-color: var(--red); color: #FFFFFF; }
+    .option-label { font-size: 0.96rem; line-height: 1.48; color: var(--text-main); padding-top: 0.14rem; }
 
-    .exam-topbar-right {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
+    .shortcut-hint { font-size: 0.78rem; color: var(--text-subtle); margin-bottom: 1rem; }
+    .exam-nav-actions { display: flex; align-items: center; justify-content: space-between; gap: 0.65rem; padding-top: 1.1rem; border-top: 1px solid var(--border); flex-wrap: wrap; }
+    .doubt-btn { background-color: #FFFFFF; border: 1.5px solid var(--border-strong); color: var(--text-muted); }
+    .doubt-btn.active { background-color: var(--bg-red-tint); border: 1.5px dashed var(--red); color: var(--red); }
 
-    .exam-progress-track {
-      width: 100%;
-      height: 4px;
-      background-color: var(--bg-red-tint);
-      overflow: hidden;
-    }
+    .nav-panel { background-color: #FFFFFF; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.15rem; box-shadow: var(--shadow-sm); }
+    .nav-panel-toggle { width: 100%; display: flex; align-items: center; justify-content: space-between; background: transparent; border: none; font-weight: 800; font-size: 0.94rem; color: var(--text-main); cursor: pointer; min-height: 36px; }
+    .nav-panel-body { margin-top: 0.85rem; }
+    .nav-panel-body.collapsed { display: none; }
+    .num-grid-scroll { max-height: 340px; overflow-y: auto; padding-right: 2px; margin-bottom: 0.95rem; }
+    .num-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.44rem; }
+    .num-btn { height: 38px; border-radius: var(--radius-xs); border: 1.5px solid var(--border-strong); background-color: #FFFFFF; color: var(--text-main); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all var(--transition); }
+    .num-btn.answered { background-color: var(--red); border-color: var(--red); color: #FFFFFF; }
+    .num-btn.doubt { background-color: var(--bg-red-tint); border: 1.5px dashed var(--red); color: var(--red); }
+    .num-btn.current { box-shadow: 0 0 0 2px #1A1A1A; }
 
-    .exam-progress-fill {
-      height: 100%;
-      background-color: var(--red);
-      width: 0%;
-      transition: width 0.25s ease;
-    }
+    .nav-summary-counts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; text-align: center; background-color: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.6rem 0.35rem; margin-bottom: 0.85rem; font-size: 0.77rem; color: var(--text-muted); }
+    .nav-summary-counts strong { display: block; font-size: 1.04rem; font-weight: 800; color: var(--text-main); }
 
-    .timer-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.42rem;
-      min-height: 40px;
-      padding: 0.35rem 0.9rem;
-      border-radius: var(--radius-full);
-      background-color: var(--bg-soft);
-      border: 1.5px solid var(--border-strong);
-      font-weight: 800;
-      font-size: 0.98rem;
-      font-variant-numeric: tabular-nums;
-      color: var(--text-main);
-    }
-
-    .timer-pill.warning-red {
-      background-color: var(--red);
-      border-color: var(--red-dark);
-      color: #FFFFFF;
-      animation: pulseWarn 1.05s ease-in-out infinite;
-    }
-
-    @keyframes pulseWarn {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.68; }
-    }
-
-    .exam-layout {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.25rem;
-      align-items: start;
-      padding-bottom: 2.5rem;
-    }
-
-    .question-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--red);
-      border-radius: var(--radius-lg);
-      padding: 1.45rem;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .question-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.55rem;
-      flex-wrap: wrap;
-      margin-bottom: 1.05rem;
-      padding-bottom: 0.85rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .question-badges {
-      display: flex;
-      align-items: center;
-      gap: 0.45rem;
-      flex-wrap: wrap;
-    }
-
-    .question-text {
-      font-size: 1.07rem;
-      font-weight: 600;
-      line-height: 1.6;
-      color: var(--text-main);
-      margin-bottom: 1.25rem;
-    }
-
-    .options-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.68rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .option-btn {
-      width: 100%;
-      min-height: 48px;
-      display: flex;
-      align-items: flex-start;
-      gap: 0.85rem;
-      text-align: left;
-      padding: 0.82rem 1rem;
-      border-radius: var(--radius-md);
-      border: 1.5px solid var(--border);
-      background-color: #FFFFFF;
-      cursor: pointer;
-      transition: border-color var(--transition), background-color var(--transition);
-    }
-
-    .option-btn:hover {
-      border-color: var(--red-border);
-      background-color: var(--bg-red-soft);
-    }
-
-    .option-btn.selected {
-      border-color: var(--red);
-      background-color: var(--bg-red-tint);
-    }
-
-    .option-letter {
-      width: 30px;
-      height: 30px;
-      border-radius: var(--radius-sm);
-      background-color: var(--bg-soft);
-      border: 1px solid var(--border-strong);
-      color: var(--text-main);
-      font-weight: 700;
-      font-size: 0.88rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .option-btn.selected .option-letter {
-      background-color: var(--red);
-      border-color: var(--red);
-      color: #FFFFFF;
-    }
-
-    .option-label {
-      font-size: 0.96rem;
-      line-height: 1.48;
-      color: var(--text-main);
-      padding-top: 0.14rem;
-    }
-
-    .shortcut-hint {
-      font-size: 0.78rem;
-      color: var(--text-subtle);
-      margin-bottom: 1rem;
-    }
-
-    .exam-nav-actions {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.65rem;
-      padding-top: 1.1rem;
-      border-top: 1px solid var(--border);
-      flex-wrap: wrap;
-    }
-
-    .doubt-btn {
-      background-color: #FFFFFF;
-      border: 1.5px solid var(--border-strong);
-      color: var(--text-muted);
-    }
-
-    .doubt-btn.active {
-      background-color: var(--bg-red-tint);
-      border: 1.5px dashed var(--red);
-      color: var(--red);
-    }
-
-    .nav-panel {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 1.15rem;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .nav-panel-toggle {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: transparent;
-      border: none;
-      font-weight: 800;
-      font-size: 0.94rem;
-      color: var(--text-main);
-      cursor: pointer;
-      min-height: 36px;
-    }
-
-    .nav-panel-body {
-      margin-top: 0.85rem;
-    }
-
-    .nav-panel-body.collapsed {
-      display: none;
-    }
-
-    .num-grid-scroll {
-      max-height: 340px;
-      overflow-y: auto;
-      padding-right: 2px;
-      margin-bottom: 0.95rem;
-    }
-
-    .num-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 0.44rem;
-    }
-
-    .num-btn {
-      height: 38px;
-      border-radius: var(--radius-xs);
-      border: 1.5px solid var(--border-strong);
-      background-color: #FFFFFF;
-      color: var(--text-main);
-      font-weight: 700;
-      font-size: 0.84rem;
-      cursor: pointer;
-      transition: all var(--transition);
-    }
-
-    .num-btn.answered {
-      background-color: var(--red);
-      border-color: var(--red);
-      color: #FFFFFF;
-    }
-
-    .num-btn.doubt {
-      background-color: var(--bg-red-tint);
-      border: 1.5px dashed var(--red);
-      color: var(--red);
-    }
-
-    .num-btn.current {
-      box-shadow: 0 0 0 2px #1A1A1A;
-    }
-
-    .nav-summary-counts {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.4rem;
-      text-align: center;
-      background-color: var(--bg-soft);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.6rem 0.35rem;
-      margin-bottom: 0.85rem;
-      font-size: 0.77rem;
-      color: var(--text-muted);
-    }
-
-    .nav-summary-counts strong {
-      display: block;
-      font-size: 1.04rem;
-      font-weight: 800;
-      color: var(--text-main);
-    }
-
-    .legend {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.4rem;
-      font-size: 0.77rem;
-      color: var(--text-muted);
-      padding-top: 0.75rem;
-      border-top: 1px solid var(--border);
-      margin-bottom: 0.9rem;
-    }
-
-    .legend-item {
-      display: flex;
-      align-items: center;
-      gap: 0.38rem;
-    }
-
-    .legend-swatch {
-      width: 14px;
-      height: 14px;
-      border-radius: 3px;
-      background-color: #FFFFFF;
-      border: 1.5px solid var(--border-strong);
-      flex-shrink: 0;
-    }
-
+    .legend { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.4rem; font-size: 0.77rem; color: var(--text-muted); padding-top: 0.75rem; border-top: 1px solid var(--border); margin-bottom: 0.9rem; }
+    .legend-item { display: flex; align-items: center; gap: 0.38rem; }
+    .legend-swatch { width: 14px; height: 14px; border-radius: 3px; background-color: #FFFFFF; border: 1.5px solid var(--border-strong); flex-shrink: 0; }
     .legend-swatch.answered { background-color: var(--red); border-color: var(--red); }
     .legend-swatch.doubt { background-color: var(--bg-red-tint); border: 1.5px dashed var(--red); }
     .legend-swatch.active { background-color: #FFFFFF; border: 2px solid #1A1A1A; }
 
     /* RESULT & PEMBAHASAN */
-    .score-hero {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--red);
-      border-radius: var(--radius-lg);
-      padding: 1.65rem 1.45rem;
-      box-shadow: var(--shadow-sm);
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.5rem;
-      align-items: center;
-      margin-bottom: 1.25rem;
-    }
+    .score-hero { background-color: #FFFFFF; border: 1px solid var(--border); border-top: 4px solid var(--red); border-radius: var(--radius-lg); padding: 1.65rem 1.45rem; box-shadow: var(--shadow-sm); display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: center; margin-bottom: 1.25rem; }
+    .score-ring-wrap { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .score-ring { width: 148px; height: 148px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: conic-gradient(var(--red) calc(var(--score, 0) * 1%), #F3F4F6 0); position: relative; margin-bottom: 0.75rem; }
+    .score-ring::before { content: ""; width: 118px; height: 118px; border-radius: 50%; background-color: #FFFFFF; position: absolute; }
+    .score-ring-value { position: relative; z-index: 1; }
+    .score-big { display: block; font-size: 2.3rem; font-weight: 800; line-height: 1; color: var(--red); }
 
-    .score-ring-wrap {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-    }
-
-    .score-ring {
-      width: 148px;
-      height: 148px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: conic-gradient(var(--red) calc(var(--score, 0) * 1%), #F3F4F6 0);
-      position: relative;
-      margin-bottom: 0.75rem;
-    }
-
-    .score-ring::before {
-      content: "";
-      width: 118px;
-      height: 118px;
-      border-radius: 50%;
-      background-color: #FFFFFF;
-      position: absolute;
-    }
-
-    .score-ring-value {
-      position: relative;
-      z-index: 1;
-    }
-
-    .score-big {
-      display: block;
-      font-size: 2.3rem;
-      font-weight: 800;
-      line-height: 1;
-      color: var(--red);
-    }
-
-    .stats-row {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0.7rem;
-      margin: 0.9rem 0 1.2rem;
-    }
-
-    .mini-stat {
-      background-color: var(--bg-soft);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.7rem 0.8rem;
-    }
-
+    .stats-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.7rem; margin: 0.9rem 0 1.2rem; }
+    .mini-stat { background-color: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.7rem 0.8rem; }
     .mini-stat-label { font-size: 0.76rem; font-weight: 600; color: var(--text-subtle); }
     .mini-stat-val { font-size: 1.2rem; font-weight: 800; color: var(--text-main); }
     .mini-stat-val.correct { color: var(--correct-accent); }
     .mini-stat-val.red { color: var(--red); }
 
-    .cat-bar-group {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      margin-bottom: 1.2rem;
-    }
+    .cat-bar-group { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.2rem; }
+    .cat-bar-label { display: flex; justify-content: space-between; font-size: 0.86rem; font-weight: 600; margin-bottom: 0.28rem; }
+    .progress-track { width: 100%; height: 10px; background-color: var(--bg-red-tint); border-radius: var(--radius-full); overflow: hidden; border: 1px solid var(--red-border); }
+    .progress-fill { height: 100%; background-color: var(--red); border-radius: var(--radius-full); transition: width 0.4s ease; }
 
-    .cat-bar-label {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.86rem;
-      font-weight: 600;
-      margin-bottom: 0.28rem;
-    }
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 0.42rem; }
+    .tab-btn { min-height: 36px; padding: 0.36rem 0.88rem; border-radius: var(--radius-full); border: 1.5px solid var(--border); background-color: #FFFFFF; font-size: 0.84rem; font-weight: 600; color: var(--text-muted); cursor: pointer; transition: all var(--transition); }
+    .tab-btn.active { background-color: var(--red); border-color: var(--red); color: #FFFFFF; }
 
-    .progress-track {
-      width: 100%;
-      height: 10px;
-      background-color: var(--bg-red-tint);
-      border-radius: var(--radius-full);
-      overflow: hidden;
-      border: 1px solid var(--red-border);
-    }
-
-    .progress-fill {
-      height: 100%;
-      background-color: var(--red);
-      border-radius: var(--radius-full);
-      transition: width 0.4s ease;
-    }
-
-    .filter-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.42rem;
-    }
-
-    .tab-btn {
-      min-height: 36px;
-      padding: 0.36rem 0.88rem;
-      border-radius: var(--radius-full);
-      border: 1.5px solid var(--border);
-      background-color: #FFFFFF;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      cursor: pointer;
-      transition: all var(--transition);
-    }
-
-    .tab-btn.active {
-      background-color: var(--red);
-      border-color: var(--red);
-      color: #FFFFFF;
-    }
-
-    .review-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.9rem;
-    }
-
-    .review-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 1.2rem;
-    }
-
+    .review-list { display: flex; flex-direction: column; gap: 0.9rem; }
+    .review-card { background-color: #FFFFFF; border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1.2rem; }
     .review-card.correct { border-left: 4px solid var(--correct-accent); }
     .review-card.wrong { border-left: 4px solid var(--red); }
     .review-card.empty { border-left: 4px dashed var(--red); }
-
-    .review-answers {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.5rem;
-      margin: 0.75rem 0;
-    }
-
-    .ans-row {
-      font-size: 0.89rem;
-      padding: 0.55rem 0.8rem;
-      border-radius: var(--radius-sm);
-      background-color: var(--bg-soft);
-      border: 1px solid var(--border);
-    }
-
+    .review-answers { display: grid; grid-template-columns: 1fr; gap: 0.5rem; margin: 0.75rem 0; }
+    .ans-row { font-size: 0.89rem; padding: 0.55rem 0.8rem; border-radius: var(--radius-sm); background-color: var(--bg-soft); border: 1px solid var(--border); }
     .ans-row.is-correct { background-color: var(--correct-bg); border-color: var(--correct-border); color: #14532D; }
     .ans-row.is-wrong { background-color: var(--bg-red-tint); border-color: var(--red-border); color: var(--red-dark); }
-
-    .explanation-box {
-      background-color: var(--bg-red-soft);
-      border: 1px solid var(--red-border);
-      border-radius: var(--radius-sm);
-      padding: 0.8rem 0.95rem;
-      font-size: 0.88rem;
-      color: var(--text-main);
-    }
+    .explanation-box { background-color: var(--bg-red-soft); border: 1px solid var(--red-border); border-radius: var(--radius-sm); padding: 0.8rem 0.95rem; font-size: 0.88rem; color: var(--text-main); }
 
     /* =====================================================================
        D. BERITA (#berita)
        ===================================================================== */
-    .news-controls {
-      display: flex;
-      flex-direction: column;
-      gap: 0.9rem;
-      margin-bottom: 1.75rem;
-    }
+    .news-controls { display: flex; flex-direction: column; gap: 0.9rem; margin-bottom: 1.75rem; }
+    .news-search-wrap { position: relative; max-width: 420px; width: 100%; }
+    .news-search-wrap svg { position: absolute; left: 0.85rem; top: 50%; transform: translateY(-50%); color: var(--text-subtle); pointer-events: none; }
+    .news-search-input { padding-left: 2.5rem; }
 
-    .news-search-wrap {
-      position: relative;
-      max-width: 420px;
-      width: 100%;
-    }
-
-    .news-search-wrap svg {
-      position: absolute;
-      left: 0.85rem;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--text-subtle);
-      pointer-events: none;
-    }
-
-    .news-search-input {
-      padding-left: 2.5rem;
-    }
-
-    .news-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.25rem;
-    }
-
-    .news-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      box-shadow: var(--shadow-xs);
-      display: flex;
-      flex-direction: column;
-      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
-    }
-
-    .news-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--red-border);
-    }
-
-    .news-thumb {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      background: linear-gradient(135deg, #B91C1C 0%, #991B1B 100%);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .news-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .news-thumb-fallback {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 0.35rem;
-      color: #FFFFFF;
-      padding: 1rem;
-      text-align: center;
-    }
-
-    .news-thumb-fallback span {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.92);
-    }
-
-    .news-body {
-      padding: 1.2rem;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      gap: 0.55rem;
-    }
-
-    .news-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-      font-size: 0.8rem;
-      color: var(--text-subtle);
-    }
-
-    .news-title {
-      font-size: 1.05rem;
-      font-weight: 800;
-      line-height: 1.32;
-      color: var(--text-main);
-    }
-
-    .news-excerpt {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      line-height: 1.5;
-      flex: 1;
-    }
-
-    .news-footer {
-      margin-top: 0.45rem;
-      padding-top: 0.75rem;
-      border-top: 1px solid var(--border);
-    }
+    .news-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    .news-card { background-color: #FFFFFF; border: 1px solid var(--border); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-xs); display: flex; flex-direction: column; transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition); }
+    .news-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--red-border); }
+    .news-thumb { width: 100%; aspect-ratio: 16 / 9; background: linear-gradient(135deg, #B91C1C 0%, #991B1B 100%); position: relative; overflow: hidden; }
+    .news-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .news-thumb-fallback { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.35rem; color: #FFFFFF; padding: 1rem; text-align: center; }
+    .news-thumb-fallback span { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255, 255, 255, 0.92); }
+    .news-body { padding: 1.2rem; display: flex; flex-direction: column; flex: 1; gap: 0.55rem; }
+    .news-meta { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-subtle); }
+    .news-title { font-size: 1.05rem; font-weight: 800; line-height: 1.32; color: var(--text-main); }
+    .news-excerpt { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; flex: 1; }
+    .news-footer { margin-top: 0.45rem; padding-top: 0.75rem; border-top: 1px solid var(--border); }
 
     /* =====================================================================
-       FOOTER — MERAH SOLID (#991B1B) TEKS PUTIH
+       FOOTER, MODALS & TOAST
        ===================================================================== */
-    .site-footer {
-      background-color: var(--red-dark);
-      color: #FFFFFF;
-      border-top: 4px solid var(--red);
-      padding: 2.75rem 0 1.65rem;
-      margin-top: auto;
-    }
+    .site-footer { background-color: var(--red-dark); color: #FFFFFF; border-top: 4px solid var(--red); padding: 2.75rem 0 1.65rem; margin-top: auto; }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; padding-bottom: 2rem; border-bottom: 1px solid rgba(255, 255, 255, 0.22); }
+    .footer-org-title { color: #FFFFFF; font-weight: 800; font-size: 1.04rem; line-height: 1.25; margin-bottom: 0.25rem; }
+    .footer-org-sub { color: rgba(255, 255, 255, 0.9); font-size: 0.88rem; font-weight: 600; margin-bottom: 0.65rem; }
+    .footer-desc { font-size: 0.88rem; color: rgba(255, 255, 255, 0.85); max-width: 390px; }
+    .footer-heading { color: #FFFFFF; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.85rem; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .footer-links a { font-size: 0.9rem; color: rgba(255, 255, 255, 0.88); transition: color var(--transition); }
+    .footer-links a:hover { color: #FFFFFF; text-decoration: underline; }
+    .footer-contact-item { font-size: 0.88rem; color: rgba(255, 255, 255, 0.88); line-height: 1.45; }
+    .footer-bottom { padding-top: 1.25rem; display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.83rem; color: rgba(255, 255, 255, 0.86); text-align: center; }
 
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 2rem;
-      padding-bottom: 2rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.22);
-    }
+    .modal-backdrop { position: fixed; inset: 0; z-index: 250; background-color: rgba(26, 26, 26, 0.58); display: flex; align-items: center; justify-content: center; padding: 1rem; overflow-y: auto; }
+    .modal-dialog { width: 100%; max-width: 450px; background-color: #FFFFFF; border-radius: var(--radius-lg); padding: 1.5rem; box-shadow: var(--shadow-lg); border: 1px solid var(--red-border); max-height: calc(100vh - 2rem); overflow-y: auto; }
+    .modal-dialog.modal-article { max-width: 720px; padding: 0; overflow: hidden; }
+    .article-modal-scroll { max-height: calc(100vh - 2.5rem); overflow-y: auto; }
+    .article-modal-banner { width: 100%; aspect-ratio: 16 / 6; background: linear-gradient(135deg, #B91C1C 0%, #991B1B 100%); overflow: hidden; }
+    .article-modal-banner img { width: 100%; height: 100%; object-fit: cover; }
+    .article-modal-body { padding: 1.5rem; }
+    .article-modal-body h2 { font-size: clamp(1.28rem, 2.8vw, 1.65rem); font-weight: 800; line-height: 1.25; color: var(--text-main); margin: 0.65rem 0 0.85rem; }
+    .article-paragraphs p { font-size: 0.96rem; color: var(--text-muted); line-height: 1.72; margin-bottom: 0.9rem; }
+    .article-modal-footer { display: flex; justify-content: space-between; align-items: center; gap: 0.65rem; flex-wrap: wrap; padding-top: 1rem; border-top: 1px solid var(--border); }
 
-    .footer-org-title {
-      color: #FFFFFF;
-      font-weight: 800;
-      font-size: 1.04rem;
-      line-height: 1.25;
-      margin-bottom: 0.25rem;
-    }
-
-    .footer-org-sub {
-      color: rgba(255, 255, 255, 0.9);
-      font-size: 0.88rem;
-      font-weight: 600;
-      margin-bottom: 0.65rem;
-    }
-
-    .footer-desc {
-      font-size: 0.88rem;
-      color: rgba(255, 255, 255, 0.85);
-      max-width: 390px;
-    }
-
-    .footer-heading {
-      color: #FFFFFF;
-      font-size: 0.82rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 0.85rem;
-    }
-
-    .footer-links {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .footer-links a {
-      font-size: 0.9rem;
-      color: rgba(255, 255, 255, 0.88);
-      transition: color var(--transition);
-    }
-
-    .footer-links a:hover {
-      color: #FFFFFF;
-      text-decoration: underline;
-    }
-
-    .footer-contact-item {
-      font-size: 0.88rem;
-      color: rgba(255, 255, 255, 0.88);
-      line-height: 1.45;
-    }
-
-    .footer-bottom {
-      padding-top: 1.25rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-      font-size: 0.83rem;
-      color: rgba(255, 255, 255, 0.86);
-      text-align: center;
-    }
-
-    /* =====================================================================
-       MODALS & TOAST
-       ===================================================================== */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 250;
-      background-color: rgba(26, 26, 26, 0.58);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-      overflow-y: auto;
-    }
-
-    .modal-dialog {
-      width: 100%;
-      max-width: 450px;
-      background-color: #FFFFFF;
-      border-radius: var(--radius-lg);
-      padding: 1.5rem;
-      box-shadow: var(--shadow-lg);
-      border: 1px solid var(--red-border);
-      max-height: calc(100vh - 2rem);
-      overflow-y: auto;
-    }
-
-    .modal-dialog.modal-article {
-      max-width: 720px;
-      padding: 0;
-      overflow: hidden;
-    }
-
-    .article-modal-scroll {
-      max-height: calc(100vh - 2.5rem);
-      overflow-y: auto;
-    }
-
-    .article-modal-banner {
-      width: 100%;
-      aspect-ratio: 16 / 6;
-      background: linear-gradient(135deg, #B91C1C 0%, #991B1B 100%);
-      overflow: hidden;
-    }
-
-    .article-modal-banner img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .article-modal-body {
-      padding: 1.5rem;
-    }
-
-    .article-modal-body h2 {
-      font-size: clamp(1.28rem, 2.8vw, 1.65rem);
-      font-weight: 800;
-      line-height: 1.25;
-      color: var(--text-main);
-      margin: 0.65rem 0 0.85rem;
-    }
-
-    .article-paragraphs p {
-      font-size: 0.96rem;
-      color: var(--text-muted);
-      line-height: 1.72;
-      margin-bottom: 0.9rem;
-    }
-
-    .article-modal-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.65rem;
-      flex-wrap: wrap;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .modal-summary {
-      background-color: var(--bg-red-soft);
-      border: 1px solid var(--red-border);
-      border-radius: var(--radius-sm);
-      padding: 0.85rem 1rem;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0.5rem;
-      text-align: center;
-      margin: 1rem 0 1.25rem;
-    }
-
+    .modal-summary { background-color: var(--bg-red-soft); border: 1px solid var(--red-border); border-radius: var(--radius-sm); padding: 0.85rem 1rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; text-align: center; margin: 1rem 0 1.25rem; }
     .modal-summary strong { display: block; font-size: 1.25rem; font-weight: 800; color: var(--red); }
     .modal-summary span { font-size: 0.78rem; color: var(--text-muted); }
-
-    .modal-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 0.6rem;
-      flex-wrap: wrap;
-    }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 0.6rem; flex-wrap: wrap; }
 
     .toast {
-      position: fixed;
-      bottom: 1.25rem;
-      left: 50%;
-      transform: translateX(-50%) translateY(20px);
-      z-index: 350;
-      background-color: var(--red-dark);
-      color: #FFFFFF;
-      border: 1px solid #FFFFFF;
-      padding: 0.7rem 1.25rem;
-      border-radius: var(--radius-full);
-      font-size: 0.89rem;
-      font-weight: 600;
-      box-shadow: var(--shadow-md);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.25s ease, transform 0.25s ease;
-      max-width: calc(100vw - 2rem);
-      text-align: center;
+      position: fixed; bottom: 1.25rem; left: 50%; transform: translateX(-50%) translateY(20px); z-index: 350;
+      background-color: var(--red-dark); color: #FFFFFF; border: 1px solid #FFFFFF; padding: 0.7rem 1.25rem;
+      border-radius: var(--radius-full); font-size: 0.89rem; font-weight: 600; box-shadow: var(--shadow-md);
+      opacity: 0; pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;
+      max-width: calc(100vw - 2rem); text-align: center;
     }
-
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     /* =====================================================================
        RESPONSIVE BREAKPOINTS
@@ -2038,76 +630,46 @@
       .stepper-list { grid-template-columns: repeat(2, 1fr); }
       .levels-grid { grid-template-columns: repeat(2, 1fr); }
       .form-grid { grid-template-columns: repeat(2, 1fr); }
+      .form-group-full { grid-column: 1 / -1; }
       .package-grid { grid-template-columns: repeat(2, 1fr); }
       .stats-row { grid-template-columns: repeat(4, 1fr); }
       .review-answers { grid-template-columns: repeat(2, 1fr); }
       .news-grid { grid-template-columns: repeat(2, 1fr); }
-      .news-controls {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-      }
-      .footer-bottom {
-        flex-direction: row;
-        justify-content: space-between;
-        text-align: left;
-      }
+      .news-controls { flex-direction: row; align-items: center; justify-content: space-between; }
+      .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; }
     }
 
     @media (min-width: 860px) {
-      .nav-mobile-brand,
-      .nav-mobile-actions,
-      .nav-mobile-drawer {
-        display: none !important;
-      }
-      .nav-desktop,
-      .nav-right-desktop {
-        display: flex;
-      }
-      .hero-banner {
-        padding: 3.9rem 0 4.2rem;
-      }
+      .nav-mobile-brand, .nav-mobile-actions, .nav-mobile-drawer { display: none !important; }
+      .nav-desktop, .nav-right-desktop { display: flex; }
+      .hero-banner { padding: 3.9rem 0 4.2rem; }
       .pillars-grid { grid-template-columns: repeat(4, 1fr); }
       .dual-feature-grid { grid-template-columns: 1fr 1fr; }
-      .official-portal-banner {
-        flex-direction: row;
-        align-items: center;
-      }
+      .official-portal-banner { flex-direction: row; align-items: center; }
       .levels-grid { grid-template-columns: repeat(4, 1fr); }
       .news-grid { grid-template-columns: repeat(3, 1fr); }
       .package-grid { grid-template-columns: repeat(3, 1fr); }
       .exam-layout { grid-template-columns: 1fr 305px; }
-      .nav-panel {
-        position: sticky;
-        top: calc(var(--nav-h) + 84px);
-      }
+      .nav-panel { position: sticky; top: calc(var(--nav-h) + 84px); }
       .nav-panel-toggle .chevron { display: none; }
       .nav-panel-body.collapsed { display: block; }
-      .score-hero {
-        grid-template-columns: 205px 1fr;
-        padding: 2rem;
-      }
+      .score-hero { grid-template-columns: 205px 1fr; padding: 2rem; }
       .footer-grid { grid-template-columns: 1.45fr 1fr 1.25fr; }
     }
   </style>
 </head>
 <body>
 
-  <!-- =====================================================================
-       1. TOP IDENTITY BAR — PUTIH BERSIH & GARIS ATAS MERAH 4PX
-       ===================================================================== -->
-  <header class="top-identity-bar" style="width: 100%; background: #ffffff; border-top: 4px solid #b91c1c; border-bottom: 1px solid #fee2e2; padding: 18px 16px 14px; margin: 0; min-height: 0; box-sizing: border-box;">
+  <!-- 1. TOP IDENTITY BAR -->
+  <header class="top-identity-bar">
     <img
       src="assets/banner-header.jpg"
       alt="Pelaksana Daerah Duta Pancasila Paskibraka Indonesia Kabupaten Batang - Badan Kesbangpol Kabupaten Batang"
       style="display: block; width: 100%; max-width: 1200px; height: auto; margin: 0 auto;"
     />
-    <div id="headerLogosRow" style="display: none;" aria-hidden="true"></div>
   </header>
 
-  <!-- =====================================================================
-       2. STICKY NAVBAR — TEPAT 4 MENU UTAMA + CTA MERAH
-       ===================================================================== -->
+  <!-- 2. STICKY NAVBAR -->
   <div class="site-nav-wrap">
     <div class="container nav-bar">
       <a href="#beranda" class="nav-mobile-brand" aria-label="DPPI Kabupaten Batang">
@@ -2150,18 +712,15 @@
   </div>
 
   <main>
-    <!-- =====================================================================
-         HALAMAN A: BERANDA (#beranda)
-         ===================================================================== -->
+    <!-- HALAMAN A: BERANDA -->
     <div id="view-beranda" class="page-view">
-
       <section class="hero-banner">
         <div class="container hero-inner">
           <div>
-            <div class="hero-kicker">Portal Resmi Digital &middot; Terbuka se-Indonesia</div>
-            <h1 class="hero-title">Mengokohkan Nilai Pancasila, Menyiapkan Generasi Pemimpin dari Batang untuk Indonesia</h1>
+            <div class="hero-kicker">Portal Resmi Digital &middot; DPPI Kabupaten Batang</div>
+            <h1 class="hero-title">Mengokohkan Nilai Pancasila, Menyiapkan Generasi Pemimpin dari Batang</h1>
             <p class="hero-subtitle">
-              Sinergi Pelaksana Daerah Duta Pancasila Paskibraka Indonesia (DPPI) bersama Badan Kesbangpol Kabupaten Batang. Latihan Try Out CAT Capaska terbuka gratis untuk pelajar dan masyarakat umum dari seluruh Indonesia.
+              Sinergi Pelaksana Daerah Duta Pancasila Paskibraka Indonesia (DPPI) bersama Badan Kesbangpol Kabupaten Batang. Latihan Try Out CAT Capaska terbuka gratis untuk peserta umum se-Indonesia.
             </p>
             <div class="hero-actions">
               <a href="#tryout" class="btn btn-white btn-lg">Mulai Try Out Capaska</a>
@@ -2172,7 +731,7 @@
           <div class="hero-stats-grid">
             <div class="hero-stat-card">
               <div class="hero-stat-val">184 Soal Bank CAT</div>
-              <div class="hero-stat-desc">TWK &amp; TIU Lengkap Pembahasan</div>
+              <div class="hero-stat-desc">TWK &amp; TIU</div>
             </div>
             <div class="hero-stat-card">
               <div class="hero-stat-val">Perpres 51/2022</div>
@@ -2180,7 +739,7 @@
             </div>
             <div class="hero-stat-card">
               <div class="hero-stat-val">Gratis se-Indonesia</div>
-              <div class="hero-stat-desc">Akses terbuka dari 38 provinsi</div>
+              <div class="hero-stat-desc">Terbuka untuk pelajar &amp; umum</div>
             </div>
           </div>
         </div>
@@ -2191,7 +750,7 @@
           <div class="section-header">
             <span class="section-kicker">Layanan Utama</span>
             <h2 class="section-title">Akses Cepat Portal DPPI Kabupaten Batang</h2>
-            <p class="section-desc">Pilih layanan informasi seleksi, simulasi ujian mandiri untuk peserta seluruh Indonesia, atau publikasi kegiatan terbaru.</p>
+            <p class="section-desc">Pilih layanan informasi seleksi, simulasi ujian mandiri nasional, atau publikasi kegiatan terbaru.</p>
           </div>
 
           <div class="services-grid">
@@ -2212,7 +771,7 @@
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
                 </div>
                 <h3>Try Out CAT Capaska</h3>
-                <p>5 pilihan paket latihan mandiri (184 soal TWK &amp; TIU) terbuka untuk pelajar &amp; umum se-Indonesia.</p>
+                <p>5 paket latihan mandiri dengan 184 soal TWK &amp; TIU untuk umum se-Indonesia, lengkap timer dan pembahasan.</p>
               </div>
               <a href="#tryout" class="btn btn-primary btn-sm btn-full">Mulai Try Out CAT →</a>
             </article>
@@ -2269,9 +828,9 @@
           <div class="dual-feature-grid">
             <div class="feature-box highlight-red">
               <div>
-                <span class="badge badge-white">Terbuka se-Indonesia &middot; 5 Paket</span>
+                <span class="badge badge-white">Terbuka Umum se-Indonesia</span>
                 <h3>Try Out CAT Capaska Online</h3>
-                <p>Berlatih 75 soal TWK, 75 soal TIU, atau simulasi campuran dengan timer otomatis serta pembahasan langsung di layar Anda.</p>
+                <p>Berlatih 75 soal TWK, 75 soal TIU, dan paket gabungan dengan timer otomatis serta pembahasan langsung di layar Anda.</p>
               </div>
               <a href="#tryout" class="btn btn-white btn-full">Pilih Paket Try Out Sekarang</a>
             </div>
@@ -2304,21 +863,18 @@
             </div>
             <a href="#berita" class="btn btn-outline btn-sm">Lihat Semua Berita →</a>
           </div>
-
           <div class="news-grid" id="homeNewsGrid"></div>
         </div>
       </section>
     </div>
 
-    <!-- =====================================================================
-         HALAMAN B: SELEKSI PASKIBRAKA (#seleksi)
-         ===================================================================== -->
+    <!-- HALAMAN B: SELEKSI PASKIBRAKA -->
     <div id="view-seleksi" class="page-view hidden">
       <div class="page-hero-strip">
         <div class="container">
           <span class="badge badge-white">Panduan Resmi</span>
-          <h1>Seleksi Paskibraka</h1>
-          <p>Dasar hukum Peraturan Presiden Nomor 51 Tahun 2022, sinergi BPIP RI &amp; Badan Kesbangpol daerah, perbandingan Paskibra vs Paskibraka, serta tahapan seleksi.</p>
+          <h1>Seleksi Paskibraka Kabupaten Batang</h1>
+          <p>Dasar hukum Peraturan Presiden Nomor 51 Tahun 2022, sinergi BPIP &amp; Badan Kesbangpol Kabupaten Batang, perbandingan Paskibra vs Paskibraka, serta tahapan seleksi.</p>
         </div>
       </div>
 
@@ -2328,9 +884,7 @@
             <div>
               <span class="badge badge-red">Perpres No. 51 Tahun 2022</span>
               <h2>Pendaftaran Resmi Hanya Melalui paskibraka.bpip.go.id</h2>
-              <p>
-                Pembentukan Program Paskibraka dilaksanakan secara terbuka, objektif, dan transparan oleh BPIP RI dan Badan Kesbangpol di masing-masing Kabupaten/Kota. Pastikan selalu memantau informasi resmi melalui portal nasional.
-              </p>
+              <p>Pembentukan Program Paskibraka dilaksanakan secara terbuka, objektif, dan transparan oleh BPIP RI dan Badan Kesbangpol daerah. Pastikan selalu memantau informasi resmi melalui portal nasional.</p>
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
               <a href="https://paskibraka.bpip.go.id" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Buka paskibraka.bpip.go.id ↗</a>
@@ -2347,38 +901,14 @@
           <div class="table-wrap">
             <table class="compare-table">
               <thead>
-                <tr>
-                  <th>Aspek</th>
-                  <th>Paskibra</th>
-                  <th>Paskibraka</th>
-                </tr>
+                <tr><th>Aspek</th><th>Paskibra</th><th>Paskibraka</th></tr>
               </thead>
               <tbody>
-                <tr>
-                  <td>Penyelenggara</td>
-                  <td>Satuan pendidikan (sekolah) atau pembina ekstrakurikuler internal.</td>
-                  <td>Pemerintah bersama BPIP RI dan Badan Kesbangpol Kabupaten/Kota/Provinsi.</td>
-                </tr>
-                <tr>
-                  <td>Dasar Hukum</td>
-                  <td>Aturan dan kebijakan kegiatan ekstrakurikuler masing-masing sekolah.</td>
-                  <td>Peraturan Presiden Nomor 51 Tahun 2022 tentang Program Paskibraka.</td>
-                </tr>
-                <tr>
-                  <td>Mekanisme Seleksi</td>
-                  <td>Seleksi internal oleh pihak sekolah sesuai kebutuhan upacara sekolah.</td>
-                  <td>Terbuka nasional &amp; transparan melalui portal <strong>paskibraka.bpip.go.id</strong>.</td>
-                </tr>
-                <tr>
-                  <td>Tingkatan Tugas</td>
-                  <td>Upacara rutin dan kegiatan di lingkungan sekolah.</td>
-                  <td>Tugas kenegaraan HUT RI tingkat Kabupaten/Kota, Provinsi, dan Pusat.</td>
-                </tr>
-                <tr>
-                  <td>Status Pasca-Tugas</td>
-                  <td>Alumni ekstrakurikuler Paskibra sekolah.</td>
-                  <td>Purnapaskibraka; setelah evaluasi PIP berstatus sebagai Duta Pancasila (DPPI).</td>
-                </tr>
+                <tr><td>Penyelenggara</td><td>Satuan pendidikan (sekolah) atau pembina ekstrakurikuler internal.</td><td>Pemerintah bersama BPIP RI dan Badan Kesbangpol daerah.</td></tr>
+                <tr><td>Dasar Hukum</td><td>Aturan dan kebijakan kegiatan ekstrakurikuler masing-masing sekolah.</td><td>Peraturan Presiden Nomor 51 Tahun 2022 tentang Program Paskibraka.</td></tr>
+                <tr><td>Mekanisme Seleksi</td><td>Seleksi internal oleh pihak sekolah sesuai kebutuhan upacara sekolah.</td><td>Terbuka nasional &amp; transparan melalui portal <strong>paskibraka.bpip.go.id</strong>.</td></tr>
+                <tr><td>Tingkatan Tugas</td><td>Upacara rutin dan kegiatan di lingkungan sekolah.</td><td>Tugas kenegaraan HUT RI tingkat Kabupaten/Kota, Provinsi, dan Pusat.</td></tr>
+                <tr><td>Status Pasca-Tugas</td><td>Alumni ekstrakurikuler Paskibra sekolah.</td><td>Purnapaskibraka; setelah evaluasi PIP berstatus sebagai Duta Pancasila (DPPI).</td></tr>
               </tbody>
             </table>
           </div>
@@ -2394,45 +924,15 @@
           </div>
 
           <div class="stepper-list">
-            <div class="stepper-card">
-              <span class="stepper-badge">1</span>
-              <div>
-                <h4>Pendaftaran Online via paskibraka.bpip.go.id</h4>
-                <p>Pembuatan akun peserta, pengisian biodata lengkap, serta pengunggahan berkas persyaratan resmi secara daring.</p>
-              </div>
-            </div>
-            <div class="stepper-card">
-              <span class="stepper-badge">2</span>
-              <div>
-                <h4>Seleksi Administrasi</h4>
-                <p>Verifikasi keabsahan dokumen pelajar, surat izin sekolah dan orang tua/wali, serta kelengkapan berkas oleh panitia.</p>
-              </div>
-            </div>
-            <div class="stepper-card">
-              <span class="stepper-badge">3</span>
-              <div>
-                <h4>Seleksi Pancasila &amp; Wawasan Kebangsaan serta TIU (CAT)</h4>
-                <p>Ujian berbasis komputer mencakup Pancasila/PIP, TWK, dan Tes Inteligensi Umum sesuai ketentuan seleksi nasional.</p>
-              </div>
-            </div>
-            <div class="stepper-card">
-              <span class="stepper-badge">4</span>
-              <div>
-                <h4>Kesehatan, Parade, Kesamaptaan, PBB &amp; Wawancara</h4>
-                <p>Pemeriksaan fisik/medis, uji kebugaran jasmani, Peraturan Baris-Berbaris (PBB), serta penilaian kepribadian dan wawancara.</p>
-              </div>
-            </div>
-            <div class="stepper-card" style="grid-column: 1 / -1;">
-              <span class="stepper-badge">5</span>
-              <div>
-                <h4>Pengumuman &amp; Pemusatan Latihan</h4>
-                <p>Peserta yang dinyatakan lulus mengikuti pemusatan pendidikan dan pelatihan (Diklat) hingga pengukuhan dan penugasan pengibaran bendera.</p>
-              </div>
-            </div>
+            <div class="stepper-card"><span class="stepper-badge">1</span><div><h4>Pendaftaran Online via paskibraka.bpip.go.id</h4><p>Pembuatan akun peserta, pengisian biodata lengkap, serta pengunggahan berkas persyaratan resmi secara daring.</p></div></div>
+            <div class="stepper-card"><span class="stepper-badge">2</span><div><h4>Seleksi Administrasi</h4><p>Verifikasi keabsahan dokumen pelajar, surat izin sekolah dan orang tua/wali, serta kelengkapan berkas oleh panitia.</p></div></div>
+            <div class="stepper-card"><span class="stepper-badge">3</span><div><h4>Seleksi Pancasila &amp; Wawasan Kebangsaan serta TIU (CAT)</h4><p>Ujian berbasis komputer mencakup Pancasila/PIP, TWK, dan Tes Inteligensi Umum sesuai ketentuan seleksi nasional.</p></div></div>
+            <div class="stepper-card"><span class="stepper-badge">4</span><div><h4>Kesehatan, Parade, Kesamaptaan, PBB &amp; Wawancara</h4><p>Pemeriksaan fisik/medis, uji kebugaran jasmani, Peraturan Baris-Berbaris (PBB), serta penilaian kepribadian dan wawancara.</p></div></div>
+            <div class="stepper-card" style="grid-column: 1 / -1;"><span class="stepper-badge">5</span><div><h4>Pengumuman &amp; Pemusatan Latihan</h4><p>Peserta yang dinyatakan lulus mengikuti pemusatan pendidikan dan pelatihan (Diklat) hingga pengukuhan dan penugasan pengibaran bendera.</p></div></div>
           </div>
 
           <div class="info-callout">
-            <strong>Informasi Penting:</strong> Jadwal pelaksanaan, batas usia, persyaratan tinggi/berat badan, dan rincian teknis resmi setiap tahun selalu mengikuti pengumuman terbaru dari <strong>BPIP RI</strong> dan <strong>Badan Kesbangpol</strong> daerah masing-masing.
+            <strong>Informasi Penting:</strong> Jadwal pelaksanaan, batas usia, persyaratan tinggi/berat badan, dan rincian teknis resmi setiap tahun selalu mengikuti pengumuman terbaru dari <strong>BPIP RI</strong> dan <strong>Badan Kesbangpol</strong> masing-masing daerah.
           </div>
         </div>
       </section>
@@ -2445,26 +945,10 @@
           </div>
 
           <div class="levels-grid" style="margin-bottom:2rem;">
-            <div class="level-card">
-              <div class="level-step">Tingkat 1</div>
-              <h4>Kabupaten / Kota</h4>
-              <p>Seleksi dan pemusatan latihan untuk bertugas pada upacara kenegaraan tingkat Kabupaten/Kota.</p>
-            </div>
-            <div class="level-card">
-              <div class="level-step">Tingkat 2</div>
-              <h4>Provinsi</h4>
-              <p>Perwakilan terbaik daerah bertugas pada upacara tingkat Provinsi masing-masing.</p>
-            </div>
-            <div class="level-card">
-              <div class="level-step">Tingkat 3</div>
-              <h4>Pusat (Nasional)</h4>
-              <p>Putra-putri terpilih mewakili provinsi pada upacara kenegaraan di tingkat nasional.</p>
-            </div>
-            <div class="level-card">
-              <div class="level-step">Pasca-Tugas</div>
-              <h4>Duta Pancasila (DPPI)</h4>
-              <p>Purnapaskibraka yang lulus evaluasi PIP melanjutkan pengabdian sebagai Duta Pancasila.</p>
-            </div>
+            <div class="level-card"><div class="level-step">Tingkat 1</div><h4>Kabupaten / Kota</h4><p>Seleksi dan pemusatan latihan untuk bertugas pada upacara kenegaraan tingkat Kabupaten/Kota.</p></div>
+            <div class="level-card"><div class="level-step">Tingkat 2</div><h4>Provinsi</h4><p>Perwakilan terbaik daerah bertugas pada upacara tingkat Provinsi.</p></div>
+            <div class="level-card"><div class="level-step">Tingkat 3</div><h4>Pusat (Nasional)</h4><p>Putra-putri terpilih mewakili provinsi pada upacara kenegaraan di tingkat nasional.</p></div>
+            <div class="level-card"><div class="level-step">Pasca-Tugas</div><h4>Duta Pancasila (DPPI)</h4><p>Purnapaskibraka yang lulus evaluasi PIP melanjutkan pengabdian sebagai Duta Pancasila.</p></div>
           </div>
 
           <div style="text-align:center;">
@@ -2474,15 +958,13 @@
       </section>
     </div>
 
-    <!-- =====================================================================
-         HALAMAN C: TRY OUT CAPASKA (#tryout) — UMUM SE-INDONESIA
-         ===================================================================== -->
+    <!-- HALAMAN C: TRY OUT CAPASKA (UMUM SE-INDONESIA) -->
     <div id="view-tryout" class="page-view hidden">
       <div class="page-hero-strip" id="tryoutHeroStrip">
         <div class="container">
-          <span class="badge badge-white">Umum se-Indonesia &middot; 184 Soal</span>
-          <h1>Try Out Capaska Online (CAT)</h1>
-          <p>Terbuka gratis untuk pelajar dan masyarakat umum dari 38 provinsi se-Indonesia. Isi data domisili dan kontak peserta, lalu pilih 1 dari 5 paket latihan TWK &amp; TIU.</p>
+          <span class="badge badge-white">Simulasi CAT &middot; Terbuka Umum se-Indonesia &middot; 184 Soal</span>
+          <h1>Try Out Capaska Nasional</h1>
+          <p>Terbuka untuk pelajar, mahasiswa, dan masyarakat umum di seluruh Indonesia. Isi data pendataan peserta, lalu pilih 1 dari 5 paket latihan TWK &amp; TIU dengan timer otomatis dan pembahasan.</p>
         </div>
       </div>
 
@@ -2490,8 +972,9 @@
       <section class="section" id="tryoutIntroScreen">
         <div class="container tryout-container">
           <div class="panel">
-            <div class="panel-title">1. Data Peserta Try Out (Terbuka se-Indonesia)</div>
-            <p class="panel-subtitle">Seluruh kolom bertanda bintang (<span class="req-star">*</span>) wajib diisi untuk pendataan peserta, pemetaan wilayah se-Indonesia, dan rekap hasil skor.</p>
+            <div class="panel-title">1. Data Peserta Try Out (Umum se-Indonesia)</div>
+            <p class="panel-subtitle">Seluruh kolom wajib diisi untuk pendataan sebaran wilayah peserta, rekap hasil skor, serta informasi pembinaan Capaska dari DPPI Kabupaten Batang.</p>
+
             <div class="form-grid">
               <div class="form-group">
                 <label for="inputNama">Nama Lengkap<span class="req-star">*</span></label>
@@ -2500,77 +983,63 @@
 
               <div class="form-group">
                 <label for="inputSekolah">Asal Sekolah / Instansi<span class="req-star">*</span></label>
-                <input type="text" id="inputSekolah" class="form-control" placeholder="Contoh: SMAN 1 Batang / Kampus / Umum" maxlength="80" required />
+                <input type="text" id="inputSekolah" class="form-control" placeholder="Contoh: SMAN 1 Batang / Universitas / Umum" maxlength="80" required />
               </div>
 
               <div class="form-group">
                 <label for="inputProvinsi">Provinsi<span class="req-star">*</span></label>
                 <select id="inputProvinsi" class="form-control" required>
-                  <option value="">-- Pilih Provinsi --</option>
-                  <optgroup label="Sumatera">
-                    <option value="Aceh">Aceh</option>
-                    <option value="Sumatera Utara">Sumatera Utara</option>
-                    <option value="Sumatera Barat">Sumatera Barat</option>
-                    <option value="Riau">Riau</option>
-                    <option value="Kepulauan Riau">Kepulauan Riau</option>
-                    <option value="Jambi">Jambi</option>
-                    <option value="Sumatera Selatan">Sumatera Selatan</option>
-                    <option value="Kepulauan Bangka Belitung">Kepulauan Bangka Belitung</option>
-                    <option value="Bengkulu">Bengkulu</option>
-                    <option value="Lampung">Lampung</option>
-                  </optgroup>
-                  <optgroup label="Jawa">
-                    <option value="DKI Jakarta">DKI Jakarta</option>
-                    <option value="Jawa Barat">Jawa Barat</option>
-                    <option value="Banten">Banten</option>
-                    <option value="Jawa Tengah">Jawa Tengah</option>
-                    <option value="DI Yogyakarta">DI Yogyakarta</option>
-                    <option value="Jawa Timur">Jawa Timur</option>
-                  </optgroup>
-                  <optgroup label="Bali &amp; Nusa Tenggara">
-                    <option value="Bali">Bali</option>
-                    <option value="Nusa Tenggara Barat">Nusa Tenggara Barat</option>
-                    <option value="Nusa Tenggara Timur">Nusa Tenggara Timur</option>
-                  </optgroup>
-                  <optgroup label="Kalimantan">
-                    <option value="Kalimantan Barat">Kalimantan Barat</option>
-                    <option value="Kalimantan Tengah">Kalimantan Tengah</option>
-                    <option value="Kalimantan Selatan">Kalimantan Selatan</option>
-                    <option value="Kalimantan Timur">Kalimantan Timur</option>
-                    <option value="Kalimantan Utara">Kalimantan Utara</option>
-                  </optgroup>
-                  <optgroup label="Sulawesi">
-                    <option value="Sulawesi Utara">Sulawesi Utara</option>
-                    <option value="Gorontalo">Gorontalo</option>
-                    <option value="Sulawesi Tengah">Sulawesi Tengah</option>
-                    <option value="Sulawesi Barat">Sulawesi Barat</option>
-                    <option value="Sulawesi Selatan">Sulawesi Selatan</option>
-                    <option value="Sulawesi Tenggara">Sulawesi Tenggara</option>
-                  </optgroup>
-                  <optgroup label="Maluku">
-                    <option value="Maluku">Maluku</option>
-                    <option value="Maluku Utara">Maluku Utara</option>
-                  </optgroup>
-                  <optgroup label="Papua">
-                    <option value="Papua">Papua</option>
-                    <option value="Papua Barat">Papua Barat</option>
-                    <option value="Papua Barat Daya">Papua Barat Daya</option>
-                    <option value="Papua Tengah">Papua Tengah</option>
-                    <option value="Papua Pegunungan">Papua Pegunungan</option>
-                    <option value="Papua Selatan">Papua Selatan</option>
-                  </optgroup>
+                  <option value="">-- Pilih Provinsi (38 Provinsi) --</option>
+                  <option value="Aceh">Aceh</option>
+                  <option value="Sumatera Utara">Sumatera Utara</option>
+                  <option value="Sumatera Barat">Sumatera Barat</option>
+                  <option value="Riau">Riau</option>
+                  <option value="Kepulauan Riau">Kepulauan Riau</option>
+                  <option value="Jambi">Jambi</option>
+                  <option value="Sumatera Selatan">Sumatera Selatan</option>
+                  <option value="Kepulauan Bangka Belitung">Kepulauan Bangka Belitung</option>
+                  <option value="Bengkulu">Bengkulu</option>
+                  <option value="Lampung">Lampung</option>
+                  <option value="DKI Jakarta">DKI Jakarta</option>
+                  <option value="Jawa Barat">Jawa Barat</option>
+                  <option value="Jawa Tengah">Jawa Tengah</option>
+                  <option value="DI Yogyakarta">DI Yogyakarta</option>
+                  <option value="Jawa Timur">Jawa Timur</option>
+                  <option value="Banten">Banten</option>
+                  <option value="Bali">Bali</option>
+                  <option value="Nusa Tenggara Barat">Nusa Tenggara Barat</option>
+                  <option value="Nusa Tenggara Timur">Nusa Tenggara Timur</option>
+                  <option value="Kalimantan Barat">Kalimantan Barat</option>
+                  <option value="Kalimantan Tengah">Kalimantan Tengah</option>
+                  <option value="Kalimantan Selatan">Kalimantan Selatan</option>
+                  <option value="Kalimantan Timur">Kalimantan Timur</option>
+                  <option value="Kalimantan Utara">Kalimantan Utara</option>
+                  <option value="Sulawesi Utara">Sulawesi Utara</option>
+                  <option value="Gorontalo">Gorontalo</option>
+                  <option value="Sulawesi Tengah">Sulawesi Tengah</option>
+                  <option value="Sulawesi Barat">Sulawesi Barat</option>
+                  <option value="Sulawesi Selatan">Sulawesi Selatan</option>
+                  <option value="Sulawesi Tenggara">Sulawesi Tenggara</option>
+                  <option value="Maluku">Maluku</option>
+                  <option value="Maluku Utara">Maluku Utara</option>
+                  <option value="Papua">Papua</option>
+                  <option value="Papua Barat">Papua Barat</option>
+                  <option value="Papua Selatan">Papua Selatan</option>
+                  <option value="Papua Tengah">Papua Tengah</option>
+                  <option value="Papua Pegunungan">Papua Pegunungan</option>
+                  <option value="Papua Barat Daya">Papua Barat Daya</option>
                 </select>
               </div>
 
               <div class="form-group">
                 <label for="inputKabKota">Kabupaten / Kota<span class="req-star">*</span></label>
-                <input type="text" id="inputKabKota" class="form-control" placeholder="Contoh: Kabupaten Batang / Kota Surabaya" maxlength="60" required />
+                <input type="text" id="inputKabKota" class="form-control" placeholder="Contoh: Kab. Batang / Kota Surabaya" maxlength="60" required />
               </div>
 
               <div class="form-group form-group-full">
-                <label for="inputAlamat">Alamat Domisili<span class="req-star">*</span></label>
-                <textarea id="inputAlamat" class="form-control" placeholder="Contoh: Jl. Pemuda No. 10, RT 02/RW 01, Kel. Kauman, Kec. Batang" maxlength="250" autocomplete="street-address" required></textarea>
-                <span class="field-hint">Cukup alamat domisili (jalan/RT-RW/kelurahan/kecamatan). Tidak perlu mencantumkan NIK atau nomor identitas.</span>
+                <label for="inputAlamat">Alamat Lengkap / Domisili<span class="req-star">*</span></label>
+                <textarea id="inputAlamat" class="form-control" rows="2" placeholder="Contoh: Jl. Pemuda No. 10, Kel. Kauman, Kec. Batang (atau cukup Desa/Kelurahan &amp; Kecamatan)" maxlength="220" required></textarea>
+                <span class="field-hint">Tulis alamat domisili saat ini (jalan/desa/kelurahan &amp; kecamatan). Data disimpan terbatas hanya untuk panitia.</span>
               </div>
 
               <div class="form-group">
@@ -2588,7 +1057,7 @@
 
             <label class="consent-row">
               <input type="checkbox" id="chkConsent" required />
-              <span>Saya bersedia data diri (termasuk alamat domisili), skor, dan jawaban latihan ini dicatat untuk keperluan pendataan dan informasi pembinaan oleh DPPI Kabupaten Batang.</span>
+              <span>Saya bersedia data diri, domisili/alamat, skor, dan jawaban latihan ini dicatat untuk keperluan pendataan peserta nasional serta informasi pembinaan oleh DPPI Kabupaten Batang.</span>
             </label>
 
             <div class="form-error hidden" id="formErrorMsg" role="alert"></div>
@@ -2599,42 +1068,23 @@
             <div class="package-grid" role="radiogroup" aria-label="Pilih paket soal">
               <label class="package-option selected" data-pack="paket_twk">
                 <input type="radio" name="packMode" value="paket_twk" checked />
-                <div>
-                  <div class="package-title">Paket TWK</div>
-                  <div class="package-meta">75 Soal TWK &bull; 75 Menit</div>
-                </div>
+                <div><div class="package-title">Paket TWK</div><div class="package-meta">75 Soal TWK &bull; 75 Menit</div></div>
               </label>
-
               <label class="package-option" data-pack="paket_tiu">
                 <input type="radio" name="packMode" value="paket_tiu" />
-                <div>
-                  <div class="package-title">Paket TIU</div>
-                  <div class="package-meta">75 Soal TIU &bull; 75 Menit</div>
-                </div>
+                <div><div class="package-title">Paket TIU</div><div class="package-meta">75 Soal TIU &bull; 75 Menit</div></div>
               </label>
-
               <label class="package-option" data-pack="paket_gabungan">
                 <input type="radio" name="packMode" value="paket_gabungan" />
-                <div>
-                  <div class="package-title">Paket Gabungan TWK &amp; TIU</div>
-                  <div class="package-meta">34 Soal &bull; 35 Menit</div>
-                </div>
+                <div><div class="package-title">Paket Gabungan TWK &amp; TIU</div><div class="package-meta">34 Soal &bull; 35 Menit</div></div>
               </label>
-
               <label class="package-option" data-pack="paket_lengkap">
                 <input type="radio" name="packMode" value="paket_lengkap" />
-                <div>
-                  <div class="package-title">Simulasi Lengkap TWK &amp; TIU</div>
-                  <div class="package-meta">150 Soal (75 TWK + 75 TIU) &bull; 150 Menit</div>
-                </div>
+                <div><div class="package-title">Simulasi Lengkap TWK &amp; TIU</div><div class="package-meta">150 Soal (75 TWK + 75 TIU) &bull; 150 Menit</div></div>
               </label>
-
               <label class="package-option" data-pack="quick_random">
                 <input type="radio" name="packMode" value="quick_random" />
-                <div>
-                  <div class="package-title">Latihan Cepat Acak</div>
-                  <div class="package-meta">30 Soal (15 TWK + 15 TIU Acak) &bull; 30 Menit</div>
-                </div>
+                <div><div class="package-title">Latihan Cepat Acak</div><div class="package-meta">30 Soal (15 TWK + 15 TIU Acak) &bull; 30 Menit</div></div>
               </label>
             </div>
 
@@ -2643,9 +1093,7 @@
               <span>Acak urutan soal (otomatis aktif untuk Latihan Cepat Acak)</span>
             </label>
 
-            <button type="button" id="btnStartExam" class="btn btn-primary btn-lg btn-full">
-              Mulai Ujian Try Out CAT
-            </button>
+            <button type="button" id="btnStartExam" class="btn btn-primary btn-lg btn-full">Mulai Ujian Try Out CAT</button>
           </div>
 
           <div class="panel">
@@ -2674,26 +1122,18 @@
               <button type="button" id="btnFinishHeader" class="btn btn-primary btn-sm">Selesai &amp; Nilai</button>
             </div>
           </div>
-          <div class="exam-progress-track">
-            <div class="exam-progress-fill" id="examProgressBar"></div>
-          </div>
+          <div class="exam-progress-track"><div class="exam-progress-fill" id="examProgressBar"></div></div>
         </div>
 
         <div class="container exam-layout">
           <div class="question-card">
             <div class="question-meta">
               <strong id="questionNumLabel" style="font-size:0.92rem;">Soal 1 dari 75</strong>
-              <div class="question-badges">
-                <span class="badge badge-solid-red" id="questionCatBadge">TWK</span>
-              </div>
+              <div class="question-badges"><span class="badge badge-solid-red" id="questionCatBadge">TWK</span></div>
             </div>
-
             <div class="question-text" id="questionText"></div>
-
             <div class="options-list" id="optionsList" role="radiogroup" aria-label="Pilihan jawaban"></div>
-
             <div class="shortcut-hint">Shortcut keyboard: <strong>← / →</strong> pindah soal &bull; <strong>A–E</strong> pilih jawaban &bull; <strong>R</strong> tandai ragu-ragu</div>
-
             <div class="exam-nav-actions">
               <button type="button" id="btnPrevQ" class="btn btn-outline btn-sm">← Sebelumnya</button>
               <button type="button" id="btnToggleDoubt" class="btn doubt-btn btn-sm">Tandai Ragu-Ragu</button>
@@ -2706,25 +1146,19 @@
               <span>Navigasi Nomor Soal</span>
               <span class="chevron" id="navChevron">▾</span>
             </button>
-
             <div class="nav-panel-body" id="navPanelBody">
               <div class="nav-summary-counts">
                 <div><strong style="color:var(--red);" id="countAnswered">0</strong>Terjawab</div>
                 <div><strong id="countDoubt">0</strong>Ragu</div>
                 <div><strong id="countEmpty">0</strong>Belum</div>
               </div>
-
-              <div class="num-grid-scroll">
-                <div class="num-grid" id="numGrid"></div>
-              </div>
-
+              <div class="num-grid-scroll"><div class="num-grid" id="numGrid"></div></div>
               <div class="legend">
                 <div class="legend-item"><span class="legend-swatch"></span> Belum</div>
                 <div class="legend-item"><span class="legend-swatch answered"></span> Terjawab</div>
                 <div class="legend-item"><span class="legend-swatch doubt"></span> Ragu-Ragu</div>
                 <div class="legend-item"><span class="legend-swatch active"></span> Aktif</div>
               </div>
-
               <button type="button" id="btnFinishSide" class="btn btn-primary btn-full btn-sm">Selesai &amp; Nilai</button>
             </div>
           </aside>
@@ -2735,7 +1169,7 @@
       <section class="section hidden" id="tryoutResultScreen">
         <div class="container tryout-container">
           <div class="sync-banner hidden" id="dbSyncBanner" role="status" aria-live="polite">
-            <span id="dbSyncText">Menyimpan data peserta, skor, dan jawaban...</span>
+            <span id="dbSyncText">Menyimpan data peserta, alamat, skor, dan jawaban...</span>
             <button type="button" id="btnRetrySync" class="btn btn-primary btn-sm hidden">Kirim Ulang Data</button>
           </div>
 
@@ -2753,16 +1187,13 @@
             <div>
               <h2 id="resultHeading" style="font-size:1.42rem; font-weight:800; line-height:1.25; margin-bottom:0.25rem;">Hasil Try Out Selesai</h2>
               <p id="resultSubtext" style="font-size:0.9rem; color:var(--text-muted);"></p>
-
               <div class="stats-row">
                 <div class="mini-stat"><div class="mini-stat-label">Benar</div><div class="mini-stat-val correct" id="resCorrect">0</div></div>
                 <div class="mini-stat"><div class="mini-stat-label">Salah</div><div class="mini-stat-val red" id="resWrong">0</div></div>
                 <div class="mini-stat"><div class="mini-stat-label">Kosong</div><div class="mini-stat-val" id="resEmpty">0</div></div>
                 <div class="mini-stat"><div class="mini-stat-label">Durasi</div><div class="mini-stat-val" id="resTime">00:00</div></div>
               </div>
-
               <div class="cat-bar-group" id="catBreakdownBars"></div>
-
               <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
                 <button type="button" id="btnCopySummary" class="btn btn-soft-red btn-sm">Salin Ringkasan Skor</button>
                 <button type="button" id="btnRetryExam" class="btn btn-primary btn-sm">Ulangi Paket</button>
@@ -2795,15 +1226,13 @@
       </section>
     </div>
 
-    <!-- =====================================================================
-         HALAMAN D: BERITA (#berita)
-         ===================================================================== -->
+    <!-- HALAMAN D: BERITA -->
     <div id="view-berita" class="page-view hidden">
       <div class="page-hero-strip">
         <div class="container">
           <span class="badge badge-white">Publikasi &amp; Informasi</span>
           <h1>Berita &amp; Kegiatan DPPI Kabupaten Batang</h1>
-          <p>Kabar kegiatan, pengumuman resmi, dan artikel edukasi kebangsaan untuk pelajar serta masyarakat umum di seluruh Indonesia.</p>
+          <p>Kabar kegiatan, pengumuman resmi, dan artikel edukasi kebangsaan untuk pelajar serta masyarakat.</p>
         </div>
       </div>
 
@@ -2814,7 +1243,6 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
               <input type="search" id="newsSearchInput" class="form-control news-search-input" placeholder="Cari judul atau isi berita..." />
             </div>
-
             <div class="filter-tabs" id="newsCategoryTabs">
               <button type="button" class="tab-btn active" data-ncat="Semua">Semua</button>
               <button type="button" class="tab-btn" data-ncat="Kegiatan">Kegiatan</button>
@@ -2822,27 +1250,21 @@
               <button type="button" class="tab-btn" data-ncat="Edukasi">Edukasi</button>
             </div>
           </div>
-
           <div class="news-grid" id="allNewsGrid"></div>
         </div>
       </section>
     </div>
   </main>
 
-  <!-- =====================================================================
-       3. FOOTER — MERAH SOLID (#991B1B) TEKS PUTIH
-       ===================================================================== -->
+  <!-- 3. FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
           <div class="footer-org-title">Pelaksana Daerah DPPI Kabupaten Batang</div>
           <div class="footer-org-sub">Bersama Badan Kesbangpol Kabupaten Batang</div>
-          <p class="footer-desc">
-            Sinergi pembinaan ideologi Pancasila, pengabdian masyarakat, dan layanan latihan Try Out Capaska terbuka untuk umum se-Indonesia berlandaskan Peraturan Presiden Nomor 51 Tahun 2022.
-          </p>
+          <p class="footer-desc">Sinergi pembinaan ideologi Pancasila, pengabdian masyarakat, dan pendampingan Program Paskibraka berlandaskan Peraturan Presiden Nomor 51 Tahun 2022.</p>
         </div>
-
         <div>
           <div class="footer-heading">Navigasi Cepat</div>
           <ul class="footer-links">
@@ -2853,15 +1275,13 @@
             <li><a href="https://paskibraka.bpip.go.id" target="_blank" rel="noopener noreferrer"><strong>Portal paskibraka.bpip.go.id ↗</strong></a></li>
           </ul>
         </div>
-
         <div>
           <div class="footer-heading">Kontak &amp; Sekretariat</div>
           <ul class="footer-links" id="footerContactsList"></ul>
         </div>
       </div>
-
       <div class="footer-bottom">
-        <span>&copy; 2026 Pelaksana Daerah DPPI Kabupaten Batang &middot; dppibatang.my.id</span>
+        <span>&copy; 2026 Pelaksana Daerah DPPI Kabupaten Batang &middot; <span id="footerDomainText">dppibatang.github.io/dppibatang.com</span></span>
         <span>Merah-Putih Pancasila &middot; Gratis &amp; Terbuka se-Indonesia</span>
       </div>
     </div>
@@ -2871,7 +1291,7 @@
   <div class="modal-backdrop hidden" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
     <div class="modal-dialog">
       <h3 id="submitModalTitle" style="font-size:1.2rem; font-weight:800; margin-bottom:0.35rem;">Kumpulkan Jawaban?</h3>
-      <p style="font-size:0.93rem; color:var(--text-muted);">Pastikan seluruh soal yang ingin kamu jawab sudah terisi. Data peserta, alamat domisili, skor, dan jawaban akan langsung disimpan setelah dikumpulkan.</p>
+      <p style="font-size:0.93rem; color:var(--text-muted);">Pastikan seluruh soal yang ingin kamu jawab sudah terisi. Data peserta, alamat/domisili, skor, dan jawaban akan langsung disimpan setelah dikumpulkan.</p>
       <div class="modal-summary">
         <div><strong id="mAnswered">0</strong><span>Terjawab</span></div>
         <div><strong id="mDoubt">0</strong><span>Ragu-Ragu</span></div>
@@ -2905,23 +1325,22 @@
     </div>
   </div>
 
-  <!-- TOAST -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- =====================================================================
-       KONFIGURASI SENTRAL, BANK SOAL 184 ITEM, & LOGIKA APLIKASI
-       ===================================================================== -->
+  <!-- KONFIGURASI, BANK SOAL 184 ITEM & LOGIKA -->
   <script>
-    /* 1. SITE_CONFIG — Tempel URL Web App Google Apps Script (/exec) di sheetsUrl */
+    /* 1. SITE_CONFIG */
     const SITE_CONFIG = {
-      domain: "dppibatang.my.id",
+      // Jika nanti domain dppibatang.my.id sudah aktif, ubah baris di bawah menjadi "dppibatang.my.id"
+      domain: "dppibatang.github.io/dppibatang.com",
       officialPortal: "https://paskibraka.bpip.go.id",
-      sheetsUrl: "", // Contoh: "https://script.google.com/macros/s/AKfycb.../exec"
+      sheetsUrl: "https://script.google.com/macros/s/AKfycbzZcm9RG8swhI-AjLa1xVUgWshk3LftMMHwUlZ0c25FFeDai09-1YyzCOQ-gq6Kkq2-sQ/exec",
       contacts: {
         address: "Sekretariat Bersama Badan Kesbangpol Kabupaten Batang, Jawa Tengah",
         email: "humas@dppibatang.my.id",
         instagramLabel: "@dppibatang",
         instagramUrl: "https://instagram.com/dppibatang",
+        // Ganti dengan nomor resmi Humas DPPI Kabupaten Batang bila sudah siap
         whatsappLabel: "Narahubung Humas",
         whatsappUrl: "https://wa.me/6280000000000"
       }
@@ -2936,11 +1355,11 @@
         date: "Desember 2026",
         readTime: "3 menit baca",
         image: "",
-        excerpt: "Program DPPI Go Digital menghadirkan 5 paket latihan mandiri TWK & TIU (184 soal) yang dapat diakses dari seluruh 38 provinsi.",
+        excerpt: "Program DPPI Go Digital menghadirkan 5 paket latihan TWK & TIU (184 soal) yang dapat diakses pelajar maupun masyarakat umum di seluruh Indonesia.",
         content: [
-          "Pelaksana Daerah Duta Pancasila Paskibraka Indonesia (DPPI) Kabupaten Batang resmi membuka akses Try Out CAT Capaska secara daring untuk pelajar maupun masyarakat umum dari seluruh Indonesia.",
-          "Kini tersedia 184 soal latihan dalam 5 pilihan paket: Paket TWK (75 soal), Paket TIU (75 soal), Paket Gabungan TWK & TIU (34 soal), Simulasi Lengkap TWK & TIU (150 soal), serta Latihan Cepat Acak (30 soal).",
-          "Seluruh fitur dapat digunakan gratis melalui ponsel maupun laptop sebagai sarana persiapan mandiri calon peserta seleksi Paskibraka."
+          "Pelaksana Daerah Duta Pancasila Paskibraka Indonesia (DPPI) Kabupaten Batang resmi membuka akses Try Out CAT Capaska daring untuk umum di seluruh 38 provinsi Indonesia.",
+          "Tersedia 184 soal latihan dalam 5 pilihan paket: Paket TWK (75 soal), Paket TIU (75 soal), Paket Gabungan TWK & TIU (34 soal), Simulasi Lengkap TWK & TIU (150 soal), serta Latihan Cepat Acak (30 soal).",
+          "Seluruh fitur dapat digunakan gratis melalui ponsel maupun laptop sebagai sarana persiapan mandiri."
         ]
       },
       {
@@ -2954,7 +1373,7 @@
         content: [
           "Menyambut persiapan seleksi tahun mendatang, DPPI Kabupaten Batang bersinergi bersama Badan Kesbangpol Kabupaten Batang menyampaikan sosialisasi menyeluruh kepada pelajar dan satuan pendidikan.",
           "Peserta diingatkan bahwa seluruh proses pendaftaran resmi hanya dilakukan secara terbuka melalui portal nasional paskibraka.bpip.go.id.",
-          "Sosialisasi juga mengulas secara rinci tahapan seleksi administrasi, ujian CAT PIP/TWK/TIU, kesehatan, parade, kesamaptaan, PBB, hingga wawancara kepribadian."
+          "Sosialisasi juga mengulas tahapan seleksi administrasi, ujian CAT PIP/TWK/TIU, kesehatan, parade, kesamaptaan, PBB, hingga wawancara kepribadian."
         ]
       },
       {
@@ -2981,7 +1400,7 @@
         excerpt: "Aktualisasi nilai kemanusiaan dan persatuan melalui aksi sosial serta kampanye etika bermedia sosial.",
         content: [
           "Semangat Paskibraka tidak berhenti pada barisan pengibaran bendera, melainkan terus dihidupkan melalui pengabdian nyata di tengah masyarakat.",
-          "Melalui pilar Pancasila Mengabdi, berbagai kegiatan bakti sosial dan literasi kebangsaan dirancang agar mudah diikuti oleh generasi muda.",
+          "Melalui pilar Pancasila Mengabdi, berbagai kegiatan bakti sosial dan literasi kebangsaan dirancang agar mudah diikuti generasi muda.",
           "Kolaborasi lintas komunitas menjadi kunci untuk memperluas dampak positif nilai-nilai Pancasila."
         ]
       },
@@ -3006,19 +1425,16 @@
         date: "Oktober 2026",
         readTime: "2 menit baca",
         image: "",
-        excerpt: "Informasi penting bahwa fitur Try Out CAT ini bersifat latihan mandiri untuk membantu kesiapan peserta seleksi.",
+        excerpt: "Informasi penting bahwa fitur Try Out CAT ini bersifat latihan mandiri terbuka untuk membantu kesiapan peserta.",
         content: [
-          "Seluruh soal pada aplikasi Try Out Capaska bersifat latihan mandiri dan bukan bocoran maupun instrumen tes resmi seleksi.",
+          "Seluruh soal pada aplikasi Try Out Capaska DPPI Kabupaten Batang bersifat latihan mandiri dan bukan bocoran maupun instrumen tes resmi seleksi.",
           "Tersedia 184 soal latihan TWK dan TIU yang dikelompokkan dalam 5 pilihan paket lengkap dengan pembahasan untuk evaluasi belajar secara mandiri.",
           "Seluruh soal dilengkapi pembahasan singkat agar peserta memahami konsep dasar kebangsaan maupun penalaran dengan lebih tepat."
         ]
       }
     ];
 
-    /* =====================================================================
-       3. BANK SOAL LENGKAP — 184 SOAL
-          Format: [group, num, cat, question, [options], correctIndex, explanation]
-       ===================================================================== */
+    /* 3. BANK SOAL LENGKAP — 184 SOAL */
     const QUESTIONS = [
       // --- A. TWK 1–75 ---
       ["a",1,"TWK","Siapa yang menetapkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945?",["Presiden","BPUPKI","PPKI","MPR","DPR"],2,"UUD 1945 ditetapkan oleh PPKI pada 18 Agustus 1945."],
@@ -3263,6 +1679,8 @@
 
     /* FOOTER KONTAK */
     function initBranding() {
+      const fd = document.getElementById("footerDomainText");
+      if (fd) fd.textContent = SITE_CONFIG.domain;
       const c = SITE_CONFIG.contacts;
       document.getElementById("footerContactsList").innerHTML = `
         <li class="footer-contact-item">${escapeHtml(c.address)}</li>
