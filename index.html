@@ -951,6 +951,61 @@
             <div class="level-card"><div class="level-step">Pasca-Tugas</div><h4>Duta Pancasila (DPPI)</h4><p>Purnapaskibraka yang lulus evaluasi PIP melanjutkan pengabdian sebagai Duta Pancasila.</p></div>
           </div>
 
+          <!-- KALKULATOR TINGGI & BERAT BADAN IDEAL CAPASKA -->
+          <div class="panel" style="border-top: 4px solid var(--red); margin-top: 2rem; margin-bottom: 2rem;">
+            <div class="section-kicker">Cek Mandiri</div>
+            <h3 class="panel-title" style="font-size: 1.25rem; margin-bottom: 0.35rem;">Kalkulator Tinggi &amp; Berat Badan Ideal Capaska</h3>
+            <p class="panel-subtitle">Cek estimasi berat badan ideal, IMT (BMI), serta acuan tinggi badan untuk persiapan seleksi Paskibraka.</p>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="calcGender">Jenis Kelamin</label>
+                <select id="calcGender" class="form-control">
+                  <option value="L">Putra (Laki-laki)</option>
+                  <option value="P">Putri (Perempuan)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="calcTinggi">Tinggi Badan (cm)</label>
+                <input type="number" id="calcTinggi" class="form-control" placeholder="Contoh: 172" min="130" max="220" inputmode="numeric" />
+              </div>
+              <div class="form-group">
+                <label for="calcBerat">Berat Badan (kg)</label>
+                <input type="number" id="calcBerat" class="form-control" placeholder="Contoh: 62" min="30" max="150" step="0.1" inputmode="decimal" />
+              </div>
+              <div class="form-group" style="display:flex; align-items:flex-end;">
+                <button type="button" id="btnHitungIdeal" class="btn btn-primary btn-full">Hitung Sekarang</button>
+              </div>
+            </div>
+
+            <div id="calcHasil" class="hidden" style="margin-top: 1.25rem; padding: 1.15rem; border-radius: var(--radius-md); background: var(--bg-red-soft); border: 1.5px solid var(--red-border);">
+              <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0.75rem; margin-bottom:0.85rem;">
+                <strong id="calcStatusTitle" style="font-size:1.08rem; color:var(--text-main);">Hasil Pengecekan</strong>
+                <span id="calcBadge" class="badge badge-red">Evaluasi</span>
+              </div>
+              <div class="stats-row" style="margin: 0 0 0.85rem;">
+                <div class="mini-stat">
+                  <div class="mini-stat-label">Berat Ideal (Broca)</div>
+                  <div class="mini-stat-val red" id="calcIdealVal">- kg</div>
+                </div>
+                <div class="mini-stat">
+                  <div class="mini-stat-label">Rentang Toleransi</div>
+                  <div class="mini-stat-val" id="calcRangeVal">-</div>
+                </div>
+                <div class="mini-stat">
+                  <div class="mini-stat-label">IMT / BMI</div>
+                  <div class="mini-stat-val" id="calcBmiVal">-</div>
+                </div>
+                <div class="mini-stat">
+                  <div class="mini-stat-label">Acuan Tinggi</div>
+                  <div class="mini-stat-val" id="calcTinggiStatus">-</div>
+                </div>
+              </div>
+              <p id="calcSaran" style="font-size:0.89rem; color:var(--text-muted); margin:0;"></p>
+              <p style="font-size:0.78rem; color:var(--text-subtle); margin-top:0.5rem;"><em>Catatan: Perhitungan ini bersifat simulasi mandiri. Ketentuan resmi tinggi dan berat badan tetap mengacu pada pengumuman terbaru BPIP RI &amp; Badan Kesbangpol setempat.</em></p>
+            </div>
+          </div>
+
           <div style="text-align:center;">
             <a href="#tryout" class="btn btn-primary btn-lg">Mulai Latihan Try Out Capaska →</a>
           </div>
@@ -2244,6 +2299,51 @@
         `Latihan gratis se-Indonesia di: https://${SITE_CONFIG.domain}/#tryout`
       ].join("\n");
       copyToClipboard(text, "Ringkasan skor berhasil disalin!");
+    });
+
+    /* KALKULATOR TINGGI & BERAT BADAN IDEAL CAPASKA */
+    document.getElementById("btnHitungIdeal").addEventListener("click", () => {
+      const gender = document.getElementById("calcGender").value;
+      const tb = parseFloat(document.getElementById("calcTinggi").value);
+      const bb = parseFloat(document.getElementById("calcBerat").value);
+
+      if (!tb || tb < 130 || tb > 220 || !bb || bb < 30 || bb > 150) {
+        showToast("Masukkan tinggi (130–220 cm) dan berat (30–150 kg) yang valid.");
+        return;
+      }
+
+      const ideal = gender === "L" ? (tb - 100) * 0.9 : (tb - 100) * 0.85;
+      const minToleransi = Math.round(ideal - 5);
+      const maxToleransi = Math.round(ideal + 5);
+      const bmi = bb / Math.pow(tb / 100, 2);
+      const minTinggi = gender === "L" ? 170 : 165;
+      const tinggiOk = tb >= minTinggi;
+      const selisih = bb - ideal;
+
+      let statusLabel = "Ideal";
+      let badgeCls = "badge badge-correct";
+      let saran = "Berat badanmu sudah berada di kisaran ideal. Pertahankan pola makan bergizi dan latihan fisik rutin.";
+
+      if (bb < minToleransi) {
+        statusLabel = "Kurang dari Ideal";
+        badgeCls = "badge badge-outline-red";
+        saran = `Berat badanmu sekitar ${Math.abs(selisih).toFixed(1)} kg di bawah angka ideal. Pertimbangkan menambah asupan kalori sehat dan latihan beban ringan.`;
+      } else if (bb > maxToleransi) {
+        statusLabel = "Di Atas Ideal";
+        badgeCls = "badge badge-solid-red";
+        saran = `Berat badanmu sekitar ${selisih.toFixed(1)} kg di atas angka ideal. Fokus pada latihan kardio rutin (lari, skipping) dan atur pola makan seimbang.`;
+      }
+
+      document.getElementById("calcIdealVal").textContent = ideal.toFixed(1) + " kg";
+      document.getElementById("calcRangeVal").textContent = `${minToleransi}–${maxToleransi} kg`;
+      document.getElementById("calcBmiVal").textContent = bmi.toFixed(1);
+      document.getElementById("calcTinggiStatus").textContent = tinggiOk ? `✓ ≥ ${minTinggi} cm` : `< ${minTinggi} cm`;
+      document.getElementById("calcTinggiStatus").className = tinggiOk ? "mini-stat-val correct" : "mini-stat-val red";
+      document.getElementById("calcStatusTitle").textContent = `Status Berat Badan: ${statusLabel}`;
+      document.getElementById("calcBadge").className = badgeCls;
+      document.getElementById("calcBadge").textContent = statusLabel;
+      document.getElementById("calcSaran").textContent = saran + (tinggiOk ? "" : ` Tinggi badan saat ini masih di bawah acuan umum (${minTinggi} cm untuk ${gender === "L" ? "Putra" : "Putri"}).`);
+      document.getElementById("calcHasil").classList.remove("hidden");
     });
 
     initBranding();
